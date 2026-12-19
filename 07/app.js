@@ -300,7 +300,10 @@
         if (best?.score >= 0.7) hits.push(best);
       }
     }
-    hits.sort((a,b) => a.frame.at.localeCompare(b.frame.at));
+    // Rank by appearance first so weak matches cannot crowd strong candidates
+    // out of the top five. The displayed route remains chronological.
+    hits.sort((a,b) => b.score - a.score || a.frame.at.localeCompare(b.frame.at));
+    hits = hits.slice(0, 5).sort((a,b) => a.frame.at.localeCompare(b.frame.at));
     const duration = performance.now() - start;
     const elapsed = duration < 0.1 ? '< 0.1' : duration.toFixed(1);
     $('stats').textContent = hits.length + ' 张 · ' + new Set(hits.map(h => h.frame.camera)).size +

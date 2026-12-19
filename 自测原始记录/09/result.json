@@ -1,0 +1,1799 @@
+{
+  "code": "09",
+  "total": 92,
+  "passed": 92,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "本机服务与识别模型就绪",
+      "passed": true,
+      "detail": "0aba4c68c4ec5df1"
+    },
+    {
+      "name": "默认查询有多张候选",
+      "passed": true,
+      "detail": "合成示例 · 6 张"
+    },
+    {
+      "name": "下午三点后严格排除整点及以前",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "同框衣着与包袋绑定",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "一句话检索布局",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      }
+    },
+    {
+      "name": "十组自然查询入口",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "中文查询示例布局",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      }
+    },
+    {
+      "name": "附加描述独立于十个示例",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "examples 下午三点后穿红外套、背黑色双肩包的人",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C4-2347",
+          "C2-1850",
+          "C1-1524",
+          "C4-2108",
+          "C2-1920"
+        ]
+      }
+    },
+    {
+      "name": "examples 上午十点半以前，二号摄像头拍到的蓝衣服",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C2-0942"
+        ]
+      }
+    },
+    {
+      "name": "examples 晚上七点到九点在东桥打黄色雨伞的人",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C4-2018"
+        ]
+      }
+    },
+    {
+      "name": "examples 找一找拎红色手袋、穿灰色上衣的人",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C4-2108",
+          "C3-1607"
+        ]
+      }
+    },
+    {
+      "name": "examples 西门附近穿白衬衫和黑裤子的人",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C1-1126"
+        ]
+      }
+    },
+    {
+      "name": "examples 中午十二点至下午两点的蓝色电动车",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C2-1336"
+        ]
+      }
+    },
+    {
+      "name": "examples 穿黄夹克、背蓝书包的行人",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C2-1850",
+          "C3-1711"
+        ]
+      }
+    },
+    {
+      "name": "examples 凌晨在 C3 出现的黑色拉杆箱",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C3-0032"
+        ]
+      }
+    },
+    {
+      "name": "examples 早上八点一刻之后穿绿衣撑伞的路人",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C3-1607",
+          "C4-0816"
+        ]
+      }
+    },
+    {
+      "name": "examples 16:00 到 18:30，背红色背包穿黑衣的人",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C4-1748",
+          "C2-1623"
+        ]
+      }
+    },
+    {
+      "name": "examples 全部候选帧与预期集合、外观一致",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "反向颜色绑定",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "additional 十点之前在林荫路，穿蓝色衬衣拎白色手提袋",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C2-0942"
+        ]
+      }
+    },
+    {
+      "name": "additional 中央广场零点至一点，紫外套配灰裤子，旁边有蓝色旅行箱",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C3-0032"
+        ]
+      }
+    },
+    {
+      "name": "additional 找穿米色衣服、手拿绿手包的行人",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C4-2347",
+          "C4-0816"
+        ]
+      }
+    },
+    {
+      "name": "additional 傍晚六点半以后在二号镜头背蓝双肩背包的黄衣行人",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C2-1850"
+        ]
+      }
+    },
+    {
+      "name": "additional 四号摄像头，晚上八点左右撑黄伞、穿黑上装的路人",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C4-2018"
+        ]
+      }
+    },
+    {
+      "name": "additional 下午两点到三点在西门，红衣蓝裤配黄色书包",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C1-1451"
+        ]
+      }
+    },
+    {
+      "name": "additional 找一下夜间的灰外套和红色斜挎包",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C4-2108"
+        ]
+      }
+    },
+    {
+      "name": "additional C2 中午经过的蓝色电瓶车",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C2-1336"
+        ]
+      }
+    },
+    {
+      "name": "additional 穿白衣拖着银灰色拉杆箱，时间在上午十一点之后",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C4-2018",
+          "C1-1126"
+        ]
+      }
+    },
+    {
+      "name": "additional 晚十一点半到凌晨一点之间，红外套黑裤子背黑包",
+      "passed": true,
+      "detail": {
+        "rank": 1,
+        "top5": [
+          "C4-2347"
+        ]
+      }
+    },
+    {
+      "name": "additional 全部候选帧与预期集合、外观一致",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 在东桥，早上八点到九点之间，找穿米色衣服、手拿绿手包的行人",
+      "passed": true,
+      "detail": {
+        "query": "在东桥，早上八点到九点之间，找穿米色衣服、手拿绿手包的行人",
+        "expected": [
+          "C4-0816"
+        ],
+        "actual": [
+          "C4-0816"
+        ],
+        "parsed": [
+          "08:00–09:00",
+          "C4 东桥",
+          "米上衣",
+          "绿手提包"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 夜间在中央广场拍到的黑色箱包",
+      "passed": true,
+      "detail": {
+        "query": "夜间在中央广场拍到的黑色箱包",
+        "expected": [
+          "C3-0032"
+        ],
+        "actual": [
+          "C3-0032"
+        ],
+        "parsed": [
+          "夜间 18:00–06:00",
+          "C3 中央广场",
+          "黑箱包"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 C4 晚上十一点半到凌晨一点之间，米色外套配蓝裤子、手拿着绿色手提包",
+      "passed": true,
+      "detail": {
+        "query": "C4 晚上十一点半到凌晨一点之间，米色外套配蓝裤子、手拿着绿色手提包",
+        "expected": [
+          "C4-2347"
+        ],
+        "actual": [
+          "C4-2347"
+        ],
+        "parsed": [
+          "23:30–01:00（跨夜）",
+          "C4 东桥",
+          "米上衣",
+          "蓝下装",
+          "绿手提包"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 下午四点到六点在林荫路，穿黑色上衣背红色书包的人",
+      "passed": true,
+      "detail": {
+        "query": "下午四点到六点在林荫路，穿黑色上衣背红色书包的人",
+        "expected": [
+          "C2-1623"
+        ],
+        "actual": [
+          "C2-1623"
+        ],
+        "parsed": [
+          "16:00–18:00",
+          "C2 林荫路",
+          "黑上衣",
+          "红双肩包"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 在西门，下午两点至三点，穿大红外套、蓝裤子，背黄色书包的行人",
+      "passed": true,
+      "detail": {
+        "query": "在西门，下午两点至三点，穿大红外套、蓝裤子，背黄色书包的行人",
+        "expected": [
+          "C1-1451"
+        ],
+        "actual": [
+          "C1-1451"
+        ],
+        "parsed": [
+          "14:00–15:00",
+          "C1 西门",
+          "红上衣",
+          "蓝下装",
+          "黄双肩包"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 找一下晚上八点在东桥，穿黑色上装撑黄色伞的人",
+      "passed": true,
+      "detail": {
+        "query": "找一下晚上八点在东桥，穿黑色上装撑黄色伞的人",
+        "expected": [
+          "C4-2018"
+        ],
+        "actual": [
+          "C4-2018"
+        ],
+        "parsed": [
+          "20:00–21:00（止点除外）",
+          "C4 东桥",
+          "黑上衣",
+          "黄雨伞"
+        ],
+        "passed": true
+      }
+    },
+    {
+      "name": "否定或不支持条件不产生候选 不要穿红色上衣的人",
+      "passed": true,
+      "detail": {
+        "query": "不要穿红色上衣的人",
+        "expectedMessage": "否定",
+        "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+        "results": 0,
+        "passed": true
+      }
+    },
+    {
+      "name": "否定或不支持条件不产生候选 穿红色上衣但不背黑色双肩包的人",
+      "passed": true,
+      "detail": {
+        "query": "穿红色上衣但不背黑色双肩包的人",
+        "expectedMessage": "否定",
+        "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+        "results": 0,
+        "passed": true
+      }
+    },
+    {
+      "name": "否定或不支持条件不产生候选 没有背黑色双肩包的行人",
+      "passed": true,
+      "detail": {
+        "query": "没有背黑色双肩包的行人",
+        "expectedMessage": "否定",
+        "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+        "results": 0,
+        "passed": true
+      }
+    },
+    {
+      "name": "否定或不支持条件不产生候选 东桥未携带绿手包的米色衣服行人",
+      "passed": true,
+      "detail": {
+        "query": "东桥未携带绿手包的米色衣服行人",
+        "expectedMessage": "否定",
+        "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+        "results": 0,
+        "passed": true
+      }
+    },
+    {
+      "name": "否定或不支持条件不产生候选 排除黑包，只看红衣",
+      "passed": true,
+      "detail": {
+        "query": "排除黑包，只看红衣",
+        "expectedMessage": "否定",
+        "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+        "results": 0,
+        "passed": true
+      }
+    },
+    {
+      "name": "否定或不支持条件不产生候选 C5 的蓝外套",
+      "passed": true,
+      "detail": {
+        "query": "C5 的蓝外套",
+        "expectedMessage": "C1 至 C4",
+        "message": "请选择 C1 至 C4",
+        "results": 0,
+        "passed": true
+      }
+    },
+    {
+      "name": "否定或不支持条件不产生候选 25:75 西门的黄雨伞",
+      "passed": true,
+      "detail": {
+        "query": "25:75 西门的黄雨伞",
+        "expectedMessage": "检查时分",
+        "message": "请检查时分范围",
+        "results": 0,
+        "passed": true
+      }
+    },
+    {
+      "name": "否定或不支持条件不产生候选 红衣或蓝衣的人",
+      "passed": true,
+      "detail": {
+        "query": "红衣或蓝衣的人",
+        "expectedMessage": "否定",
+        "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+        "results": 0,
+        "passed": true
+      }
+    },
+    {
+      "name": "否定或不支持条件不产生候选 穿红衣开车的人",
+      "passed": true,
+      "detail": {
+        "query": "穿红衣开车的人",
+        "expectedMessage": "暂不支持条件",
+        "message": "暂不支持条件「开车」，请只用衣着颜色、物件、点位或时间",
+        "results": 0,
+        "passed": true
+      }
+    },
+    {
+      "name": "否定或不支持条件不产生候选 帮我找戴墨镜穿红色上衣的人",
+      "passed": true,
+      "detail": {
+        "query": "帮我找戴墨镜穿红色上衣的人",
+        "expectedMessage": "暂不支持条件",
+        "message": "暂不支持条件「墨镜」，请只用衣着颜色、物件、点位或时间",
+        "results": 0,
+        "passed": true
+      }
+    },
+    {
+      "name": "否定或不支持条件不产生候选 C2和东桥的红衣人",
+      "passed": true,
+      "detail": {
+        "query": "C2和东桥的红衣人",
+        "expectedMessage": "多个点位",
+        "message": "查询中包含多个点位，请保留一个",
+        "results": 0,
+        "passed": true
+      }
+    },
+    {
+      "name": "晚十一点半至凌晨一点排除白天帧",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "禁止跨两个目标拼接衣包颜色",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "未知查询有提示",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "跨夜时间窗",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "时间正序及相关度切换",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "恢复相关度顺序",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "单文件批量下载与 CRC 校验",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "name": "重编码 JPEG，仅序号文件名，无 EXIF/XMP",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "name": "单张候选图导出为无元数据 JPEG",
+      "passed": true,
+      "detail": {
+        "name": "候选图.jpg",
+        "bytes": 35931,
+        "valid": true
+      }
+    },
+    {
+      "name": "点位与时间交集含边界",
+      "passed": true,
+      "detail": "红上衣\nC2 林荫路\n自 2026-12-18 16:00:00\n至 2026-12-18 18:50:00"
+    },
+    {
+      "name": "时间和点位筛选布局",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      }
+    },
+    {
+      "name": "放大图核对外观",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "候选图人工复核布局",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      }
+    },
+    {
+      "name": "复核前记录为空",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "送交按钮触发本机复核确认",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "确认后仅一条待复核记录",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "核对记录的题号、点位、时间和证据",
+      "passed": true,
+      "detail": [
+        "C2",
+        "2026-12-18T18:50:00"
+      ]
+    },
+    {
+      "name": "#10 手工送交列表显示唯一对应记录",
+      "passed": true,
+      "detail": [
+        "相似外观候选 · 衣着\n#09 · C2 · 18:50 · 送交\n待复核"
+      ]
+    },
+    {
+      "name": "#10 选中同一编号，时间、说明和缩略图一致",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "倒置时间拒绝导出",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "只清除筛选保留查询词",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "重置恢复全库",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "390 宽导入面板",
+      "passed": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 390,
+        "clipped": []
+      }
+    },
+    {
+      "name": "空图库可切换",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "手机展开时间与点位筛选",
+      "passed": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 390,
+        "clipped": []
+      }
+    },
+    {
+      "name": "手机点位筛选",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "手机首屏显示候选图",
+      "passed": true,
+      "detail": 730.09375
+    },
+    {
+      "name": "手机检索视图布局",
+      "passed": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 390,
+        "clipped": []
+      }
+    },
+    {
+      "name": "五张合成场景截图",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "四组 COCO 样本可用",
+      "passed": true,
+      "detail": 4
+    },
+    {
+      "name": "批量分析 C3",
+      "passed": true,
+      "detail": "C3 新增 4 张，未检出目标 0 张。"
+    },
+    {
+      "name": "C3逐张请求本机接口",
+      "passed": true,
+      "detail": 4
+    },
+    {
+      "name": "本地图片全量索引，包含跨日帧",
+      "passed": true,
+      "detail": "本地实测 4 张　C1 × 0　C2 × 0　C3 × 4　C4 × 0"
+    },
+    {
+      "name": "逐帧显示分析耗时",
+      "passed": true,
+      "detail": [
+        815,
+        1056,
+        1086,
+        1028
+      ]
+    },
+    {
+      "name": "本地图库桌面",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      }
+    },
+    {
+      "name": "本地画面不展示文件名",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "指定点位查询本地图",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "实图提取衣着框",
+      "passed": true,
+      "detail": 3
+    },
+    {
+      "name": "实图有上衣色",
+      "passed": true,
+      "detail": "蓝上衣 / 黑下装 · 黑手提包"
+    },
+    {
+      "name": "实测颜色与点位联合检索能找回选中帧",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "其他点位无结果",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "清空本地索引",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "无页面脚本异常",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "无外部网络请求",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "stats": {
+    "analysis": [
+      {
+        "batch": "C3",
+        "frames": [
+          {
+            "status": 200,
+            "mode": "09"
+          },
+          {
+            "status": 200,
+            "mode": "09"
+          },
+          {
+            "status": 200,
+            "mode": "09"
+          },
+          {
+            "status": 200,
+            "mode": "09"
+          }
+        ]
+      }
+    ],
+    "build": "0aba4c68c4ec5df1",
+    "service": "http://127.0.0.1:18861",
+    "detector": "RF-DETR Medium",
+    "examples": {
+      "total": 10,
+      "hitsAt5": 10,
+      "hitRateAt5": 1.0,
+      "queries": [
+        {
+          "query": "下午三点后穿红外套、背黑色双肩包的人",
+          "expectedIds": [
+            "C1-1524",
+            "C3-1501",
+            "C2-1850",
+            "C4-2108",
+            "C2-1920",
+            "C4-2347"
+          ],
+          "expectedTraits": [
+            "红上衣",
+            "黑双肩包"
+          ],
+          "top5": [
+            {
+              "camera": "C4",
+              "at": "2026-12-18T23:47:00",
+              "appearance": "红上衣 / 黑下装 · 黑双肩包",
+              "id": "C4-2347",
+              "matches": true
+            },
+            {
+              "camera": "C2",
+              "at": "2026-12-18T18:50:00",
+              "appearance": "红上衣 / 黑下装 · 黑双肩包",
+              "id": "C2-1850",
+              "matches": true
+            },
+            {
+              "camera": "C1",
+              "at": "2026-12-18T15:24:00",
+              "appearance": "红上衣 / 黑下装 · 黑双肩包",
+              "id": "C1-1524",
+              "matches": true
+            },
+            {
+              "camera": "C4",
+              "at": "2026-12-18T21:08:00",
+              "appearance": "红上衣 / 灰下装 · 黑双肩包",
+              "id": "C4-2108",
+              "matches": true
+            },
+            {
+              "camera": "C2",
+              "at": "2026-12-18T19:20:00",
+              "appearance": "红上衣 / 灰下装 · 黑双肩包",
+              "id": "C2-1920",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C4-2347",
+            "C2-1850",
+            "C1-1524",
+            "C4-2108",
+            "C2-1920",
+            "C3-1501"
+          ],
+          "results": 6,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "15:00 后",
+            "红上衣",
+            "黑双肩包"
+          ],
+          "timing": "索引检索 0.6 ms"
+        },
+        {
+          "query": "上午十点半以前，二号摄像头拍到的蓝衣服",
+          "expectedIds": [
+            "C2-0942"
+          ],
+          "expectedTraits": [
+            "蓝上衣"
+          ],
+          "top5": [
+            {
+              "camera": "C2",
+              "at": "2026-12-18T09:42:00",
+              "appearance": "蓝上衣 / 灰下装 · 白手提包",
+              "id": "C2-0942",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C2-0942"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "10:30 前",
+            "C2 林荫路",
+            "蓝上衣"
+          ],
+          "timing": "索引检索 1.4 ms"
+        },
+        {
+          "query": "晚上七点到九点在东桥打黄色雨伞的人",
+          "expectedIds": [
+            "C4-2018"
+          ],
+          "expectedTraits": [
+            "黄雨伞"
+          ],
+          "top5": [
+            {
+              "camera": "C4",
+              "at": "2026-12-18T20:18:00",
+              "appearance": "黑上衣 / 蓝下装 · 黄雨伞",
+              "id": "C4-2018",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C4-2018"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "19:00–21:00",
+            "C4 东桥",
+            "黄雨伞"
+          ],
+          "timing": "索引检索 0.4 ms"
+        },
+        {
+          "query": "找一找拎红色手袋、穿灰色上衣的人",
+          "expectedIds": [
+            "C3-1607",
+            "C4-2108"
+          ],
+          "expectedTraits": [
+            "灰上衣",
+            "红手提包"
+          ],
+          "top5": [
+            {
+              "camera": "C4",
+              "at": "2026-12-18T21:08:00",
+              "appearance": "灰上衣 / 黑下装 · 红手提包",
+              "id": "C4-2108",
+              "matches": true
+            },
+            {
+              "camera": "C3",
+              "at": "2026-12-18T16:07:00",
+              "appearance": "灰上衣 / 黑下装 · 红手提包",
+              "id": "C3-1607",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C4-2108",
+            "C3-1607"
+          ],
+          "results": 2,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "红手提包",
+            "灰上衣"
+          ],
+          "timing": "索引检索 0.2 ms"
+        },
+        {
+          "query": "西门附近穿白衬衫和黑裤子的人",
+          "expectedIds": [
+            "C1-1126"
+          ],
+          "expectedTraits": [
+            "白上衣",
+            "黑下装"
+          ],
+          "top5": [
+            {
+              "camera": "C1",
+              "at": "2026-12-18T11:26:00",
+              "appearance": "白上衣 / 黑下装 · 灰行李箱",
+              "id": "C1-1126",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C1-1126"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "C1 西门",
+            "白上衣",
+            "黑下装"
+          ],
+          "timing": "索引检索 0.2 ms"
+        },
+        {
+          "query": "中午十二点至下午两点的蓝色电动车",
+          "expectedIds": [
+            "C2-1336"
+          ],
+          "expectedTraits": [
+            "蓝摩托"
+          ],
+          "top5": [
+            {
+              "camera": "C2",
+              "at": "2026-12-18T13:36:00",
+              "appearance": "蓝摩托 / 电动车",
+              "id": "C2-1336",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C2-1336"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "12:00–14:00",
+            "蓝摩托 / 电动车"
+          ],
+          "timing": "索引检索 0.8 ms"
+        },
+        {
+          "query": "穿黄夹克、背蓝书包的行人",
+          "expectedIds": [
+            "C3-1711",
+            "C2-1850"
+          ],
+          "expectedTraits": [
+            "黄上衣",
+            "蓝双肩包"
+          ],
+          "top5": [
+            {
+              "camera": "C2",
+              "at": "2026-12-18T18:50:00",
+              "appearance": "黄上衣 / 蓝下装 · 蓝双肩包",
+              "id": "C2-1850",
+              "matches": true
+            },
+            {
+              "camera": "C3",
+              "at": "2026-12-18T17:11:00",
+              "appearance": "黄上衣 / 蓝下装 · 蓝双肩包",
+              "id": "C3-1711",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C2-1850",
+            "C3-1711"
+          ],
+          "results": 2,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "黄上衣",
+            "蓝双肩包"
+          ],
+          "timing": "索引检索 0.6 ms"
+        },
+        {
+          "query": "凌晨在 C3 出现的黑色拉杆箱",
+          "expectedIds": [
+            "C3-0032"
+          ],
+          "expectedTraits": [
+            "黑行李箱"
+          ],
+          "top5": [
+            {
+              "camera": "C3",
+              "at": "2026-12-18T00:32:00",
+              "appearance": "黑行李箱",
+              "id": "C3-0032",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C3-0032"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "凌晨 00:00–06:00",
+            "C3 中央广场",
+            "黑行李箱"
+          ],
+          "timing": "索引检索 0.1 ms"
+        },
+        {
+          "query": "早上八点一刻之后穿绿衣撑伞的路人",
+          "expectedIds": [
+            "C4-0816",
+            "C3-1607"
+          ],
+          "expectedTraits": [
+            "绿上衣",
+            "雨伞"
+          ],
+          "top5": [
+            {
+              "camera": "C3",
+              "at": "2026-12-18T16:07:00",
+              "appearance": "绿上衣 / 灰下装 · 白雨伞",
+              "id": "C3-1607",
+              "matches": true
+            },
+            {
+              "camera": "C4",
+              "at": "2026-12-18T08:16:00",
+              "appearance": "绿上衣 / 灰下装 · 白雨伞",
+              "id": "C4-0816",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C3-1607",
+            "C4-0816"
+          ],
+          "results": 2,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "08:15 后",
+            "绿上衣",
+            "雨伞"
+          ],
+          "timing": "索引检索 0.2 ms"
+        },
+        {
+          "query": "16:00 到 18:30，背红色背包穿黑衣的人",
+          "expectedIds": [
+            "C4-1748",
+            "C2-1623"
+          ],
+          "expectedTraits": [
+            "黑上衣",
+            "红双肩包"
+          ],
+          "top5": [
+            {
+              "camera": "C4",
+              "at": "2026-12-18T17:48:00",
+              "appearance": "黑上衣 / 灰下装 · 红双肩包",
+              "id": "C4-1748",
+              "matches": true
+            },
+            {
+              "camera": "C2",
+              "at": "2026-12-18T16:23:00",
+              "appearance": "黑上衣 / 灰下装 · 红双肩包",
+              "id": "C2-1623",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C4-1748",
+            "C2-1623"
+          ],
+          "results": 2,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "16:00–18:30",
+            "红双肩包",
+            "黑上衣"
+          ],
+          "timing": "索引检索 0.5 ms"
+        }
+      ]
+    },
+    "additional": {
+      "total": 10,
+      "hitsAt5": 10,
+      "hitRateAt5": 1.0,
+      "queries": [
+        {
+          "query": "十点之前在林荫路，穿蓝色衬衣拎白色手提袋",
+          "expectedIds": [
+            "C2-0942"
+          ],
+          "expectedTraits": [
+            "蓝上衣",
+            "白手提包"
+          ],
+          "top5": [
+            {
+              "camera": "C2",
+              "at": "2026-12-18T09:42:00",
+              "appearance": "蓝上衣 / 灰下装 · 白手提包",
+              "id": "C2-0942",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C2-0942"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "10:00 前",
+            "C2 林荫路",
+            "蓝上衣",
+            "白手提包"
+          ],
+          "timing": "索引检索 0.2 ms"
+        },
+        {
+          "query": "中央广场零点至一点，紫外套配灰裤子，旁边有蓝色旅行箱",
+          "expectedIds": [
+            "C3-0032"
+          ],
+          "expectedTraits": [
+            "紫上衣",
+            "灰下装",
+            "蓝行李箱"
+          ],
+          "top5": [
+            {
+              "camera": "C3",
+              "at": "2026-12-18T00:32:00",
+              "appearance": "紫上衣 / 灰下装 · 蓝行李箱",
+              "id": "C3-0032",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C3-0032"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "00:00–01:00",
+            "C3 中央广场",
+            "紫上衣",
+            "灰下装",
+            "蓝行李箱"
+          ],
+          "timing": "索引检索 0.2 ms"
+        },
+        {
+          "query": "找穿米色衣服、手拿绿手包的行人",
+          "expectedIds": [
+            "C4-0816",
+            "C4-2347"
+          ],
+          "expectedTraits": [
+            "米上衣",
+            "绿手提包"
+          ],
+          "top5": [
+            {
+              "camera": "C4",
+              "at": "2026-12-18T23:47:00",
+              "appearance": "米上衣 / 蓝下装 · 绿手提包",
+              "id": "C4-2347",
+              "matches": true
+            },
+            {
+              "camera": "C4",
+              "at": "2026-12-18T08:16:00",
+              "appearance": "米上衣 / 蓝下装 · 绿手提包",
+              "id": "C4-0816",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C4-2347",
+            "C4-0816"
+          ],
+          "results": 2,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "米上衣",
+            "绿手提包"
+          ],
+          "timing": "索引检索 0.2 ms"
+        },
+        {
+          "query": "傍晚六点半以后在二号镜头背蓝双肩背包的黄衣行人",
+          "expectedIds": [
+            "C2-1850"
+          ],
+          "expectedTraits": [
+            "黄上衣",
+            "蓝双肩包"
+          ],
+          "top5": [
+            {
+              "camera": "C2",
+              "at": "2026-12-18T18:50:00",
+              "appearance": "黄上衣 / 蓝下装 · 蓝双肩包",
+              "id": "C2-1850",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C2-1850"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "18:30 后",
+            "C2 林荫路",
+            "蓝双肩包",
+            "黄上衣"
+          ],
+          "timing": "索引检索 0.2 ms"
+        },
+        {
+          "query": "四号摄像头，晚上八点左右撑黄伞、穿黑上装的路人",
+          "expectedIds": [
+            "C4-2018"
+          ],
+          "expectedTraits": [
+            "黄雨伞",
+            "黑上衣"
+          ],
+          "top5": [
+            {
+              "camera": "C4",
+              "at": "2026-12-18T20:18:00",
+              "appearance": "黑上衣 / 蓝下装 · 黄雨伞",
+              "id": "C4-2018",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C4-2018"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "20:00–21:00（止点除外）",
+            "C4 东桥",
+            "黄雨伞",
+            "黑上衣"
+          ],
+          "timing": "索引检索 0.3 ms"
+        },
+        {
+          "query": "下午两点到三点在西门，红衣蓝裤配黄色书包",
+          "expectedIds": [
+            "C1-1451"
+          ],
+          "expectedTraits": [
+            "红上衣",
+            "蓝下装",
+            "黄双肩包"
+          ],
+          "top5": [
+            {
+              "camera": "C1",
+              "at": "2026-12-18T14:51:00",
+              "appearance": "红上衣 / 蓝下装 · 黄双肩包",
+              "id": "C1-1451",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C1-1451"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "14:00–15:00",
+            "C1 西门",
+            "红上衣",
+            "蓝下装",
+            "黄双肩包"
+          ],
+          "timing": "索引检索 0.2 ms"
+        },
+        {
+          "query": "找一下夜间的灰外套和红色斜挎包",
+          "expectedIds": [
+            "C4-2108"
+          ],
+          "expectedTraits": [
+            "灰上衣",
+            "红手提包"
+          ],
+          "top5": [
+            {
+              "camera": "C4",
+              "at": "2026-12-18T21:08:00",
+              "appearance": "灰上衣 / 黑下装 · 红手提包",
+              "id": "C4-2108",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C4-2108"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "夜间 18:00–06:00",
+            "灰上衣",
+            "红手提包"
+          ],
+          "timing": "索引检索 0.3 ms"
+        },
+        {
+          "query": "C2 中午经过的蓝色电瓶车",
+          "expectedIds": [
+            "C2-1336"
+          ],
+          "expectedTraits": [
+            "蓝摩托"
+          ],
+          "top5": [
+            {
+              "camera": "C2",
+              "at": "2026-12-18T13:36:00",
+              "appearance": "蓝摩托 / 电动车",
+              "id": "C2-1336",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C2-1336"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "中午 11:00–14:00",
+            "C2 林荫路",
+            "蓝摩托 / 电动车"
+          ],
+          "timing": "索引检索 0.2 ms"
+        },
+        {
+          "query": "穿白衣拖着银灰色拉杆箱，时间在上午十一点之后",
+          "expectedIds": [
+            "C1-1126",
+            "C4-2018"
+          ],
+          "expectedTraits": [
+            "白上衣",
+            "灰行李箱"
+          ],
+          "top5": [
+            {
+              "camera": "C4",
+              "at": "2026-12-18T20:18:00",
+              "appearance": "白上衣 / 黑下装 · 灰行李箱",
+              "id": "C4-2018",
+              "matches": true
+            },
+            {
+              "camera": "C1",
+              "at": "2026-12-18T11:26:00",
+              "appearance": "白上衣 / 黑下装 · 灰行李箱",
+              "id": "C1-1126",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C4-2018",
+            "C1-1126"
+          ],
+          "results": 2,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "11:00 后",
+            "白上衣",
+            "灰行李箱"
+          ],
+          "timing": "索引检索 0.5 ms"
+        },
+        {
+          "query": "晚十一点半到凌晨一点之间，红外套黑裤子背黑包",
+          "expectedIds": [
+            "C4-2347"
+          ],
+          "expectedTraits": [
+            "红上衣",
+            "黑下装",
+            "黑双肩包"
+          ],
+          "top5": [
+            {
+              "camera": "C4",
+              "at": "2026-12-18T23:47:00",
+              "appearance": "红上衣 / 黑下装 · 黑双肩包",
+              "id": "C4-2347",
+              "matches": true
+            }
+          ],
+          "returnedIds": [
+            "C4-2347"
+          ],
+          "results": 1,
+          "hit": true,
+          "exactSet": true,
+          "firstRank": 1,
+          "parsed": [
+            "23:30–01:00（跨夜）",
+            "红上衣",
+            "黑下装",
+            "黑包袋"
+          ],
+          "timing": "索引检索 0.2 ms"
+        }
+      ]
+    },
+    "naturalVariants": {
+      "total": 6,
+      "passed": 6,
+      "queries": [
+        {
+          "query": "在东桥，早上八点到九点之间，找穿米色衣服、手拿绿手包的行人",
+          "expected": [
+            "C4-0816"
+          ],
+          "actual": [
+            "C4-0816"
+          ],
+          "parsed": [
+            "08:00–09:00",
+            "C4 东桥",
+            "米上衣",
+            "绿手提包"
+          ],
+          "passed": true
+        },
+        {
+          "query": "夜间在中央广场拍到的黑色箱包",
+          "expected": [
+            "C3-0032"
+          ],
+          "actual": [
+            "C3-0032"
+          ],
+          "parsed": [
+            "夜间 18:00–06:00",
+            "C3 中央广场",
+            "黑箱包"
+          ],
+          "passed": true
+        },
+        {
+          "query": "C4 晚上十一点半到凌晨一点之间，米色外套配蓝裤子、手拿着绿色手提包",
+          "expected": [
+            "C4-2347"
+          ],
+          "actual": [
+            "C4-2347"
+          ],
+          "parsed": [
+            "23:30–01:00（跨夜）",
+            "C4 东桥",
+            "米上衣",
+            "蓝下装",
+            "绿手提包"
+          ],
+          "passed": true
+        },
+        {
+          "query": "下午四点到六点在林荫路，穿黑色上衣背红色书包的人",
+          "expected": [
+            "C2-1623"
+          ],
+          "actual": [
+            "C2-1623"
+          ],
+          "parsed": [
+            "16:00–18:00",
+            "C2 林荫路",
+            "黑上衣",
+            "红双肩包"
+          ],
+          "passed": true
+        },
+        {
+          "query": "在西门，下午两点至三点，穿大红外套、蓝裤子，背黄色书包的行人",
+          "expected": [
+            "C1-1451"
+          ],
+          "actual": [
+            "C1-1451"
+          ],
+          "parsed": [
+            "14:00–15:00",
+            "C1 西门",
+            "红上衣",
+            "蓝下装",
+            "黄双肩包"
+          ],
+          "passed": true
+        },
+        {
+          "query": "找一下晚上八点在东桥，穿黑色上装撑黄色伞的人",
+          "expected": [
+            "C4-2018"
+          ],
+          "actual": [
+            "C4-2018"
+          ],
+          "parsed": [
+            "20:00–21:00（止点除外）",
+            "C4 东桥",
+            "黑上衣",
+            "黄雨伞"
+          ],
+          "passed": true
+        }
+      ]
+    },
+    "rejectedQueries": {
+      "total": 11,
+      "rejected": 11,
+      "queries": [
+        {
+          "query": "不要穿红色上衣的人",
+          "expectedMessage": "否定",
+          "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+          "results": 0,
+          "passed": true
+        },
+        {
+          "query": "穿红色上衣但不背黑色双肩包的人",
+          "expectedMessage": "否定",
+          "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+          "results": 0,
+          "passed": true
+        },
+        {
+          "query": "没有背黑色双肩包的行人",
+          "expectedMessage": "否定",
+          "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+          "results": 0,
+          "passed": true
+        },
+        {
+          "query": "东桥未携带绿手包的米色衣服行人",
+          "expectedMessage": "否定",
+          "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+          "results": 0,
+          "passed": true
+        },
+        {
+          "query": "排除黑包，只看红衣",
+          "expectedMessage": "否定",
+          "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+          "results": 0,
+          "passed": true
+        },
+        {
+          "query": "C5 的蓝外套",
+          "expectedMessage": "C1 至 C4",
+          "message": "请选择 C1 至 C4",
+          "results": 0,
+          "passed": true
+        },
+        {
+          "query": "25:75 西门的黄雨伞",
+          "expectedMessage": "检查时分",
+          "message": "请检查时分范围",
+          "results": 0,
+          "passed": true
+        },
+        {
+          "query": "红衣或蓝衣的人",
+          "expectedMessage": "否定",
+          "message": "暂不支持否定、排除或多选查询，请使用单组肯定条件检索",
+          "results": 0,
+          "passed": true
+        },
+        {
+          "query": "穿红衣开车的人",
+          "expectedMessage": "暂不支持条件",
+          "message": "暂不支持条件「开车」，请只用衣着颜色、物件、点位或时间",
+          "results": 0,
+          "passed": true
+        },
+        {
+          "query": "帮我找戴墨镜穿红色上衣的人",
+          "expectedMessage": "暂不支持条件",
+          "message": "暂不支持条件「墨镜」，请只用衣着颜色、物件、点位或时间",
+          "results": 0,
+          "passed": true
+        },
+        {
+          "query": "C2和东桥的红衣人",
+          "expectedMessage": "多个点位",
+          "message": "查询中包含多个点位，请保留一个",
+          "results": 0,
+          "passed": true
+        }
+      ]
+    },
+    "exportedJpegs": 10,
+    "singleExport": {
+      "name": "候选图.jpg",
+      "bytes": 35931,
+      "valid": true
+    },
+    "localTimesMs": [
+      815,
+      1056,
+      1086,
+      1028
+    ],
+    "framesWithPerson": 3
+  },
+  "limitations": [
+    "内置示例与额外编写的十条描述均使用固定合成图库。前五中有期望帧且目标外观符合才算一次命中，结果不能代替导师盲测。",
+    "检索只支持衣着、物件、点位和时段。否定、多选及未识别条件会清空候选并显示提示。相邻物件框关联及颜色受遮挡与光照影响。",
+    "实际换图用本地 COCO 图片验证索引流程，点位与时间由人工指定。",
+    "索引耗时由各条查询现场读取，未包括图片分析、渲染与下载。"
+  ],
+  "scenes": [
+    {
+      "name": "一句话检索",
+      "file": "01-一句话检索.png",
+      "width": 1440,
+      "height": 1236,
+      "source": "AI 合成示意"
+    },
+    {
+      "name": "中文查询示例",
+      "file": "02-中文查询示例.png",
+      "width": 1440,
+      "height": 1367,
+      "source": "AI 合成示意"
+    },
+    {
+      "name": "时间和点位筛选",
+      "file": "03-时间和点位筛选.png",
+      "width": 1440,
+      "height": 960,
+      "source": "AI 合成示意"
+    },
+    {
+      "name": "候选图人工复核",
+      "file": "04-候选图人工复核.png",
+      "width": 1440,
+      "height": 960,
+      "source": "AI 合成示意"
+    },
+    {
+      "name": "手机检索视图",
+      "file": "05-手机检索视图.png",
+      "width": 390,
+      "height": 2775,
+      "source": "AI 合成示意"
+    }
+  ]
+}

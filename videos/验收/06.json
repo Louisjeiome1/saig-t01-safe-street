@@ -1,0 +1,100 @@
+{
+  "topic": "06",
+  "title": "管制刀具类物品识别",
+  "file": "06-管制刀具类物品识别.mp4",
+  "durationSeconds": 219.8,
+  "sizeBytes": 3506583,
+  "sizeMiB": 3.34,
+  "codec": "h264",
+  "width": 1440,
+  "height": 1000,
+  "audio": "无声画面演示，配套中文分镜稿",
+  "sourceRecordingSha256": "561986b59336ced751bff60f792154db5c7a7cb2643daca0acc4da0ccc783b57",
+  "mp4Sha256": "e4fff46db9adc39da3efa4a3e71482a1153afa5cf4a8e69e8d973dddbeab1517",
+  "productCommit": "f9561d05fccaf9aac9579ebd5c5d71a4859d181e",
+  "recordingResult": {
+    "topic": "06",
+    "passed": true,
+    "video": "tmp/t01/demos/video/06.webm",
+    "videoSha256": "561986b59336ced751bff60f792154db5c7a7cb2643daca0acc4da0ccc783b57",
+    "durationSeconds": 219.8,
+    "metadata": {
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "width": 1440,
+          "height": 1000,
+          "nb_read_frames": "5495",
+          "full_stream_decode_ok": true
+        }
+      ],
+      "format": {
+        "duration": "219.8",
+        "size": "25448663"
+      }
+    },
+    "recordingMethod": "Playwright Chromium 真实页面与控件录制，包含本机真实源码、目录与 Git 信息",
+    "syntheticOnly": true,
+    "manualReviewRequired": true,
+    "repository": {
+      "path": "C:\\Users\\chen\\Documents\\ChatGPT\\SAIG\\release\\t01-repository",
+      "branch": "main",
+      "remote": "origin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (fetch)\norigin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (push)",
+      "latest_commit": "f9561d0 Deliver SAIG T01 offline image analysis suite",
+      "url": "https://github.com/Louisjeiome1/saig-t01-safe-street"
+    },
+    "previewMontage": "tmp/t01/demos/preview/06-contact.jpg",
+    "previewFrameSha256": [
+      "b7b18820b83837983b59e9c350e7379dc3d286ccb024b3edb597bad4616e8d12",
+      "bdf62b95fe3ac06ea534223c60254e65aeca00bda13209f0cd1ad6933f9b9f9c",
+      "846ee949e94a6d6ef3fc35310256a0c5e51616f4eba6dd52bbb5ee18f1f9bedd",
+      "26d041f894c6c1f36fd625cd74d87a228be0d9cb8775f7fb201f556594d9b2ee",
+      "2b0f6626e34860fbd128f13a4e52667f549502956cadc25d73fbac8c651800f8",
+      "dc51bbf86b3e66a9370ba91359dfd46db1b2806890c84b684a1bbb81b998b177"
+    ],
+    "checks": [
+      {
+        "name": "时长在 3–5 分钟",
+        "passed": true,
+        "actual": 219.8
+      },
+      {
+        "name": "WebM 关键帧可正常解码",
+        "passed": true,
+        "actual": 6
+      },
+      {
+        "name": "抽样画面有变化",
+        "passed": true,
+        "actual": 6
+      },
+      {
+        "name": "合成演示和人工复核口径",
+        "passed": true,
+        "actual": "录制脚本已断言"
+      },
+      {
+        "name": "公开仓库与真实本地提交",
+        "passed": true,
+        "actual": "f9561d0 Deliver SAIG T01 offline image analysis suite"
+      }
+    ],
+    "visualInspection": "六帧拼图已目检，画面非空，后半段含代码与仓库声明",
+    "generatedAt": "2026-12-19T16:19:03",
+    "limitations": "功能录屏不替代导师换图、真实事件测试或现场评分。合成画面不是实际监控素材。"
+  },
+  "checks": {
+    "时长为3至5分钟": true,
+    "文件小于100MB": true,
+    "H264视频可完整解码": true,
+    "六个抽帧画面具有变化": true,
+    "分辨率为1440x1000": true,
+    "录制页面无脚本异常": true,
+    "录制页面无第三方请求": true
+  },
+  "passed": true,
+  "preview": "抽帧/06-contact.jpg",
+  "visualInspection": "待最终抽帧目检",
+  "generatedAt": "2026-12-19T16:36:44",
+  "limitations": "画面使用合成素材。功能录屏不替代导师换图、真实事件测试或现场评分。"
+}

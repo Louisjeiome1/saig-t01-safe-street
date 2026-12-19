@@ -652,6 +652,7 @@
 
     document.getElementById("camera").addEventListener("change", function () {
       state.camera = this.value;
+      updateResultPanel();
       render();
     });
     document.getElementById("captureAt").addEventListener("change", function () {

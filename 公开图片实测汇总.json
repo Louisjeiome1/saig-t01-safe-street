@@ -2,76 +2,76 @@
   "sample": {
     "01": {
       "size": 24,
-      "avgMs": 265.2,
-      "maxMs": 328.2,
+      "avgMs": 685.7,
+      "maxMs": 878.3,
       "over1s": 0,
-      "P95": 283.2,
-      "maxServer": 301.57,
+      "P95": 856.1,
+      "maxServer": 874.66,
       "count": {
-        "mape": 8.77,
+        "mape": 9.37,
         "exact": 10,
         "within10": 11,
         "total": 15,
         "actual": 63,
-        "predicted": 60
+        "predicted": 63
       },
       "crowd": {
-        "mape": 14.71,
+        "mape": 15.47,
         "exact": 2,
         "within10": 5,
         "total": 12,
         "actual": 99,
-        "predicted": 90
+        "predicted": 93
       }
     },
     "02": {
       "size": 28,
-      "avgMs": 255.4,
-      "maxMs": 294.5,
+      "avgMs": 313.9,
+      "maxMs": 470.4,
       "over1s": 0,
-      "P95": 276.2,
-      "maxServer": 269.07,
+      "P95": 353.4,
+      "maxServer": 444.76,
       "IoU50": {
         "B": {
-          "tp": 13,
+          "tp": 12,
           "fp": 3,
-          "fn": 2,
-          "precision": 81.25,
-          "recall": 86.67,
-          "F1": 83.87
+          "fn": 3,
+          "precision": 80.0,
+          "recall": 80.0,
+          "F1": 80.0
         },
         "M": {
           "tp": 21,
-          "fp": 1,
+          "fp": 4,
           "fn": 4,
-          "precision": 95.45,
+          "precision": 84.0,
           "recall": 84.0,
-          "F1": 89.36
+          "F1": 84.0
         },
         "P": {
-          "tp": 58,
-          "fp": 4,
-          "fn": 15,
-          "precision": 93.55,
-          "recall": 79.45,
-          "F1": 85.93
+          "tp": 62,
+          "fp": 12,
+          "fn": 11,
+          "precision": 83.78,
+          "recall": 84.93,
+          "F1": 84.35
         },
         "all": {
-          "tp": 92,
-          "fp": 8,
-          "fn": 21,
-          "precision": 92.0,
-          "recall": 81.42,
-          "F1": 86.38
+          "tp": 95,
+          "fp": 19,
+          "fn": 18,
+          "precision": 83.33,
+          "recall": 84.07,
+          "F1": 83.7
         }
       }
     },
     "06": {
       "size": 20,
-      "avgMs": 271.1,
-      "maxMs": 285.1,
-      "over1s": 0,
-      "maxServer": 282.64,
+      "avgMs": 654.5,
+      "maxMs": 1227.2,
+      "over1s": 2,
+      "maxServer": 727.84,
       "0.25": {
         "positive": 10,
         "hit": 9,
@@ -82,71 +82,71 @@
     },
     "03": {
       "size": 12,
-      "avgMs": 294.0,
-      "maxMs": 351.2,
+      "avgMs": 290.2,
+      "maxMs": 317.1,
       "over1s": 0,
-      "P95": 334.1,
-      "maxServer": 331.46,
+      "P95": 315.0,
+      "maxServer": 314.79,
       "person": 80,
       "pose": 47
     },
     "04": {
       "size": 12,
-      "avgMs": 307.4,
-      "maxMs": 372.6,
+      "avgMs": 317.1,
+      "maxMs": 360.7,
       "over1s": 0,
-      "P95": 337.0,
-      "maxServer": 327.65,
+      "P95": 344.5,
+      "maxServer": 334.62,
       "person": 80,
       "pose": 47
     },
     "05": {
       "size": 12,
-      "avgMs": 275.4,
-      "maxMs": 293.9,
+      "avgMs": 565.6,
+      "maxMs": 626.2,
       "over1s": 0,
-      "P95": 289.6,
-      "maxServer": 271.86,
-      "person": 90,
+      "P95": 625.8,
+      "maxServer": 622.85,
+      "person": 93,
       "pose": 0
     },
     "07": {
       "size": 19,
-      "avgMs": 328.4,
-      "maxMs": 508.6,
+      "avgMs": 575.6,
+      "maxMs": 774.3,
       "over1s": 0,
-      "P95": 476.4,
-      "maxServer": 379.18,
-      "person": 54,
+      "P95": 637.4,
+      "maxServer": 734.46,
+      "person": 55,
       "pose": 0
     },
     "08": {
       "size": 19,
-      "avgMs": 279.9,
-      "maxMs": 313.0,
+      "avgMs": 304.6,
+      "maxMs": 395.5,
       "over1s": 0,
-      "P95": 305.6,
-      "maxServer": 293.44,
+      "P95": 371.4,
+      "maxServer": 369.29,
       "cover": 0,
       "parcel": 0
     },
     "09": {
       "size": 19,
-      "avgMs": 267.4,
-      "maxMs": 296.3,
+      "avgMs": 542.8,
+      "maxMs": 702.5,
       "over1s": 0,
-      "P95": 288.4,
-      "maxServer": 268.41,
-      "person": 54,
+      "P95": 691.2,
+      "maxServer": 680.25,
+      "person": 55,
       "pose": 0
     },
     "10": {
       "size": 19,
-      "avgMs": 253.5,
-      "maxMs": 297.2,
+      "avgMs": 264.9,
+      "maxMs": 280.6,
       "over1s": 0,
-      "P95": 266.3,
-      "maxServer": 270.48,
+      "P95": 278.1,
+      "maxServer": 256.66,
       "person": 50,
       "pose": 0
     }
@@ -154,26 +154,26 @@
   "holdout": {
     "01": {
       "size": 58,
-      "avgMs": 258.1,
-      "maxMs": 299.9,
+      "avgMs": 509.7,
+      "maxMs": 602.3,
       "over1s": 0,
-      "P95": 276.3,
-      "maxServer": 273.17,
+      "P95": 557.1,
+      "maxServer": 586.57,
       "count2": {
-        "mape": 12.59,
+        "mape": 11.39,
         "exact": 20,
         "within10": 20,
         "total": 30,
         "actual": 90,
-        "predicted": 85
+        "predicted": 88
       },
       "dense2": {
-        "mape": 17.33,
-        "exact": 4,
-        "within10": 8,
+        "mape": 17.86,
+        "exact": 5,
+        "within10": 7,
         "total": 20,
         "actual": 175,
-        "predicted": 160
+        "predicted": 165
       },
       "empty": {
         "mape": null,
@@ -186,52 +186,52 @@
     },
     "02": {
       "size": 25,
-      "avgMs": 250.7,
-      "maxMs": 268.8,
+      "avgMs": 268.5,
+      "maxMs": 319.6,
       "over1s": 0,
-      "P95": 265.0,
-      "maxServer": 246.35,
+      "P95": 300.1,
+      "maxServer": 302.88,
       "IoU50": {
         "B": {
-          "tp": 5,
-          "fp": 3,
-          "fn": 0,
-          "precision": 62.5,
-          "recall": 100.0,
-          "F1": 76.92
+          "tp": 4,
+          "fp": 2,
+          "fn": 1,
+          "precision": 66.67,
+          "recall": 80.0,
+          "F1": 72.73
         },
         "M": {
-          "tp": 65,
-          "fp": 8,
-          "fn": 23,
-          "precision": 89.04,
-          "recall": 73.86,
-          "F1": 80.75
+          "tp": 67,
+          "fp": 10,
+          "fn": 21,
+          "precision": 87.01,
+          "recall": 76.14,
+          "F1": 81.21
         },
         "P": {
           "tp": 35,
-          "fp": 5,
+          "fp": 6,
           "fn": 10,
-          "precision": 87.5,
+          "precision": 85.37,
           "recall": 77.78,
-          "F1": 82.35
+          "F1": 81.4
         },
         "all": {
-          "tp": 105,
-          "fp": 16,
-          "fn": 33,
-          "precision": 86.78,
-          "recall": 76.09,
-          "F1": 81.08
+          "tp": 106,
+          "fp": 18,
+          "fn": 32,
+          "precision": 85.48,
+          "recall": 76.81,
+          "F1": 80.92
         }
       }
     },
     "06": {
       "size": 53,
-      "avgMs": 263.0,
-      "maxMs": 304.9,
+      "avgMs": 512.1,
+      "maxMs": 778.2,
       "over1s": 0,
-      "maxServer": 286.61,
+      "maxServer": 754.09,
       "0.25": {
         "positive": 18,
         "hit": 15,
@@ -244,26 +244,26 @@
   "reserve": {
     "01": {
       "size": 128,
-      "avgMs": 257.0,
-      "maxMs": 297.2,
-      "over1s": 0,
-      "P95": 272.4,
-      "maxServer": 270.34,
+      "avgMs": 590.7,
+      "maxMs": 1099.6,
+      "over1s": 3,
+      "P95": 830.0,
+      "maxServer": 775.61,
       "count3": {
-        "mape": 10.87,
+        "mape": 11.31,
         "exact": 62,
         "within10": 62,
         "total": 82,
         "actual": 274,
-        "predicted": 283
+        "predicted": 288
       },
       "dense3": {
-        "mape": 19.52,
+        "mape": 20.26,
         "exact": 13,
-        "within10": 16,
+        "within10": 14,
         "total": 35,
         "actual": 310,
-        "predicted": 279
+        "predicted": 280
       },
       "empty3": {
         "mape": null,
@@ -276,11 +276,11 @@
     },
     "02": {
       "size": 66,
-      "avgMs": 255.1,
-      "maxMs": 282.9,
+      "avgMs": 279.7,
+      "maxMs": 398.4,
       "over1s": 0,
-      "P95": 271.9,
-      "maxServer": 255.36,
+      "P95": 345.0,
+      "maxServer": 374.92,
       "IoU50": {
         "B": {
           "tp": 5,
@@ -291,41 +291,41 @@
           "F1": 90.91
         },
         "M": {
-          "tp": 174,
-          "fp": 40,
-          "fn": 64,
-          "precision": 81.31,
-          "recall": 73.11,
-          "F1": 76.99
+          "tp": 188,
+          "fp": 48,
+          "fn": 50,
+          "precision": 79.66,
+          "recall": 78.99,
+          "F1": 79.32
         },
         "P": {
-          "tp": 121,
-          "fp": 45,
-          "fn": 74,
-          "precision": 72.89,
-          "recall": 62.05,
-          "F1": 67.04
+          "tp": 140,
+          "fp": 50,
+          "fn": 55,
+          "precision": 73.68,
+          "recall": 71.79,
+          "F1": 72.73
         },
         "all": {
-          "tp": 300,
-          "fp": 86,
-          "fn": 138,
-          "precision": 77.72,
-          "recall": 68.49,
-          "F1": 72.82
+          "tp": 333,
+          "fp": 99,
+          "fn": 105,
+          "precision": 77.08,
+          "recall": 76.03,
+          "F1": 76.55
         }
       }
     },
     "06": {
       "size": 9,
-      "avgMs": 270.7,
-      "maxMs": 287.5,
+      "avgMs": 518.4,
+      "maxMs": 554.0,
       "over1s": 0,
-      "maxServer": 252.33,
+      "maxServer": 527.79,
       "0.25": {
         "positive": 7,
-        "hit": 1,
-        "alerted": 3,
+        "hit": 2,
+        "alerted": 4,
         "negative": 2,
         "false": 0
       }

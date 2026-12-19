@@ -246,7 +246,7 @@
       title: '大客流 · ' + data.level + '密度提示',
       detail: $('origin').textContent + '，区域 ' + data.count + ' 人，按 ' + data.area +
         ' ㎡ 换算为 ' + data.density.toFixed(1) + ' 人/百㎡。' + $('advice').textContent,
-      camera: data.camera, canvas: $('view'), at: data.time
+      camera: data.camera, canvas: $('view'), at: data.time.slice(0, 19)
     });
   };
   $('export').onclick = () => {

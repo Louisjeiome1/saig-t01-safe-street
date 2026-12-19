@@ -1,0 +1,103 @@
+{
+  "topic": "09",
+  "title": "用一句话查抓拍图片",
+  "file": "09-用一句话查抓拍图片.mp4",
+  "durationSeconds": 207.12,
+  "sizeBytes": 4123563,
+  "sizeMiB": 3.93,
+  "codec": "h264",
+  "width": 1440,
+  "height": 1000,
+  "audio": "无声画面演示，配套中文分镜稿",
+  "sourceRecordingSha256": "54f1b64cceda0c44d33e415b3f3f48da4c2ba49f8cb50b9affc7e7f05a4e9484",
+  "mp4Sha256": "6ac27291eea20aa326c2267c399aba22d8fb6bc4abfd4af7d61f145b357fd8b9",
+  "productCommit": "f9561d05fccaf9aac9579ebd5c5d71a4859d181e",
+  "recordingResult": {
+    "topic": "09",
+    "passed": true,
+    "video": "tmp/t01/demos/video/09.webm",
+    "videoSha256": "54f1b64cceda0c44d33e415b3f3f48da4c2ba49f8cb50b9affc7e7f05a4e9484",
+    "durationSeconds": 207.12,
+    "metadata": {
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "width": 1440,
+          "height": 1000,
+          "nb_read_frames": "5178",
+          "full_stream_decode_ok": true
+        }
+      ],
+      "format": {
+        "duration": "207.12",
+        "size": "30836290"
+      }
+    },
+    "recordingMethod": "Playwright Chromium 真实页面与控件录制，包含本机真实源码、目录与 Git 信息",
+    "syntheticOnly": true,
+    "manualReviewRequired": true,
+    "repository": {
+      "path": "C:\\Users\\chen\\Documents\\ChatGPT\\SAIG\\release\\t01-repository",
+      "branch": "main",
+      "remote": "origin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (fetch)\norigin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (push)",
+      "latest_commit": "f9561d0 Deliver SAIG T01 offline image analysis suite",
+      "url": "https://github.com/Louisjeiome1/saig-t01-safe-street"
+    },
+    "previewMontage": "tmp/t01/demos/preview/09-contact.jpg",
+    "previewFrameSha256": [
+      "d9a5c7bc55ede16e8f78438c84ef0f7acf35d4b75b6a316d94b19b8b5c2855e1",
+      "17e5ef5c1938f7d574c714eb8494540dd51344ed451e0d3c8d75b39147fa7b75",
+      "674c190fd9a51a97c6d2ccf871de4eaa9c956ae4638a6adfefc285a4360c6c86",
+      "7221e251c73a52f65cb0044708579c94d0b990414807b370cdddd83a8725a1c7",
+      "7e3587d0f946fa46e1ef55a17e6dd5edf12bc4f1e3a7bb1f2d026ff9211fbacf",
+      "f737b758223728045b2d650a7b588fe01bbdeeda0efd184ab2b8fae4800d08f1"
+    ],
+    "checks": [
+      {
+        "name": "时长在 3–5 分钟",
+        "passed": true,
+        "actual": 207.12
+      },
+      {
+        "name": "WebM 关键帧可正常解码",
+        "passed": true,
+        "actual": 6
+      },
+      {
+        "name": "抽样画面有变化",
+        "passed": true,
+        "actual": 6
+      },
+      {
+        "name": "合成演示和人工复核口径",
+        "passed": true,
+        "actual": "录制脚本已断言"
+      },
+      {
+        "name": "公开仓库与真实本地提交",
+        "passed": true,
+        "actual": "f9561d0 Deliver SAIG T01 offline image analysis suite"
+      }
+    ],
+    "visualInspection": "六帧拼图已目检，中文查询、候选放大、前后端源码与正式Git/AI声明清晰可见",
+    "generatedAt": "2026-12-19T15:59:00",
+    "limitations": "功能录屏不替代导师换图、真实事件测试或现场评分。合成画面不是实际监控素材。",
+    "recordingComplete": true,
+    "audio": "无声WebM，配套中文分镜稿供参赛者按画面配音",
+    "interactionVerification": "实际录制脚本已逐项断言；#10九条均通过正常来源页面确认送交并核对Desk证据"
+  },
+  "checks": {
+    "时长为3至5分钟": true,
+    "文件小于100MB": true,
+    "H264视频可完整解码": true,
+    "六个抽帧画面具有变化": true,
+    "分辨率为1440x1000": true,
+    "录制页面无脚本异常": true,
+    "录制页面无第三方请求": true
+  },
+  "passed": true,
+  "preview": "抽帧/09-contact.jpg",
+  "visualInspection": "待最终抽帧目检",
+  "generatedAt": "2026-12-19T16:00:51",
+  "limitations": "画面使用合成素材。功能录屏不替代导师换图、真实事件测试或现场评分。"
+}

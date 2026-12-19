@@ -49,6 +49,7 @@
     flow: { positive: 0, negative: 0 },
     alerts: [],
     zones: [],
+    demoZones: [],
     line: null,
     playing: false,
     timer: null,
@@ -457,11 +458,11 @@
   }
 
   function applyDemoZones(scene) {
-    var changed = false;
-    if (!state.zones.length && scene.demoZones) {
-      state.zones = scene.demoZones.map(function (zone) {
+    state.zones = state.zones.filter(function (zone) { return !zone.demo; });
+    state.demoZones = !state.zones.length ? (scene.demoZones || []).map(function (zone, index) {
         return {
-          id: 'z' + Date.now() + Math.random().toString(36).slice(2, 6),
+          id: 'demo-' + scene.name + '-' + index,
+          demo: true,
           type: zone.type,
           x: zone.x,
           y: zone.y,
@@ -469,23 +470,24 @@
           h: zone.h,
           name: ZONE_LABEL[zone.type]
         };
-      });
-      changed = true;
+    }) : [];
+    // A demo line must not become a user-authored rule for imported images.
+    if (state.line && state.line.demo) {
+      state.line = null;
+      saveLine();
     }
     if (!state.line && scene.line) {
       state.line = {
+        demo: true,
         x1: scene.line.x1,
         y1: scene.line.y1,
         x2: scene.line.x2,
         y2: scene.line.y2,
         name: '穿线'
       };
-      changed = true;
-    }
-    if (changed) {
-      saveZones();
       saveLine();
     }
+    saveZones();
   }
 
   function loadImageSequence(files) {
@@ -503,6 +505,11 @@
     elements.sourceLabel.textContent = '本地图片 · 模型识别中';
     state.frames = [];
     state.source = 'image';
+    state.zones = state.zones.filter(function (zone) { return !zone.demo; });
+    state.demoZones = [];
+    state.line = null;
+    saveZones();
+    saveLine();
 
     var chain = Promise.resolve();
     list.forEach(function (file) {
@@ -590,7 +597,7 @@
 
       var isVehicle = track.ruleClass !== 'person';
 
-      state.zones.forEach(function (zone) {
+      state.zones.concat(state.demoZones).forEach(function (zone) {
         if (track.zoneHits[zone.id]) return;
         if (!pointInRect(track.fx, track.fy, zone)) return;
         if (!isVehicle) return;
@@ -744,7 +751,7 @@
   }
 
   function drawZones() {
-    state.zones.forEach(function (zone) {
+    state.zones.concat(state.demoZones).forEach(function (zone) {
       var x = zone.x * canvas.width;
       var y = zone.y * canvas.height;
       var w = zone.w * canvas.width;
@@ -941,6 +948,7 @@
       if (params.nearMeters) state.nearMeters = params.nearMeters;
     } catch (error) {
       state.zones = [];
+      state.demoZones = [];
       state.line = null;
     }
     elements.interval.value = state.interval;
@@ -1136,14 +1144,13 @@
       var detail = '本帧机动车 ' + state.counts.motor + '、非机动车 ' + state.counts.nonmotor +
         '、行人 ' + state.counts.person + '，穿线 ' + (state.flow.positive + state.flow.negative) +
         ' 次，待复核提示 ' + pending.length + ' 条。';
-      Desk.link({
+      if (Desk.link({
         title: '车流与穿行提示',
         detail: detail.slice(0, 180),
         camera: elements.camera.value,
         canvas: canvas,
         at: localNow()
-      });
-      Desk.toast('已送交 #10 人工复核。');
+      })) Desk.toast('已送交 #10 人工复核。');
     });
 
     var query = new URLSearchParams(window.location.search);
@@ -1212,9 +1219,7 @@
       for (var i = fromIndex; i <= toIndex; i++) {
         analyze(demoFrameAt(i), i);
       }
-      state.index = toIndex;
-      renderStats();
-      renderAlerts();
+      showFrame(toIndex);
       return { index: state.index, flow: state.flow, alertCount: state.alerts.length };
     },
     state: state

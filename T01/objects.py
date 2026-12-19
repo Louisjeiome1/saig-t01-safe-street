@@ -29,7 +29,8 @@ def blades(image, objects, classify):
             continue
         width, height = box['w'] * image.width, box['h'] * image.height
         extent = math.hypot(width, height) / max(image.size)
-        if extent < .035 or max(width, height) < 18:
+        # Retain small, elongated knife candidates for reviewer inspection.
+        if extent < .032 or max(width, height) < 18:
             continue
         probs = classify(box_crop(image, box, (-.18, -.18, 1.18, 1.18)))
         tool = float(probs[499] + probs[623])

@@ -376,6 +376,9 @@
     elements.sourceLabel.textContent = '本地图片 · 模型识别中';
     state.frames = [];
     state.source = 'image';
+    // Demo-only exemptions never suppress rules on user-imported images.
+    state.whitelist = state.whitelist.filter(function (item) { return !item.demo; });
+    saveWhitelist();
 
     var chain = Promise.resolve();
     list.forEach(function (file) {
@@ -1040,6 +1043,7 @@
 
   function localNow() {
     var now = new Date();
+    now.setMilliseconds(0);
     return now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate()) +
       'T' + pad(now.getHours()) + ':' + pad(now.getMinutes()) + ':' + pad(now.getSeconds());
   }

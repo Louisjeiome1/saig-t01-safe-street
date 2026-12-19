@@ -1,5 +1,7 @@
 @echo off
 setlocal
+set "PYTHONHOME="
+set "PYTHONPATH="
 cd /d "%~dp0"
 if not exist "python\python.exe" (
   echo Bundled Python runtime not found.

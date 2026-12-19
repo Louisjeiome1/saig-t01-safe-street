@@ -1,0 +1,83 @@
+{
+  "topic": "01",
+  "title": "大客流风险识别与预警",
+  "file": "01-大客流风险识别与预警.mp4",
+  "durationSeconds": 274.0,
+  "sizeBytes": 6607220,
+  "sizeMiB": 6.3,
+  "codec": "h264",
+  "width": 1440,
+  "height": 1000,
+  "audio": "无声画面演示，配套中文分镜稿",
+  "sourceRecordingSha256": "457c2e4df0a442b68eb21ef7e7d800da1acdca0685a6340cab56235615762191",
+  "mp4Sha256": "0e1a0d88b8d1d1a1a3848b8141e1af6ececefe0b3104fa38d62940fa5081992f",
+  "productCommit": "f9561d05fccaf9aac9579ebd5c5d71a4859d181e",
+  "recordingResult": {
+    "topic": "01",
+    "title": "大客流风险识别与预警",
+    "passed": true,
+    "video": "tmp/t01/demos/video/01.webm",
+    "videoSha256": "457c2e4df0a442b68eb21ef7e7d800da1acdca0685a6340cab56235615762191",
+    "durationSeconds": 274.0,
+    "metadata": {
+      "codec": "vp9",
+      "width": 1440,
+      "height": 1000,
+      "decodedFrames": 0,
+      "sizeBytes": 52128570
+    },
+    "recordingMethod": "Playwright Chromium 真实页面与控件录制；源码说明页直接读取本机文件与 Git 命令输出",
+    "manualReviewRequired": true,
+    "repoUrl": "",
+    "previewMontage": "tmp/t01/demos/preview/01-contact.jpg",
+    "previewFrameSha256": [
+      "67bee0f75dca46f7f4f30e43da572b69c7a813f6b045b5ed43cacbb37b96c516",
+      "445c743b0327409e0ecf90157ab0e8c62be484dfe9b5ef09b409e538cb148b53",
+      "c4298c5c31fd43a0662a2b45daedacde91bab441593582c0b63c879f7e2bf57f",
+      "fdd798b449e8caa06b7b184a0f124c734d6a859719d8c3ce6ad34d8682748d10",
+      "c4bf2907d36a02f297b66d82bd9fd386ff0fc0045e3b18f688922b0d5ede8b43",
+      "7a6b4f9ed903caa69871c19fee0a6bb25801cc6ff8aa74653ca55240abc852f9"
+    ],
+    "timeline": [],
+    "checks": [
+      {
+        "name": "WebM 时长在 3–5 分钟",
+        "passed": true,
+        "detail": 274.0
+      },
+      {
+        "name": "抽样画面具有变化",
+        "passed": true,
+        "detail": 6
+      },
+      {
+        "name": "页面无运行时异常",
+        "passed": true,
+        "detail": []
+      },
+      {
+        "name": "没有第三方网络请求",
+        "passed": true,
+        "detail": []
+      }
+    ],
+    "scriptErrors": [],
+    "externalRequests": [],
+    "generatedAt": "2026-12-19T15:56:25",
+    "limitations": "录屏功能演示不替代导师换图、真实事件测试或现场评分。"
+  },
+  "checks": {
+    "时长为3至5分钟": true,
+    "文件小于100MB": true,
+    "H264视频可完整解码": true,
+    "六个抽帧画面具有变化": true,
+    "分辨率为1440x1000": true,
+    "录制页面无脚本异常": true,
+    "录制页面无第三方请求": true
+  },
+  "passed": true,
+  "preview": "抽帧/01-contact.jpg",
+  "visualInspection": "待最终抽帧目检",
+  "generatedAt": "2026-12-19T16:00:07",
+  "limitations": "画面使用合成素材。功能录屏不替代导师换图、真实事件测试或现场评分。"
+}

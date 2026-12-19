@@ -1,0 +1,694 @@
+{
+  "code": "07",
+  "total": 57,
+  "passed": 57,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "本机服务与识别模型就绪",
+      "passed": true,
+      "detail": "0aba4c68c4ec5df1"
+    },
+    {
+      "name": "四点位合成图库",
+      "passed": true,
+      "detail": "合成示例 12 张　C1 × 3　C2 × 3　C3 × 3　C4 × 3"
+    },
+    {
+      "name": "跨日按完整时间升序",
+      "passed": true,
+      "detail": [
+        "2026-12-18 23:30:00",
+        "2026-12-18 23:45:00",
+        "2026-12-19 00:05:00",
+        "2026-12-19 00:25:00"
+      ]
+    },
+    {
+      "name": "红上衣黑双肩包 期望帧及时间顺序",
+      "passed": true,
+      "detail": [
+        "C1-182330",
+        "C2-182345",
+        "C3-190005",
+        "C4-190025"
+      ]
+    },
+    {
+      "name": "四点位外观检索布局",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      }
+    },
+    {
+      "name": "地图驱动时间线和证据",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "跨日候选轨迹布局",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      }
+    },
+    {
+      "name": "时间线反选点位",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "复核前记录为空",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "送交按钮触发本机复核确认",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "确认后仅一条待复核记录",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "核对记录的题号、点位、时间和证据",
+      "passed": true,
+      "detail": [
+        "C2",
+        "2026-12-18T23:45:00"
+      ]
+    },
+    {
+      "name": "#10 手工送交列表显示唯一对应记录",
+      "passed": true,
+      "detail": [
+        "相似外观候选 · 衣着\n#07 · C2 · 23:45 · 送交\n待复核"
+      ]
+    },
+    {
+      "name": "#10 选中同一编号，时间、说明和缩略图一致",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "点选第二个目标旁的物件",
+      "passed": true,
+      "detail": "4 张 · 4 个点位 · 索引检索 0.1 ms"
+    },
+    {
+      "name": "灰行李箱 期望帧及时间顺序",
+      "passed": true,
+      "detail": [
+        "C1-182330",
+        "C2-182350",
+        "C3-190000",
+        "C4-190020"
+      ]
+    },
+    {
+      "name": "行李箱独立检索布局",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      }
+    },
+    {
+      "name": "单独修正物件颜色",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "恢复原色后重建四点位结果",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "同图物件不串联",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "红雨伞 期望帧及时间顺序",
+      "passed": true,
+      "detail": [
+        "C1-182335",
+        "C2-182355",
+        "C3-190000",
+        "C4-190025"
+      ]
+    },
+    {
+      "name": "黄手提包 期望帧及时间顺序",
+      "passed": true,
+      "detail": [
+        "C1-182340",
+        "C2-182350",
+        "C3-190010",
+        "C4-190020"
+      ]
+    },
+    {
+      "name": "红上衣蓝双肩包 期望帧及时间顺序",
+      "passed": true,
+      "detail": [
+        "C1-182340",
+        "C2-182355",
+        "C3-190010",
+        "C4-190015"
+      ]
+    },
+    {
+      "name": "按点位浏览图库",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "车辆外观检索",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "蓝色两轮车 期望帧及时间顺序",
+      "passed": true,
+      "detail": [
+        "C1-182335",
+        "C2-182345",
+        "C3-190005",
+        "C4-190015"
+      ]
+    },
+    {
+      "name": "六组独立期望均已核对",
+      "passed": true,
+      "detail": {
+        "idFormat": "点位-DDHHMM，2026 年 12 月，秒数为 00",
+        "queries": 6,
+        "expected": 24,
+        "hits": 24,
+        "recall": 1.0,
+        "falsePositives": 0,
+        "timeSortedCount": 6,
+        "excludingSource": {
+          "hits": 18,
+          "expected": 18,
+          "recall": 1.0
+        }
+      }
+    },
+    {
+      "name": "两轮车外观比对布局",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      }
+    },
+    {
+      "name": "手动补框",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "390 宽导入面板",
+      "passed": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 390,
+        "clipped": []
+      }
+    },
+    {
+      "name": "空图库可切换",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "手机首屏可见查询图",
+      "passed": true,
+      "detail": 436.328125
+    },
+    {
+      "name": "手机四张时间线缩略图同时可见",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "手机触控地图联动",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "手机检索视图布局",
+      "passed": true,
+      "detail": {
+        "width": 390,
+        "scrollWidth": 390,
+        "clipped": []
+      }
+    },
+    {
+      "name": "五张合成场景截图",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "四组 COCO 样本可用",
+      "passed": true,
+      "detail": 4
+    },
+    {
+      "name": "批量分析 C1",
+      "passed": true,
+      "detail": "C1 新增 2 张，未检出目标 0 张。"
+    },
+    {
+      "name": "C1逐张请求本机接口",
+      "passed": true,
+      "detail": 2
+    },
+    {
+      "name": "首张时间与跨日间隔",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "批量分析 C2",
+      "passed": true,
+      "detail": "C2 新增 1 张，未检出目标 0 张。"
+    },
+    {
+      "name": "C2逐张请求本机接口",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "批量分析 C3",
+      "passed": true,
+      "detail": "C3 新增 1 张，未检出目标 0 张。"
+    },
+    {
+      "name": "C3逐张请求本机接口",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "批量分析 C4",
+      "passed": true,
+      "detail": "C4 新增 1 张，未检出目标 0 张。"
+    },
+    {
+      "name": "C4逐张请求本机接口",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "四点位追加索引",
+      "passed": true,
+      "detail": "本地实测 5 张　C1 × 2　C2 × 1　C3 × 1　C4 × 1"
+    },
+    {
+      "name": "逐帧显示本地图处理耗时",
+      "passed": true,
+      "detail": [
+        650,
+        648,
+        665,
+        806,
+        909
+      ]
+    },
+    {
+      "name": "独立查询图逐张请求本机接口",
+      "passed": true,
+      "detail": 1
+    },
+    {
+      "name": "独立查询图可换图",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "独立查询找回 C1 原帧与 C4 再导入帧",
+      "passed": true,
+      "detail": [
+        "1　C1 西门\n2026-12-18 23:59:45\n所选特征相符",
+        "2　C4 东桥\n2026-12-19 00:03:00\n所选特征相符"
+      ]
+    },
+    {
+      "name": "实图地图切到 C4",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "本地图库桌面",
+      "passed": true,
+      "detail": {
+        "width": 1440,
+        "scrollWidth": 1440,
+        "clipped": []
+      }
+    },
+    {
+      "name": "页面不展示原始文件名",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "清空本地图库与独立查询图",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "无页面脚本异常",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "无外部网络请求",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "stats": {
+    "analysis": [
+      {
+        "batch": "C1",
+        "frames": [
+          {
+            "status": 200,
+            "mode": "07"
+          },
+          {
+            "status": 200,
+            "mode": "07"
+          }
+        ]
+      },
+      {
+        "batch": "C2",
+        "frames": [
+          {
+            "status": 200,
+            "mode": "07"
+          }
+        ]
+      },
+      {
+        "batch": "C3",
+        "frames": [
+          {
+            "status": 200,
+            "mode": "07"
+          }
+        ]
+      },
+      {
+        "batch": "C4",
+        "frames": [
+          {
+            "status": 200,
+            "mode": "07"
+          }
+        ]
+      },
+      {
+        "batch": "独立查询图",
+        "frames": [
+          {
+            "status": 200,
+            "mode": "07"
+          }
+        ]
+      }
+    ],
+    "build": "0aba4c68c4ec5df1",
+    "fixedQueries": [
+      {
+        "target": "红上衣黑双肩包",
+        "source": "C1-182330",
+        "expectedIds": [
+          "C1-182330",
+          "C2-182345",
+          "C3-190005",
+          "C4-190025"
+        ],
+        "returnedIds": [
+          "C1-182330",
+          "C2-182345",
+          "C3-190005",
+          "C4-190025"
+        ],
+        "hits": 4,
+        "recall": 1.0,
+        "falsePositives": 0,
+        "falsePositiveIds": [],
+        "missedIds": [],
+        "timeSorted": true,
+        "times": [
+          "2026-12-18 23:30:00",
+          "2026-12-18 23:45:00",
+          "2026-12-19 00:05:00",
+          "2026-12-19 00:25:00"
+        ],
+        "otherHits": 3,
+        "otherExpected": 3,
+        "timing": "4 张 · 4 个点位 · 索引检索 4.3 ms"
+      },
+      {
+        "target": "灰行李箱",
+        "source": "C1-182330",
+        "expectedIds": [
+          "C1-182330",
+          "C2-182350",
+          "C3-190000",
+          "C4-190020"
+        ],
+        "returnedIds": [
+          "C1-182330",
+          "C2-182350",
+          "C3-190000",
+          "C4-190020"
+        ],
+        "hits": 4,
+        "recall": 1.0,
+        "falsePositives": 0,
+        "falsePositiveIds": [],
+        "missedIds": [],
+        "timeSorted": true,
+        "times": [
+          "2026-12-18 23:30:00",
+          "2026-12-18 23:50:00",
+          "2026-12-19 00:00:00",
+          "2026-12-19 00:20:00"
+        ],
+        "otherHits": 3,
+        "otherExpected": 3,
+        "timing": "4 张 · 4 个点位 · 索引检索 0.1 ms"
+      },
+      {
+        "target": "红雨伞",
+        "source": "C1-182335",
+        "expectedIds": [
+          "C1-182335",
+          "C2-182355",
+          "C3-190000",
+          "C4-190025"
+        ],
+        "returnedIds": [
+          "C1-182335",
+          "C2-182355",
+          "C3-190000",
+          "C4-190025"
+        ],
+        "hits": 4,
+        "recall": 1.0,
+        "falsePositives": 0,
+        "falsePositiveIds": [],
+        "missedIds": [],
+        "timeSorted": true,
+        "times": [
+          "2026-12-18 23:35:00",
+          "2026-12-18 23:55:00",
+          "2026-12-19 00:00:00",
+          "2026-12-19 00:25:00"
+        ],
+        "otherHits": 3,
+        "otherExpected": 3,
+        "timing": "4 张 · 4 个点位 · 索引检索 0.2 ms"
+      },
+      {
+        "target": "黄手提包",
+        "source": "C1-182340",
+        "expectedIds": [
+          "C1-182340",
+          "C2-182350",
+          "C3-190010",
+          "C4-190020"
+        ],
+        "returnedIds": [
+          "C1-182340",
+          "C2-182350",
+          "C3-190010",
+          "C4-190020"
+        ],
+        "hits": 4,
+        "recall": 1.0,
+        "falsePositives": 0,
+        "falsePositiveIds": [],
+        "missedIds": [],
+        "timeSorted": true,
+        "times": [
+          "2026-12-18 23:40:00",
+          "2026-12-18 23:50:00",
+          "2026-12-19 00:10:00",
+          "2026-12-19 00:20:00"
+        ],
+        "otherHits": 3,
+        "otherExpected": 3,
+        "timing": "4 张 · 4 个点位 · 索引检索 < 0.1 ms"
+      },
+      {
+        "target": "红上衣蓝双肩包",
+        "source": "C1-182340",
+        "expectedIds": [
+          "C1-182340",
+          "C2-182355",
+          "C3-190010",
+          "C4-190015"
+        ],
+        "returnedIds": [
+          "C1-182340",
+          "C2-182355",
+          "C3-190010",
+          "C4-190015"
+        ],
+        "hits": 4,
+        "recall": 1.0,
+        "falsePositives": 0,
+        "falsePositiveIds": [],
+        "missedIds": [],
+        "timeSorted": true,
+        "times": [
+          "2026-12-18 23:40:00",
+          "2026-12-18 23:55:00",
+          "2026-12-19 00:10:00",
+          "2026-12-19 00:15:00"
+        ],
+        "otherHits": 3,
+        "otherExpected": 3,
+        "timing": "4 张 · 4 个点位 · 索引检索 0.5 ms"
+      },
+      {
+        "target": "蓝色两轮车",
+        "source": "C2-182345",
+        "expectedIds": [
+          "C1-182335",
+          "C2-182345",
+          "C3-190005",
+          "C4-190015"
+        ],
+        "returnedIds": [
+          "C1-182335",
+          "C2-182345",
+          "C3-190005",
+          "C4-190015"
+        ],
+        "hits": 4,
+        "recall": 1.0,
+        "falsePositives": 0,
+        "falsePositiveIds": [],
+        "missedIds": [],
+        "timeSorted": true,
+        "times": [
+          "2026-12-18 23:35:00",
+          "2026-12-18 23:45:00",
+          "2026-12-19 00:05:00",
+          "2026-12-19 00:15:00"
+        ],
+        "otherHits": 3,
+        "otherExpected": 3,
+        "timing": "4 张 · 4 个点位 · 索引检索 < 0.1 ms"
+      }
+    ],
+    "demoQuery": "4 张 · 4 个点位 · 索引检索 4.3 ms",
+    "synthetic": {
+      "idFormat": "点位-DDHHMM，2026 年 12 月，秒数为 00",
+      "queries": 6,
+      "expected": 24,
+      "hits": 24,
+      "recall": 1.0,
+      "falsePositives": 0,
+      "timeSortedCount": 6,
+      "excludingSource": {
+        "hits": 18,
+        "expected": 18,
+        "recall": 1.0
+      }
+    },
+    "localTimesMs": [
+      650,
+      648,
+      665,
+      806,
+      909
+    ],
+    "localObjects": 2,
+    "localMatches": [
+      "1　C1 西门\n2026-12-18 23:59:45\n所选特征相符",
+      "2　C4 东桥\n2026-12-19 00:03:00\n所选特征相符"
+    ]
+  },
+  "limitations": [
+    "合成图按既有几何框回读像素，只考查规则流程。COCO 换图只检查接口和交互，不代表跨镜头召回率。",
+    "光照、遮挡和物件归属会影响颜色与相似性，候选轨迹须人工复核，不能确认身份。",
+    "图像时间和点位来自人工设置。"
+  ],
+  "scenes": [
+    {
+      "name": "四点位外观检索",
+      "file": "01-四点位外观检索.png",
+      "width": 1440,
+      "height": 1457,
+      "source": "AI 合成示意"
+    },
+    {
+      "name": "跨日候选轨迹",
+      "file": "02-跨日候选轨迹.png",
+      "width": 1440,
+      "height": 1457,
+      "source": "AI 合成示意"
+    },
+    {
+      "name": "行李箱独立检索",
+      "file": "03-行李箱独立检索.png",
+      "width": 1440,
+      "height": 1457,
+      "source": "AI 合成示意"
+    },
+    {
+      "name": "两轮车外观比对",
+      "file": "04-两轮车外观比对.png",
+      "width": 1440,
+      "height": 1260,
+      "source": "AI 合成示意"
+    },
+    {
+      "name": "手机检索视图",
+      "file": "05-手机检索视图.png",
+      "width": 390,
+      "height": 3106,
+      "source": "AI 合成示意"
+    }
+  ]
+}

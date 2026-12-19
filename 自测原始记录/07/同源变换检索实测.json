@@ -1,0 +1,302 @@
+{
+  "task": "#07 本机按图检索的同源变换稳定性",
+  "protocol": {
+    "queries": "sample.json 的 count、luggage 各前四张原图各查一次，原图不入库。",
+    "gallery": "两组分别再取两个按清单顺序跨组去重的不同来源。12 源各 4 张变换图，每次 4 张同源、44 张异源。",
+    "views": {
+      "C1": {
+        "brightness": 0.96,
+        "crop_percent_ltrb": [
+          1,
+          2,
+          1,
+          1
+        ],
+        "resize": 0.96,
+        "jpeg_quality": 92
+      },
+      "C2": {
+        "brightness": 1.04,
+        "crop_percent_ltrb": [
+          3,
+          1,
+          1,
+          2
+        ],
+        "resize": 0.92,
+        "jpeg_quality": 88
+      },
+      "C3": {
+        "brightness": 0.92,
+        "crop_percent_ltrb": [
+          1,
+          3,
+          3,
+          1
+        ],
+        "resize": 0.88,
+        "jpeg_quality": 84
+      },
+      "C4": {
+        "brightness": 1.08,
+        "crop_percent_ltrb": [
+          4,
+          1,
+          2,
+          3
+        ],
+        "resize": 0.84,
+        "jpeg_quality": 80
+      }
+    },
+    "transform": "按左上右下百分比裁边，LANCZOS 缩放，调亮度，JPEG 4:2:0 重压缩。每个点位对全部图片使用相同参数。",
+    "order_seed": 20261219,
+    "order": "各点位用同一随机数流依次打乱，每秒轮换一个点位。仅作时间排序与同分破平。",
+    "target": "count 取衣着框，luggage 取背包、手提包、行李箱框。每源预选该组最大面积标注，同面积取清单在前者。",
+    "min_iou": 0.5,
+    "designation": "独立原图选同类且与标注 IoU 最大的达标框。未检出计整源未命中，不替换目标。图库标注仅用于事后判定。",
+    "ranking": "真实 Desk.read，经 #07 取每帧最高分框，分数至少 0.7。score 按分数降序、同分时间升序。页面展示前同样按外观分数选前五，之后按抓拍时间排列轨迹，timeline 按同一外观入选顺序统计。",
+    "source_hit_at_5": "前五帧至少一张同源且返回框与变换后标注同类、IoU 达标即命中。每源至多一次，分母始终包含漏检。另列仅按同源判断的宽松值。",
+    "view_recall_at_5": "前五帧中同源且框达标的变换图数除以全部预定同源视图数，包含所有漏检。",
+    "view_outcomes": "依次统计查询漏检、视图漏检、未达阈值、返回其他框、排在前五外、命中。独立图库漏检数另计，可能与查询漏检重叠。"
+  },
+  "statistics": {
+    "service_detector": "RF-DETR Medium",
+    "desk_read_calls": 56,
+    "gallery_frames": 48,
+    "empty_gallery_frames": 0,
+    "all": {
+      "sources": 8,
+      "query_target_misses": 1,
+      "gallery_target_misses_all_views": 5,
+      "min_foreign_frames_with_same_category": 16,
+      "queries_with_foreign_candidates": 3,
+      "foreign_candidates": 3,
+      "score": {
+        "source_hit_at_5": {
+          "hits": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "source_misses_at_5": 1,
+        "view_recall_at_5": {
+          "hits": 25,
+          "total": 32,
+          "rate": 0.78125
+        },
+        "view_outcomes": {
+          "query_miss": 4,
+          "view_miss": 2,
+          "below_threshold": 1,
+          "different_box_selected": 0,
+          "outside_top5": 0,
+          "hit": 25
+        },
+        "hits_by_point": {
+          "C1": 7,
+          "C2": 6,
+          "C3": 6,
+          "C4": 6
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "same_source_frames_at_5": 25,
+        "foreign_frames_at_5": 3
+      },
+      "timeline": {
+        "source_hit_at_5": {
+          "hits": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "source_misses_at_5": 1,
+        "view_recall_at_5": {
+          "hits": 25,
+          "total": 32,
+          "rate": 0.78125
+        },
+        "view_outcomes": {
+          "query_miss": 4,
+          "view_miss": 2,
+          "below_threshold": 1,
+          "different_box_selected": 0,
+          "outside_top5": 0,
+          "hit": 25
+        },
+        "hits_by_point": {
+          "C1": 7,
+          "C2": 6,
+          "C3": 6,
+          "C4": 6
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "same_source_frames_at_5": 25,
+        "foreign_frames_at_5": 3
+      }
+    },
+    "count": {
+      "sources": 4,
+      "query_target_misses": 0,
+      "gallery_target_misses_all_views": 0,
+      "min_foreign_frames_with_same_category": 44,
+      "queries_with_foreign_candidates": 2,
+      "foreign_candidates": 2,
+      "score": {
+        "source_hit_at_5": {
+          "hits": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "source_misses_at_5": 0,
+        "view_recall_at_5": {
+          "hits": 15,
+          "total": 16,
+          "rate": 0.9375
+        },
+        "view_outcomes": {
+          "query_miss": 0,
+          "view_miss": 0,
+          "below_threshold": 1,
+          "different_box_selected": 0,
+          "outside_top5": 0,
+          "hit": 15
+        },
+        "hits_by_point": {
+          "C1": 4,
+          "C2": 4,
+          "C3": 3,
+          "C4": 4
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "same_source_frames_at_5": 15,
+        "foreign_frames_at_5": 2
+      },
+      "timeline": {
+        "source_hit_at_5": {
+          "hits": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "source_misses_at_5": 0,
+        "view_recall_at_5": {
+          "hits": 15,
+          "total": 16,
+          "rate": 0.9375
+        },
+        "view_outcomes": {
+          "query_miss": 0,
+          "view_miss": 0,
+          "below_threshold": 1,
+          "different_box_selected": 0,
+          "outside_top5": 0,
+          "hit": 15
+        },
+        "hits_by_point": {
+          "C1": 4,
+          "C2": 4,
+          "C3": 3,
+          "C4": 4
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "same_source_frames_at_5": 15,
+        "foreign_frames_at_5": 2
+      }
+    },
+    "luggage": {
+      "sources": 4,
+      "query_target_misses": 1,
+      "gallery_target_misses_all_views": 5,
+      "min_foreign_frames_with_same_category": 16,
+      "queries_with_foreign_candidates": 1,
+      "foreign_candidates": 1,
+      "score": {
+        "source_hit_at_5": {
+          "hits": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "source_misses_at_5": 1,
+        "view_recall_at_5": {
+          "hits": 10,
+          "total": 16,
+          "rate": 0.625
+        },
+        "view_outcomes": {
+          "query_miss": 4,
+          "view_miss": 2,
+          "below_threshold": 0,
+          "different_box_selected": 0,
+          "outside_top5": 0,
+          "hit": 10
+        },
+        "hits_by_point": {
+          "C1": 3,
+          "C2": 2,
+          "C3": 3,
+          "C4": 2
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "same_source_frames_at_5": 10,
+        "foreign_frames_at_5": 1
+      },
+      "timeline": {
+        "source_hit_at_5": {
+          "hits": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "source_misses_at_5": 1,
+        "view_recall_at_5": {
+          "hits": 10,
+          "total": 16,
+          "rate": 0.625
+        },
+        "view_outcomes": {
+          "query_miss": 4,
+          "view_miss": 2,
+          "below_threshold": 0,
+          "different_box_selected": 0,
+          "outside_top5": 0,
+          "hit": 10
+        },
+        "hits_by_point": {
+          "C1": 3,
+          "C2": 2,
+          "C3": 3,
+          "C4": 2
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "same_source_frames_at_5": 10,
+        "foreign_frames_at_5": 1
+      }
+    }
+  },
+  "limitations": [
+    "只测同一来源图片的轻度变换稳定性。点位、时间为虚拟值，无法代表真实跨镜头、不同角度、遮挡或换装。",
+    "仅八个查询源，四个视图相互相关。按源命中与找回全部目标图片的比例口径不同。",
+    "标注辅助指定一个衣着或物件区域。复杂场景中框偏移、颜色量化、同分排序会影响结果。全程不做身份比对。"
+  ]
+}

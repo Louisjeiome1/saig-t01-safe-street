@@ -89,7 +89,7 @@ def overlaps_detection(found, kind, x1, y1, x2, y2):
     return False
 
 
-def merge_views(first, second):
+def merge_views(first, second, unmatched_weight=.75):
     """Fuse a normal and mirrored view while retaining each physical object once."""
     remaining = list(second)
     merged = []
@@ -98,7 +98,7 @@ def merge_views(first, second):
                    for index, other in enumerate(remaining) if other['type'] == item['type']]
         similarity, index = max(choices, default=(0, None))
         if similarity < .4:
-            merged.append({**item, 'score': round(item['score'] * .75, 4)})
+            merged.append({**item, 'score': round(item['score'] * unmatched_weight, 4)})
             continue
         other = remaining.pop(index)
         merged.append({
@@ -106,7 +106,7 @@ def merge_views(first, second):
             'type': item['type'], 'score': round((item['score'] + other['score']) / 2, 4),
             'pose': None,
         })
-    merged.extend({**item, 'score': round(item['score'] * .75, 4)} for item in remaining)
+    merged.extend({**item, 'score': round(item['score'] * unmatched_weight, 4)} for item in remaining)
     return merged
 
 
@@ -153,18 +153,19 @@ class Vision:
             self.classify(Image.new('RGB', (224, 224)))
 
     def detect(self, image, mode=None):
-        if mode in ('01', '05'):
-            from PIL import Image as PILImage
+        if mode in ('01', '05', '06', '07', '09'):
             normal = self.detect_view(image, mode)
-            mirrored = self.detect_view(image.transpose(PILImage.Transpose.FLIP_LEFT_RIGHT), mode, flip=True)
-            return merge_views(normal, mirrored)
+            mirrored = self.detect_view(image, mode, flip=True)
+            # A small knife visible in only one view still needs human review.
+            # Preserve that proposal's original detector score in this mode.
+            return merge_views(normal, mirrored, unmatched_weight=1 if mode == '06' else .75)
         return self.detect_view(image, mode)
 
     def detect_view(self, image, mode=None, flip=False):
         # One pass per image. The detector returns normalized cx,cy,w,h.
         resized = image.resize((576, 576), BILINEAR)
         pixels = np.asarray(resized, dtype=np.float32) / 255
-        if mode in ('01', '05', '06', '07', '09'):
+        if mode in ('01', '02', '05', '06', '07', '09'):
             pixels = (pixels - RGB_MEAN) / RGB_STD
         if flip:
             pixels = pixels[:, ::-1]

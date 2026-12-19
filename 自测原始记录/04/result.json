@@ -1,0 +1,471 @@
+{
+  "topic": "04",
+  "service": {
+    "port": 18861,
+    "build": "0aba4c68c4ec5df1"
+  },
+  "started_at": "2026-12-19T16:55:53",
+  "finished_at": "2026-12-19T16:56:04",
+  "checks": [
+    {
+      "name": "1440px 首屏画面和操作完整、页面无横向滚动",
+      "passed": true,
+      "actual": {
+        "width": 1440,
+        "overflow": 0,
+        "visible": true,
+        "controls": true
+      },
+      "expected": true
+    },
+    {
+      "name": "默认激烈运动窗口中心为第 6 帧",
+      "passed": true,
+      "actual": "触发时间 2026-12-19 16:55:05\n点位 C1 西门 · 中心帧 6/15\n前 5 张自 2026-12-19 16:55:00\n后 5 张至 2026-12-19 16:55:10\n帧间隔 1.0 秒",
+      "expected": true
+    },
+    {
+      "name": "截图 1 仅含指定合成演练",
+      "passed": true,
+      "actual": "fight",
+      "expected": true
+    },
+    {
+      "name": "变更点位和间隔后中心、起止时刻重算",
+      "passed": true,
+      "actual": "触发时间 2026-12-20 00:00:00.5\n点位 C2 林荫路 · 中心帧 6/15\n前 5 张自 2026-12-19 23:59:57\n后 5 张至 2026-12-20 00:00:04\n帧间隔 0.7 秒",
+      "expected": true
+    },
+    {
+      "name": "前后各五张、中心一张，人体区域逐帧变化",
+      "passed": true,
+      "actual": {
+        "count": 11,
+        "distinct": 11,
+        "captions": [
+          "前 5 · 23:59:57",
+          "前 4 · 23:59:57.7",
+          "前 3 · 23:59:58.4",
+          "前 2 · 23:59:59.1",
+          "前 1 · 23:59:59.8",
+          "中心触发帧 · 00:00:00.5",
+          "后 1 · 00:00:01.2",
+          "后 2 · 00:00:01.9",
+          "后 3 · 00:00:02.6",
+          "后 4 · 00:00:03.3",
+          "后 5 · 00:00:04"
+        ]
+      },
+      "expected": [
+        "前 5 · 23:59:57",
+        "前 4 · 23:59:57.7",
+        "前 3 · 23:59:58.4",
+        "前 2 · 23:59:59.1",
+        "前 1 · 23:59:59.8",
+        "中心触发帧 · 00:00:00.5",
+        "后 1 · 00:00:01.2",
+        "后 2 · 00:00:01.9",
+        "后 3 · 00:00:02.6",
+        "后 4 · 00:00:03.3",
+        "后 5 · 00:00:04"
+      ]
+    },
+    {
+      "name": "11 张抓拍的点位、帧号与跨日时间全部对齐",
+      "passed": true,
+      "actual": [
+        "AI 合成示意 · C2 林荫路   2026-12-19 23:59:57   第 1 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-19 23:59:57.7   第 2 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-19 23:59:58.4   第 3 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-19 23:59:59.1   第 4 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-19 23:59:59.8   第 5 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:00.5   第 6 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:01.2   第 7 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:01.9   第 8 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:02.6   第 9 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:03.3   第 10 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:04   第 11 帧"
+      ],
+      "expected": [
+        "AI 合成示意 · C2 林荫路   2026-12-19 23:59:57   第 1 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-19 23:59:57.7   第 2 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-19 23:59:58.4   第 3 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-19 23:59:59.1   第 4 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-19 23:59:59.8   第 5 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:00.5   第 6 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:01.2   第 7 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:01.9   第 8 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:02.6   第 9 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:03.3   第 10 帧",
+        "AI 合成示意 · C2 林荫路   2026-12-20 00:00:04   第 11 帧"
+      ]
+    },
+    {
+      "name": "截图 2 仅含指定合成演练",
+      "passed": true,
+      "actual": "fight",
+      "expected": true
+    },
+    {
+      "name": "取消送交后记录仍为空",
+      "passed": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "name": "确认后只增加一条记录",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "原图重复送交被拦截",
+      "passed": true,
+      "actual": 1,
+      "expected": 1
+    },
+    {
+      "name": "送交 JPEG 对应主画布，来源、点位和图片时间一致",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "#10 详情、地图、时间及证据图与送交记录一致",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "打闹对照无触发时刻和证据",
+      "passed": true,
+      "actual": "已观察到连续有效姿态，未达到激烈接触规则。",
+      "expected": true
+    },
+    {
+      "name": "截图 3 仅含指定合成演练",
+      "passed": true,
+      "actual": "play",
+      "expected": true
+    },
+    {
+      "name": "舞蹈对照无触发时刻和证据",
+      "passed": true,
+      "actual": "已观察到连续有效姿态，未达到激烈接触规则。",
+      "expected": true
+    },
+    {
+      "name": "编排表演对照无触发时刻和证据",
+      "passed": true,
+      "actual": "已观察到连续有效姿态，未达到激烈接触规则。",
+      "expected": true
+    },
+    {
+      "name": "拥抱对照无触发时刻和证据",
+      "passed": true,
+      "actual": "已观察到连续有效姿态，未达到激烈接触规则。",
+      "expected": true
+    },
+    {
+      "name": "interrupted 姿态不足时禁止拼接抓拍",
+      "passed": true,
+      "actual": "时序证据不足，未找到连续 11 帧且每帧至少两名可关联目标的窗口。",
+      "expected": true
+    },
+    {
+      "name": "noPose 姿态不足时禁止拼接抓拍",
+      "passed": true,
+      "actual": "未检测到有效姿态，无法计算运动或生成前后证据。",
+      "expected": true
+    },
+    {
+      "name": "0.025 阈值的五个场景与界面统计一致",
+      "passed": true,
+      "actual": {
+        "fight": true,
+        "play": false,
+        "dance": false,
+        "performance": false,
+        "hug": false
+      },
+      "expected": {
+        "fight": true,
+        "play": false,
+        "dance": false,
+        "performance": false,
+        "hug": false
+      }
+    },
+    {
+      "name": "0.045 阈值的五个场景与界面统计一致",
+      "passed": true,
+      "actual": {
+        "fight": true,
+        "play": false,
+        "dance": false,
+        "performance": false,
+        "hug": false
+      },
+      "expected": {
+        "fight": true,
+        "play": false,
+        "dance": false,
+        "performance": false,
+        "hug": false
+      }
+    },
+    {
+      "name": "0.065 阈值的五个场景与界面统计一致",
+      "passed": true,
+      "actual": {
+        "fight": true,
+        "play": false,
+        "dance": false,
+        "performance": false,
+        "hug": false
+      },
+      "expected": {
+        "fight": true,
+        "play": false,
+        "dance": false,
+        "performance": false,
+        "hug": false
+      }
+    },
+    {
+      "name": "本地样本可读",
+      "passed": true,
+      "actual": 3,
+      "expected": 3
+    },
+    {
+      "name": "直接选择图片切到本机来源并撤下合成证据",
+      "passed": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "name": "重置后迟到的成功响应不会恢复旧图",
+      "passed": true,
+      "actual": 200,
+      "expected": 200
+    },
+    {
+      "name": "中断后可重新选择，无残留提示",
+      "passed": true,
+      "actual": "导入失败",
+      "expected": "导入失败"
+    },
+    {
+      "name": "相同图片重试成功，单张不形成时序提示",
+      "passed": true,
+      "actual": "时序证据不足，未找到连续 11 帧且每帧至少两名可关联目标的窗口。",
+      "expected": true
+    },
+    {
+      "name": "本机 Desk.read 三张换图和单帧计时",
+      "passed": true,
+      "actual": "输入帧 3 · 有效姿态帧 2\n运动配对 1 · 平均关节位移 0.1820\n运动阈值 0.045 · 间隔 1.0 秒\n全序列近距帧对 0 · 不对称运动帧 0\n对称或低运动帧 0\n当前证据帧耗时 246 ms",
+      "expected": true
+    },
+    {
+      "name": "短序列无触发抓拍、无送交、无合成数据残留",
+      "passed": true,
+      "actual": "时序证据不足，未找到连续 11 帧且每帧至少两名可关联目标的窗口。",
+      "expected": true
+    },
+    {
+      "name": "短序列运动统计和不足提示分开显示",
+      "passed": true,
+      "actual": "输入帧 3 · 有效姿态帧 2\n运动配对 1 · 平均关节位移 0.1820\n运动阈值 0.045 · 间隔 1.0 秒\n全序列近距帧对 0 · 不对称运动帧 0\n对称或低运动帧 0\n当前证据帧耗时 246 ms",
+      "expected": true
+    },
+    {
+      "name": "本地图片叠加匿名目标框和关节",
+      "passed": true,
+      "actual": {
+        "people": 1,
+        "visibleBoxes": 1,
+        "jointPeople": 1
+      },
+      "expected": true
+    },
+    {
+      "name": "换图重置后再次分析不会恢复本地图片",
+      "passed": true,
+      "actual": "请先导入同一点位的连续抓拍图片，至少需要 11 张。",
+      "expected": true
+    },
+    {
+      "name": "切回合成演练，真实序列与耗时已清除",
+      "passed": true,
+      "actual": "AI 合成示意",
+      "expected": true
+    },
+    {
+      "name": "截图 4 仅含指定合成演练",
+      "passed": true,
+      "actual": "dance",
+      "expected": true
+    },
+    {
+      "name": "390px 首屏画面和操作完整、页面无横向滚动",
+      "passed": true,
+      "actual": {
+        "width": 390,
+        "overflow": 0,
+        "visible": true,
+        "controls": true
+      },
+      "expected": true
+    },
+    {
+      "name": "手机 11 帧证据均可查看",
+      "passed": true,
+      "actual": 11,
+      "expected": 11
+    },
+    {
+      "name": "手机编排表演对照撤下证据",
+      "passed": true,
+      "actual": false,
+      "expected": false
+    },
+    {
+      "name": "截图 5 仅含指定合成演练",
+      "passed": true,
+      "actual": "performance",
+      "expected": true
+    },
+    {
+      "name": "页面无运行时异常",
+      "passed": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "name": "五张合成全页截图齐全且场景画面有区别",
+      "passed": true,
+      "actual": 5,
+      "expected": 5
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "首屏合成关节",
+      "path": "tmp/t01/verified/04/01-首屏合成关节.png",
+      "width": 1440,
+      "viewport": {
+        "width": 1440,
+        "height": 980
+      },
+      "scene": "fight",
+      "synthetic_only": true
+    },
+    {
+      "name": "激烈运动与证据组",
+      "path": "tmp/t01/verified/04/02-激烈运动与证据组.png",
+      "width": 1440,
+      "viewport": {
+        "width": 1440,
+        "height": 980
+      },
+      "scene": "fight",
+      "synthetic_only": true
+    },
+    {
+      "name": "打闹对照",
+      "path": "tmp/t01/verified/04/03-打闹对照.png",
+      "width": 1440,
+      "viewport": {
+        "width": 1440,
+        "height": 980
+      },
+      "scene": "play",
+      "synthetic_only": true
+    },
+    {
+      "name": "本地导入后合成舞蹈对照",
+      "path": "tmp/t01/verified/04/04-本地导入后合成舞蹈对照.png",
+      "width": 1440,
+      "viewport": {
+        "width": 1440,
+        "height": 980
+      },
+      "scene": "dance",
+      "synthetic_only": true
+    },
+    {
+      "name": "手机编排表演对照",
+      "path": "tmp/t01/verified/04/05-手机编排表演对照.png",
+      "width": 390,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scene": "performance",
+      "synthetic_only": true
+    }
+  ],
+  "synthetic_rule_sweep": [
+    {
+      "motion_threshold": 0.025,
+      "TP": 1,
+      "FN": 0,
+      "FP": 0,
+      "TN": 4,
+      "recall": 1,
+      "false_positive_rate": 0.0,
+      "scene_results": {
+        "fight": true,
+        "play": false,
+        "dance": false,
+        "performance": false,
+        "hug": false
+      }
+    },
+    {
+      "motion_threshold": 0.045,
+      "TP": 1,
+      "FN": 0,
+      "FP": 0,
+      "TN": 4,
+      "recall": 1,
+      "false_positive_rate": 0.0,
+      "scene_results": {
+        "fight": true,
+        "play": false,
+        "dance": false,
+        "performance": false,
+        "hug": false
+      }
+    },
+    {
+      "motion_threshold": 0.065,
+      "TP": 1,
+      "FN": 0,
+      "FP": 0,
+      "TN": 4,
+      "recall": 1,
+      "false_positive_rate": 0.0,
+      "scene_results": {
+        "fight": true,
+        "play": false,
+        "dance": false,
+        "performance": false,
+        "hug": false
+      }
+    }
+  ],
+  "summary": {
+    "total": 40,
+    "passed": 40,
+    "failed": 0
+  },
+  "limitations": [
+    "关节坐标演练只验证规则，未测真实事件的召回率、误报率或响应延迟。",
+    "独立 JPG 验证本机识别、重试和短序列处理。未使用真实事件连续抓拍。",
+    "图片时间按用户输入和帧间隔推算。复核接口按秒保存，十分之一秒保留在画面与说明中。",
+    "仅手动送交合成中心帧至同一隐身上下文的 #10。"
+  ]
+}

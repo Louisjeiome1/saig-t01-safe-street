@@ -10,8 +10,8 @@
       "query_target_misses": 1,
       "gallery_target_misses_all_views": 5,
       "min_foreign_frames_with_same_category": 16,
-      "queries_with_foreign_candidates": 2,
-      "foreign_candidates": 33,
+      "queries_with_foreign_candidates": 3,
+      "foreign_candidates": 3,
       "score": {
         "source_hit_at_5": {
           "hits": 7,
@@ -44,7 +44,7 @@
           "rate": 0.875
         },
         "same_source_frames_at_5": 25,
-        "foreign_frames_at_5": 2
+        "foreign_frames_at_5": 3
       },
       "timeline": {
         "source_hit_at_5": {
@@ -54,31 +54,31 @@
         },
         "source_misses_at_5": 1,
         "view_recall_at_5": {
-          "hits": 20,
+          "hits": 25,
           "total": 32,
-          "rate": 0.625
+          "rate": 0.78125
         },
         "view_outcomes": {
           "query_miss": 4,
           "view_miss": 2,
           "below_threshold": 1,
           "different_box_selected": 0,
-          "outside_top5": 5,
-          "hit": 20
+          "outside_top5": 0,
+          "hit": 25
         },
         "hits_by_point": {
-          "C1": 6,
-          "C2": 5,
-          "C3": 4,
-          "C4": 5
+          "C1": 7,
+          "C2": 6,
+          "C3": 6,
+          "C4": 6
         },
         "same_source_ignoring_returned_box_at_5": {
           "hits": 7,
           "total": 8,
           "rate": 0.875
         },
-        "same_source_frames_at_5": 20,
-        "foreign_frames_at_5": 7
+        "same_source_frames_at_5": 25,
+        "foreign_frames_at_5": 3
       }
     },
     "count": {
@@ -86,8 +86,8 @@
       "query_target_misses": 0,
       "gallery_target_misses_all_views": 0,
       "min_foreign_frames_with_same_category": 44,
-      "queries_with_foreign_candidates": 1,
-      "foreign_candidates": 22,
+      "queries_with_foreign_candidates": 2,
+      "foreign_candidates": 2,
       "score": {
         "source_hit_at_5": {
           "hits": 4,
@@ -120,7 +120,7 @@
           "rate": 1.0
         },
         "same_source_frames_at_5": 15,
-        "foreign_frames_at_5": 1
+        "foreign_frames_at_5": 2
       },
       "timeline": {
         "source_hit_at_5": {
@@ -130,31 +130,31 @@
         },
         "source_misses_at_5": 0,
         "view_recall_at_5": {
-          "hits": 13,
+          "hits": 15,
           "total": 16,
-          "rate": 0.8125
+          "rate": 0.9375
         },
         "view_outcomes": {
           "query_miss": 0,
           "view_miss": 0,
           "below_threshold": 1,
           "different_box_selected": 0,
-          "outside_top5": 2,
-          "hit": 13
+          "outside_top5": 0,
+          "hit": 15
         },
         "hits_by_point": {
           "C1": 4,
           "C2": 4,
-          "C3": 2,
-          "C4": 3
+          "C3": 3,
+          "C4": 4
         },
         "same_source_ignoring_returned_box_at_5": {
           "hits": 4,
           "total": 4,
           "rate": 1.0
         },
-        "same_source_frames_at_5": 13,
-        "foreign_frames_at_5": 3
+        "same_source_frames_at_5": 15,
+        "foreign_frames_at_5": 2
       }
     },
     "luggage": {
@@ -163,7 +163,7 @@
       "gallery_target_misses_all_views": 5,
       "min_foreign_frames_with_same_category": 16,
       "queries_with_foreign_candidates": 1,
-      "foreign_candidates": 11,
+      "foreign_candidates": 1,
       "score": {
         "source_hit_at_5": {
           "hits": 3,
@@ -206,22 +206,22 @@
         },
         "source_misses_at_5": 1,
         "view_recall_at_5": {
-          "hits": 7,
+          "hits": 10,
           "total": 16,
-          "rate": 0.4375
+          "rate": 0.625
         },
         "view_outcomes": {
           "query_miss": 4,
           "view_miss": 2,
           "below_threshold": 0,
           "different_box_selected": 0,
-          "outside_top5": 3,
-          "hit": 7
+          "outside_top5": 0,
+          "hit": 10
         },
         "hits_by_point": {
-          "C1": 2,
-          "C2": 1,
-          "C3": 2,
+          "C1": 3,
+          "C2": 2,
+          "C3": 3,
           "C4": 2
         },
         "same_source_ignoring_returned_box_at_5": {
@@ -229,8 +229,8 @@
           "total": 4,
           "rate": 0.75
         },
-        "same_source_frames_at_5": 7,
-        "foreign_frames_at_5": 4
+        "same_source_frames_at_5": 10,
+        "foreign_frames_at_5": 1
       }
     }
   },

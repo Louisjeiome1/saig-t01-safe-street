@@ -1,0 +1,265 @@
+{
+  "checks": [
+    {
+      "name": "浏览器已连接本机",
+      "passed": true,
+      "detail": "159.0.8154.112"
+    },
+    {
+      "name": "合成序列首屏",
+      "passed": true,
+      "detail": "66"
+    },
+    {
+      "name": "选区各边及顶点一致纳入，凹多边形留空区域排除",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "触线返回、边界抖动不累计，跨线后仅计一次",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "越过四位数年份时停止导出与送审",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "无效间隔禁用趋势估计",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "quiet触发蓝色",
+      "passed": true,
+      "detail": "17"
+    },
+    {
+      "name": "busy触发黄色",
+      "passed": true,
+      "detail": "66"
+    },
+    {
+      "name": "show触发橙色",
+      "passed": true,
+      "detail": "104"
+    },
+    {
+      "name": "queue触发红色",
+      "passed": true,
+      "detail": "143"
+    },
+    {
+      "name": "恰好达到红线时触发红色",
+      "passed": true,
+      "detail": "红色"
+    },
+    {
+      "name": "逆序阈值拒绝生效",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "点位阈值刷新恢复",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "方向反转后进出对调",
+      "passed": true,
+      "detail": "4 / 3"
+    },
+    {
+      "name": "手绘范围按检测点重算",
+      "passed": true,
+      "detail": [
+        66,
+        31
+      ]
+    },
+    {
+      "name": "区域刷新保留",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "按秒换算十分钟外推",
+      "passed": true,
+      "detail": [
+        "82 人",
+        "73 人"
+      ]
+    },
+    {
+      "name": "导出历史人数、阈值、当前抓拍时间",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "证据到达看板且重复提交拦截",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "390宽手机无横向溢出",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "公开图片逐张识别，单图隐藏进出及预测",
+      "passed": true,
+      "detail": [
+        9.37,
+        1211.5
+      ]
+    },
+    {
+      "name": "换图序列仅按已查看帧计算",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "换图保留指定时间并按帧间隔写入报告",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "历史回看禁止使用后续帧",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "坏图不覆盖上一组分析",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "仅本机网络且无脚本错误",
+      "passed": true,
+      "detail": [
+        [],
+        []
+      ]
+    }
+  ],
+  "scenes": [
+    "01-午间客流热力图",
+    "02-入口积压与趋势",
+    "03-多边形区域与检测框",
+    "04-双向计数线与历史回看",
+    "05-手机端预警与阈值"
+  ],
+  "statistics": {
+    "levels": 4,
+    "count": [
+      {
+        "file": "000000263969.jpg",
+        "label": 2,
+        "found": 2,
+        "wallMs": 747.1,
+        "ms": 702
+      },
+      {
+        "file": "000000231747.jpg",
+        "label": 2,
+        "found": 1,
+        "wallMs": 708.4,
+        "ms": 692
+      },
+      {
+        "file": "000000151480.jpg",
+        "label": 11,
+        "found": 14,
+        "wallMs": 646.4,
+        "ms": 627
+      },
+      {
+        "file": "000000341973.jpg",
+        "label": 2,
+        "found": 2,
+        "wallMs": 959.9,
+        "ms": 945
+      },
+      {
+        "file": "000000021903.jpg",
+        "label": 2,
+        "found": 2,
+        "wallMs": 692.2,
+        "ms": 667
+      },
+      {
+        "file": "000000412362.jpg",
+        "label": 3,
+        "found": 3,
+        "wallMs": 573.7,
+        "ms": 560
+      },
+      {
+        "file": "000000177065.jpg",
+        "label": 5,
+        "found": 6,
+        "wallMs": 548.5,
+        "ms": 529
+      },
+      {
+        "file": "000000080932.jpg",
+        "label": 2,
+        "found": 2,
+        "wallMs": 545.1,
+        "ms": 533
+      },
+      {
+        "file": "000000021167.jpg",
+        "label": 2,
+        "found": 2,
+        "wallMs": 562.0,
+        "ms": 544
+      },
+      {
+        "file": "000000388056.jpg",
+        "label": 10,
+        "found": 9,
+        "wallMs": 554.0,
+        "ms": 544
+      },
+      {
+        "file": "000000013659.jpg",
+        "label": 5,
+        "found": 5,
+        "wallMs": 625.1,
+        "ms": 605
+      },
+      {
+        "file": "000000142971.jpg",
+        "label": 4,
+        "found": 4,
+        "wallMs": 1025.3,
+        "ms": 1002
+      },
+      {
+        "file": "000000063047.jpg",
+        "label": 6,
+        "found": 4,
+        "wallMs": 1031.7,
+        "ms": 1014
+      },
+      {
+        "file": "000000301718.jpg",
+        "label": 2,
+        "found": 2,
+        "wallMs": 1026.9,
+        "ms": 1010
+      },
+      {
+        "file": "000000275198.jpg",
+        "label": 5,
+        "found": 5,
+        "wallMs": 1211.5,
+        "ms": 1193
+      }
+    ],
+    "mape": 9.37,
+    "wallMax": 1211.5
+  }
+}
