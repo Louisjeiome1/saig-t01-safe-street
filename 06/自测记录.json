@@ -1,0 +1,167 @@
+{
+  "code": "06",
+  "title": "管制刀具类物品识别",
+  "passed": 35,
+  "total": 35,
+  "checks": [
+    {
+      "name": "01 页面加载无脚本报错",
+      "passed": true
+    },
+    {
+      "name": "01 标题含#06",
+      "passed": true
+    },
+    {
+      "name": "01 默认阈值25%",
+      "passed": true
+    },
+    {
+      "name": "02 S1刀具检出",
+      "passed": true
+    },
+    {
+      "name": "02 合成来源标注",
+      "passed": true
+    },
+    {
+      "name": "02 复核按钮可见",
+      "passed": true
+    },
+    {
+      "name": "02 合成画面有实际内容",
+      "passed": true
+    },
+    {
+      "name": "02 画面内含合成水印",
+      "passed": true
+    },
+    {
+      "name": "02 悬停显示局部放大",
+      "passed": true
+    },
+    {
+      "name": "02 点选结果固定放大",
+      "passed": true
+    },
+    {
+      "name": "02 放大框标注来源与置信度",
+      "passed": true
+    },
+    {
+      "name": "03 阈值90%刀具排除",
+      "passed": true
+    },
+    {
+      "name": "03 阈值25%恢复检出",
+      "passed": true
+    },
+    {
+      "name": "04 S3雨伞排除",
+      "passed": true
+    },
+    {
+      "name": "05 S7混合检出+排除",
+      "passed": true
+    },
+    {
+      "name": "06 复核送交日志",
+      "passed": true
+    },
+    {
+      "name": "06 #10收到复核记录",
+      "passed": true
+    },
+    {
+      "name": "06 送交抓拍时间与画面一致",
+      "passed": true
+    },
+    {
+      "name": "06 详情含抓拍时间与点位",
+      "passed": true
+    },
+    {
+      "name": "06 送交记录非当刻补写",
+      "passed": true
+    },
+    {
+      "name": "06b 结果区同步新抓拍时间",
+      "passed": true
+    },
+    {
+      "name": "06b 第二条证据使用新抓拍时间",
+      "passed": true
+    },
+    {
+      "name": "06b 两条证据时间互不相同",
+      "passed": true
+    },
+    {
+      "name": "07 误报标记日志",
+      "passed": true
+    },
+    {
+      "name": "08 重置清空",
+      "passed": true
+    },
+    {
+      "name": "08 重置复核隐藏",
+      "passed": true
+    },
+    {
+      "name": "09 清空日志",
+      "passed": true
+    },
+    {
+      "name": "10 文件标签显示载入",
+      "passed": true
+    },
+    {
+      "name": "10 画面为实际合成图内容",
+      "passed": true
+    },
+    {
+      "name": "10 仅映射 knife 类型 hints",
+      "passed": true
+    },
+    {
+      "name": "10 不使用 objects 里的刀类别",
+      "passed": true
+    },
+    {
+      "name": "10 结果标注本机模型来源",
+      "passed": true
+    },
+    {
+      "name": "10 结果区显示抓拍时间",
+      "passed": true
+    },
+    {
+      "name": "11 重新检测可用",
+      "passed": true
+    },
+    {
+      "name": "12 390px无横向溢出",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "01-刀具候选与抓拍时间.png",
+    "02-局部放大与置信度.png",
+    "03-雨伞排除对照.png",
+    "04-混合场景候选.png",
+    "05-手机端刀具候选.png"
+  ],
+  "public_measurements": [
+    "本机公开图推理：20张，平均271.1ms，最慢285.1ms。",
+    "sample 阈值25%：定位命中9/10，对照长条物误报0/10。",
+    "holdout 阈值25%：定位命中15/18，对照长条物误报0/35。",
+    "reserve 阈值25%：定位命中1/7，对照长条物误报0/2。",
+    "reserve刀具框最长边18–42像素，仅属一般刀具；道具长刀及≥80%召回尚未证实。"
+  ],
+  "limitations": [
+    "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+    "候选可能过小、类别或位置不准；人工复核不可省略，不能据此判断管制属性或持有人身份。"
+  ],
+  "source_result": "tmp/t01/verified/06/result.json"
+}

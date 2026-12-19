@@ -1,0 +1,33 @@
+.t05-sources, .t05-params, .t05-tools, .t05-wl-form { align-items: center; }
+.t05-field { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); }
+.t05-field select, .t05-field input { border: 1px solid var(--line); border-radius: 6px; background: white; padding: 4px 6px; font-size: 13px; color: var(--ink); }
+.t05-field input[type="number"] { width: 70px; }
+.t05-field input[type="time"] { width: 104px; }
+.t05-upload button { border: 1px solid var(--line); background: white; border-radius: 6px; padding: 4px 12px; font-size: 13px; cursor: pointer; color: var(--ink); }
+.t05-source { font-size: 12px; color: var(--accent); background: #e4f0ef; border-radius: 12px; padding: 3px 10px; }
+.t05-stage { min-width: 0; }
+.t05-canvas-wrap { position: relative; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #eef3f4; }
+.t05-canvas-wrap canvas { display: block; width: 100%; height: auto; }
+.t05-draw-hint { position: absolute; left: 10px; top: 10px; font-size: 12px; color: white; background: rgba(19,46,59,.8); padding: 4px 10px; border-radius: 12px; }
+.t05-tools { margin-top: 10px; }
+.t05-note { font-size: 12px; margin: 6px 0 0; }
+.t05-meta { font-size: 13px; margin: 6px 0; }
+.t05-side { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.t05-curve-panel { margin-top: 12px; padding: 14px; }
+.t05-curve-panel canvas { display: block; width: 100%; height: auto; }
+.t05-wl, .t05-alerts { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+.t05-wl li, .t05-alerts li { border-top: 1px solid var(--line); padding: 7px 0; }
+.t05-wl li:first-child, .t05-alerts li:first-child { border-top: none; }
+.t05-wl .empty, .t05-alerts .empty { color: var(--muted); }
+.t05-wl-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.t05-wl-item button { font-size: 12px; padding: 2px 8px; }
+.t05-alert-title { font-weight: 600; color: var(--warn); }
+.t05-alert-detail { color: var(--muted); font-size: 12px; margin: 2px 0 6px; }
+.t05-alert-actions button { font-size: 12px; padding: 2px 8px; margin-right: 6px; }
+.t05-alert-status { font-size: 11px; color: var(--muted); margin-left: 6px; }
+.t05-normal { color: var(--accent); }
+.t05-warn { color: var(--warn); }
+.t05-curve-panel h2 { margin-bottom: 8px; }
+@media (max-width: 900px) {
+  .t05-field input[type="number"] { width: 60px; }
+}

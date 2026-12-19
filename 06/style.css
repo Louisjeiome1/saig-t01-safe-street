@@ -1,0 +1,42 @@
+/* #06 管制刀具 — style.css */
+.t06-layout.split { display: grid; grid-template-columns: minmax(0,1fr) 350px; gap: 16px; }
+@media (max-width:900px) { .t06-layout.split { grid-template-columns: 1fr; } }
+
+.t06-canvas-panel { padding: 12px; }
+.t06-toolbar { align-items: center; margin-bottom: 10px; }
+.t06-file-btn { cursor: pointer; }
+.t06-select { padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; font-size: 13px; background: var(--paper); color: var(--ink); max-width: 200px; }
+.t06-canvas-wrap { position: relative; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #eef1f4; min-height: 360px; }
+.t06-canvas-wrap canvas { display: block; width: 100%; height: auto; }
+.t06-canvas-wrap .t06-zoom canvas { width: 240px; height: 180px; }
+.t06-watermark { position: absolute; right: 8px; bottom: 8px; font-size: 10px; color: rgba(19,46,59,0.4); background: rgba(255,255,255,0.7); padding: 1px 6px; border-radius: 3px; pointer-events: none; display: none; }
+.t06-watermark.show { display: block; }
+
+.t06-zoom { position: absolute; bottom: 8px; right: 8px; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.12); z-index: 5; }
+.t06-zoom canvas { display: block; border-radius: 3px; }
+.t06-zoom-label { font-size: 10px; color: var(--muted); text-align: center; margin-top: 2px; }
+
+.t06-legend { margin-top: 8px; font-size: 12px; align-items: center; }
+.t06-dot { width: 10px; height: 10px; border-radius: 2px; display: inline-block; margin-right: 4px; }
+.t06-dot-knife { background: var(--warn); }
+.t06-dot-fp { background: #f59e0b; }
+
+.t06-side { display: flex; flex-direction: column; gap: 12px; }
+.t06-slider-label { font-size: 13px; color: var(--ink); display: block; }
+.t06-slider-label span { font-weight: 700; }
+input[type=range] { width: 100%; accent-color: var(--accent); margin-top: 4px; }
+
+.t06-result-box { min-height: 60px; font-size: 13px; }
+.t06-result-item { border: 1px solid var(--line); border-left: 3px solid var(--warn); border-radius: 6px; padding: 8px; margin-bottom: 6px; font-size: 13px; }
+.t06-result-item.excluded { border-left-color: #f59e0b; }
+.t06-result-item .t06-conf { font-weight: 700; }
+.t06-result-item .t06-reason { color: var(--muted); font-size: 12px; }
+
+.t06-log { list-style: none; margin: 0; padding: 0; max-height: 160px; overflow-y: auto; font-size: 12px; }
+.t06-log li { padding: 4px 0; border-bottom: 1px solid var(--line); }
+.t06-log li .t06-tag { display: inline-block; padding: 1px 5px; border-radius: 3px; font-size: 10px; margin-right: 4px; }
+.t06-tag-review { background: var(--accent); color: #fff; }
+.t06-tag-dismiss { background: var(--muted); color: #fff; }
+.t06-tag-demo { background: #f59e0b; color: #000; }
+.t06-log .empty { color: var(--muted); font-style: italic; border: none; }
+.t06-result-item.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }

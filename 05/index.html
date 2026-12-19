@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#05 异常聚集识别</title>
+<link rel="stylesheet" href="../T01/web/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="desk t05">
+  <div class="row t05-sources">
+    <label class="t05-field">合成示意
+      <select id="demoSelect">
+        <option value="normal">正常通行</option>
+        <option value="surge">人数突增</option>
+        <option value="linger">长时间围聚</option>
+        <option value="queue">排队区</option>
+        <option value="show">表演时段</option>
+      </select>
+    </label>
+    <button id="btnDemo" class="primary">载入合成示意</button>
+    <label class="t05-field t05-upload">本地图片序列
+      <input id="fileInput" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+      <button id="btnFiles" type="button">选择图片</button>
+    </label>
+    <span id="sourceLabel" class="t05-source">合成示意</span>
+  </div>
+
+  <div class="row t05-params">
+    <label class="t05-field">帧间隔(分钟)
+      <input id="interval" type="number" min="0.1" step="0.5" value="1">
+    </label>
+    <label class="t05-field">突增阈值(人)
+      <input id="surgeThreshold" type="number" min="1" step="1" value="10">
+    </label>
+    <label class="t05-field">围聚人数(人)
+      <input id="lingerCount" type="number" min="1" step="1" value="12">
+    </label>
+    <label class="t05-field">持续(分钟)
+      <input id="lingerMinutes" type="number" min="1" step="1" value="5">
+    </label>
+    <label class="t05-field">本地时间
+      <input id="startTime" type="time" step="60" value="09:00">
+    </label>
+    <button id="btnPlay">播放</button>
+    <button id="btnNext">下一帧</button>
+    <button id="btnReset">重置</button>
+  </div>
+
+  <div class="split">
+    <section class="panel t05-stage">
+      <div class="t05-canvas-wrap">
+        <canvas id="frame" width="960" height="540"></canvas>
+        <span id="drawHint" class="t05-draw-hint" hidden>拖拽框选关注区域或白名单区域</span>
+      </div>
+      <div class="row t05-tools">
+        <label class="t05-field">框选用途
+          <select id="drawType">
+            <option value="region">关注区域</option>
+            <option value="whitelist">白名单区域</option>
+          </select>
+        </label>
+        <button id="btnDraw">开始框选</button>
+        <button id="btnResetRegion">恢复全区</button>
+        <span id="regionLabel" class="muted">当前统计：全区</span>
+      </div>
+      <section class="panel t05-curve-panel">
+        <h2>人数曲线</h2>
+        <canvas id="curve" width="880" height="200"></canvas>
+        <p class="muted t05-note">曲线按帧序号排列，时间为按帧间隔推算的本地时间；标记为触发帧。</p>
+      </section>
+    </section>
+
+    <aside class="t05-side">
+      <section class="panel">
+        <h2>当前判断</h2>
+        <p class="t05-meta">区域内人数 <b id="statCount">0</b></p>
+        <p class="t05-meta">较 <span id="surgeWindow">10</span> 分钟前 <b id="statDelta">0</b></p>
+        <p class="t05-meta">围聚已持续 <b id="statStay">0</b> 分钟</p>
+        <p class="t05-meta">状态 <b id="statState" class="t05-normal">正常</b></p>
+      </section>
+
+      <section class="panel">
+        <h2>白名单</h2>
+        <ul id="whitelist" class="t05-wl"><li class="empty">暂无白名单</li></ul>
+        <div class="row t05-wl-form">
+          <label class="t05-field">类型
+            <select id="wlType">
+              <option value="area">区域</option>
+              <option value="time">时段</option>
+            </select>
+          </label>
+          <label class="t05-field t05-wl-time">起
+            <input id="wlStart" type="time" step="60" value="09:00">
+          </label>
+          <label class="t05-field t05-wl-time">止
+            <input id="wlEnd" type="time" step="60" value="10:00">
+          </label>
+          <button id="btnAddWl">添加</button>
+        </div>
+        <p class="muted t05-note">区域白名单只排除落在该区域内的点，其余人数照常统计；时段支持跨日。</p>
+      </section>
+
+      <section class="panel">
+        <h2>提示（待人工复核）</h2>
+        <ul id="alertList" class="t05-alerts"><li class="empty">暂无提示</li></ul>
+        <p class="muted t05-meta">已确认 <b id="statConfirmed">0</b> 条 · 已忽略 <b id="statIgnored">0</b> 条</p>
+        <div class="row">
+          <label class="t05-field">摄像头
+            <select id="camera" aria-label="摄像头点位">
+              <option value="C1">C1 西门</option>
+              <option value="C2">C2 林荫路</option>
+              <option value="C3">C3 中央广场</option>
+              <option value="C4">C4 东桥</option>
+            </select>
+          </label>
+          <button id="btnLink" class="primary">送交 #10 复核</button>
+        </div>
+      </section>
+    </aside>
+  </div>
+</main>
+<script src="../T01/web/desk.js"></script>
+<script src="../T01/web/street.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

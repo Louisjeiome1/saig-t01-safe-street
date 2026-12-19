@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" preserveAspectRatio="none">
+  <defs>
+    <pattern id="lots" patternUnits="userSpaceOnUse" width="107" height="77">
+      <rect width="107" height="77" fill="#e7ece8"/>
+      <path d="M0 0H107V77" fill="none" stroke="white" stroke-width="8"/>
+      <path d="M9 9H44V26H28V61H9ZM51 9H94V23H51ZM46 35H81V43H94V62H46Z" fill="#d2ddd9" stroke="#c7d5d2"/>
+    </pattern>
+    <g id="tree" fill="#91c7a2"><circle r="7"/><circle cx="9" cy="5" r="5"/></g>
+  </defs>
+  <rect width="400" height="264" fill="#e2ece7"/>
+  <g transform="rotate(-13 200 132)">
+    <rect x="-60" y="-60" width="540" height="410" fill="url(#lots)"/>
+    <path d="M222 8H395V70H222ZM-50 168H101V286H-50Z" fill="#b8ddc0"/>
+    <path d="M208 -50V320M-60 106H470M108 106V-60M320 106V253" stroke="#c4d5d4" stroke-width="19"/>
+    <path d="M208 -50V320M-60 106H470M108 106V-60M320 106V253" stroke="#fffefa" stroke-width="15"/>
+    <path d="M208 -50V320M-60 106H470" stroke="#dfd9c8" stroke-width="2" stroke-dasharray="9 6"/>
+    <path d="M224 14L262 58L301 14L356 61M-10 206H60L99 170" fill="none" stroke="#f4faf6" stroke-width="5"/>
+    <use href="#tree" x="236" y="51"/><use href="#tree" x="252" y="24"/><use href="#tree" x="276" y="24"/>
+    <use href="#tree" x="302" y="54"/><use href="#tree" x="46" y="183"/><use href="#tree" x="22" y="183"/>
+  </g>
+  <path d="M-12 198C94 195 168 271 268 209S366 182 421 120V290H-12Z" fill="#9cd7e5" stroke="#f9f9ef" stroke-width="10"/>
+  <path d="M-12 211C94 208 168 284 268 222S366 195 421 133" fill="none" stroke="#bbe6ef" stroke-width="3"/>
+  <path d="M220 192L251 270" stroke="#88aab2" stroke-width="26"/>
+  <path d="M220 192L251 270" stroke="white" stroke-width="19"/>
+  <path d="M371 10L363 34L371 30L379 34Z" fill="#345867"/>
+  <text x="371" y="48" text-anchor="middle" fill="#345867" font-family="sans-serif" font-size="12">N</text>
+</svg>

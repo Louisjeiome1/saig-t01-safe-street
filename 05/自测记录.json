@@ -1,0 +1,159 @@
+{
+  "code": "05",
+  "title": "异常聚集识别",
+  "passed": 34,
+  "total": 34,
+  "checks": [
+    {
+      "name": "页面无脚本错误",
+      "passed": true
+    },
+    {
+      "name": "合成示意载入",
+      "passed": true
+    },
+    {
+      "name": "正常通行不告警",
+      "passed": true
+    },
+    {
+      "name": "突增提示出现",
+      "passed": true
+    },
+    {
+      "name": "突增状态标记",
+      "passed": true
+    },
+    {
+      "name": "突增提示带触发帧",
+      "passed": true
+    },
+    {
+      "name": "同一突增事件不重复提示",
+      "passed": true
+    },
+    {
+      "name": "围聚提示出现",
+      "passed": true
+    },
+    {
+      "name": "围聚提示可确认",
+      "passed": true
+    },
+    {
+      "name": "排队区演示载入",
+      "passed": true
+    },
+    {
+      "name": "关注区域只统计区域内人数",
+      "passed": true
+    },
+    {
+      "name": "恢复全区后统计其余点",
+      "passed": true
+    },
+    {
+      "name": "跨日时段生效",
+      "passed": true
+    },
+    {
+      "name": "白名单期间无突增提示",
+      "passed": true
+    },
+    {
+      "name": "时段外恢复统计",
+      "passed": true
+    },
+    {
+      "name": "白名单可删除",
+      "passed": true
+    },
+    {
+      "name": "重置清空提示",
+      "passed": true
+    },
+    {
+      "name": "重置回到第 1 帧",
+      "passed": true
+    },
+    {
+      "name": "一小时正常序列无突增误报",
+      "passed": true
+    },
+    {
+      "name": "一小时正常序列无围聚误报",
+      "passed": true
+    },
+    {
+      "name": "一小时序列覆盖 3599 秒以上",
+      "passed": true
+    },
+    {
+      "name": "送交 #10 生成记录",
+      "passed": true
+    },
+    {
+      "name": "#10 复核看板读到 #05 记录",
+      "passed": true
+    },
+    {
+      "name": "逐条提示可单独送交",
+      "passed": true
+    },
+    {
+      "name": "送交记录含触发时间",
+      "passed": true
+    },
+    {
+      "name": "送交记录点位与提示一致",
+      "passed": true
+    },
+    {
+      "name": "送交画面为触发帧",
+      "passed": true
+    },
+    {
+      "name": "真实换图样本存在",
+      "passed": true
+    },
+    {
+      "name": "真实换图识别完成",
+      "passed": true
+    },
+    {
+      "name": "真实图检测到人数",
+      "passed": true
+    },
+    {
+      "name": "真实图序列可推进",
+      "passed": true
+    },
+    {
+      "name": "手机截图前跨夜白名单生效",
+      "passed": true
+    },
+    {
+      "name": "390 宽无横向溢出",
+      "passed": true
+    },
+    {
+      "name": "手机截图为合成演练",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "01-正常通行.png",
+    "02-人数突增.png",
+    "03-长时间围聚.png",
+    "04-区域白名单排除.png",
+    "05-跨日时段与曲线.png"
+  ],
+  "public_measurements": [
+    "本机公开图推理：12张，平均275.4ms，最慢293.9ms。"
+  ],
+  "limitations": [
+    "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+    "固定视角连续图是必要条件；区域外人数、白名单及时间范围需人工核对。"
+  ],
+  "source_result": "tmp/t01/verified/05/result.json"
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>平安街区 · T01 公共安全视觉 AI</title>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
+</head>
+<body>
+  <header class="desk-bar"><div class="desk-inner">
+    <a class="desk-brand" href="./index.html"><span class="desk-symbol" aria-hidden="true"></span>平安街区</a>
+    <div class="desk-state"><span class="desk-led" role="status">连接本机</span><a id="board" class="desk-review" href="../../10/" hidden>复核看板 ↗</a></div>
+  </div></header>
+  <main class="desk">
+    <div class="intro">
+      <div>
+        <h1>街区图片分析</h1>
+        <p>选一项开始演练，或导入授权静态图片。涉及时长与运动的分析需连续抓拍图。</p>
+      </div>
+      <p class="meta">SAIG &nbsp; / &nbsp; T01 公共安全视觉 AI</p>
+    </div>
+    <div class="panel offline" hidden>
+      <h2>请先启动本机识别服务</h2>
+      <p>完整解压后，双击根目录的「启动.cmd」，在自动打开的浏览器页面中选择题目。</p>
+      <button id="retry">重新连接</button>
+    </div>
+    <nav id="pages" aria-label="按题号选择"></nav>
+    <footer>
+      <span>预览图均为 AI 合成示意。现场换图仅在本机处理，请勿使用真实监控图片。</span>
+      <span>所有提示由人复核，确认送交后缩略图保存在当前浏览器。</span>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,72 @@
+#crowd .tools { margin-bottom: 16px; }
+#crowd label { display: flex; gap: 7px; align-items: center; }
+#crowd #origin { margin-right: auto; color: var(--muted); font-size: 13px; }
+#crowd #status { padding: 12px; margin-bottom: 14px; border-left: 3px solid #c68932; color: #7b4406; background: #fff7de; }
+#crowd .workspace { display: flex; flex-direction: column; min-width: 0; gap: 14px; }
+#crowd .metrics { display: grid; grid-template-columns: repeat(4, 1fr); padding: 17px 0; }
+#crowd .metrics div { padding: 0 20px; min-width: 0; color: var(--muted); font-size: 13px; }
+#crowd .metrics div + div { border-left: 1px solid #e0eaed; }
+#crowd .metrics strong { display: block; font-size: clamp(24px, 2.2vw, 34px); font-weight: 650; line-height: 1.3; color: var(--ink); }
+#crowd .metrics div:first-child strong { color: var(--accent); }
+#crowd small, #crowd .muted { font-size: 12px; line-height: 1.65; }
+#crowd .toggles h2 { margin-right: auto; }
+#crowd .toggles { margin-bottom: 12px; font-size: 13px; }
+#crowd .toggles label { gap: 2px; }
+#crowd .stage { overflow: hidden; background: #1b333a; border-radius: 8px; display: grid; place-items: center; }
+#crowd #view { display: block; max-height: 530px; max-width: 100%; width: auto; height: auto; }
+#crowd #view.drawing { cursor: crosshair; touch-action: none; }
+#crowd .timebar { padding-top: 12px; font-size: 13px; }
+#crowd .timebar button { padding: 0 12px; font-size: 22px; line-height: 30px; }
+#crowd .timebar input { flex: 1; min-width: 80px; }
+#crowd #legend i { display: inline-block; width: 72px; height: 7px; vertical-align: middle; border-radius: 4px; background: linear-gradient(to right,#175ec5,#0096c3,#0ac290,#fadf50,#fa7529,#d32a19); }
+#crowd #view { max-height: 600px; }
+#crowd .stage { grid-template-columns: minmax(0,1fr); }
+#crowd input:invalid { border-color: #b33a21; }
+#crowd .alert-card { border-top: 4px solid var(--signal); }
+#crowd #level { margin-left: auto; color: var(--level); background: var(--pale); border-radius: 6px; padding: 4px 12px; }
+#crowd .bands { display: flex; gap: 4px; margin-block: 16px 11px; }
+#crowd .bands span { display: block; height: 6px; background: var(--bar); opacity: .26; border-radius: 4px; flex: 1; }
+#crowd .bands .selected { opacity: 1; }
+#crowd #advice { font-size: 13px; line-height: 1.7; }
+#crowd form { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 12px; }
+#crowd .caption { justify-content: space-between; }
+#crowd .caption span, #crowd .threshold-row { font-size: 12px; color: var(--muted); }
+#crowd .threshold-row { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin: 8px 0 15px; }
+#crowd .threshold-row label { display: grid; gap: 3px; }
+#crowd .threshold-row input { width: 100%; padding: 6px 9px; color: var(--ink); font-size: 16px; }
+#crowd .settings { display: grid; gap: 11px; }
+#crowd .settings label { color: var(--muted); font-size: 13px; justify-content: space-between; }
+#crowd .settings input, #crowd .settings select { width: 48%; color: var(--ink); }
+#crowd .settings .start { flex-wrap: wrap; }
+#crowd .settings .start input { width: 100%; }
+#crowd .settings #line { margin-left: auto; width: 42%; }
+#crowd .settings output { min-width: 32px; text-align: right; }
+#crowd .outlook .row { justify-content: space-between; }
+#crowd .outlook b { color: var(--accent); }
+#crowd .outlook i { color: #ad671f; font-style: normal; }
+#crowd #trend { width: 100%; height: 150px; display: block; }
+@media (max-width: 1120px) {
+  #crowd .metrics div { padding: 0 10px; }
+  #crowd .metrics div { font-size: 12px; }
+  #crowd .timebar { gap: 6px; }
+}
+@media (max-width: 900px) {
+  #crowd .split { display: flex; flex-direction: column; gap: 13px; }
+  #crowd .workspace { display: contents; }
+  #crowd .metrics { order: 1; }
+  #crowd .viewport { order: 2; }
+  #crowd .alert-card { order: 3; }
+  #crowd .settings { order: 4; }
+  #crowd .outlook { order: 5; }
+}
+@media (max-width: 610px) {
+  #crowd .metrics { grid-template-columns: 1fr 1fr; row-gap: 14px; padding-block: 14px; }
+  #crowd .metrics div:nth-child(3) { border-left: 0; }
+  #crowd .metrics div { padding-inline: 14px; }
+  #crowd .toggles h2 { width: 100%; }
+  #crowd .tools { gap: 8px; }
+  #crowd .tools button, #crowd .tools select { padding-inline: 8px; }
+  #crowd #origin { width: 100%; order: 6; }
+  #crowd .timebar output { font-size: 12px; }
+  #crowd .timebar .muted { width: 100%; }
+}

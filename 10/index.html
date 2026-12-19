@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>统一预警看板与人工复核 · 平安街区</title>
+  <link rel="stylesheet" href="../T01/web/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="desk">
+  <div class="watch">
+    <div class="tools10">
+      <div id="sources" role="group" aria-label="提示来源">
+        <button data-source="all">全部</button>
+        <button data-source="sent">手工送交</button>
+        <button data-source="demo">规则演练</button>
+      </div>
+      <button id="replace">本地换图</button>
+      <input id="file10" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+      <a href="#queue" class="jump10">提示列表</a>
+      <a href="#region" class="jump10">区域地图</a>
+      <a href="#daily">值班日报 ↓</a>
+    </div>
+    <p id="fault" role="alert" hidden></p>
+    <div class="grid10">
+      <section id="queue" class="panel">
+        <div class="line10">
+          <h2>提示列表 <span id="count10"></span></h2>
+          <button class="link10" id="clear" hidden></button>
+        </div>
+        <div class="filters10">
+          <select id="origin" aria-label="来源题号"><option value="">全部题号</option></select>
+          <select id="status-filter" aria-label="复核状态"><option value="">全部状态</option></select>
+        </div>
+        <div id="alert-list" aria-label="提示队列"></div>
+        <p id="empty-queue" hidden>暂无匹配提示</p>
+      </section>
+      <div class="middle10">
+      <section id="evidence" class="panel">
+        <div class="line10">
+          <strong id="caption" aria-live="polite"></strong>
+          <div class="pager10">
+            <button id="prev" aria-label="上一条">‹</button>
+            <span id="position"></span>
+            <button id="next" aria-label="下一条">›</button>
+          </div>
+        </div>
+        <div id="empty10" hidden>
+          <h2>暂无匹配提示</h2>
+          <p>可调整筛选，或在 #01–#09 换图后手工送交。</p>
+          <button id="reset">查看全部</button>
+        </div>
+        <div id="record10" hidden>
+          <button id="expand10" aria-label="放大证据图">
+            <img id="detail-img" alt="">
+            <span>放大 ↗</span>
+          </button>
+          <div class="line10">
+            <h2 id="detail-heading"></h2>
+            <span id="detail-status"></span>
+          </div>
+          <p id="detail-summary"></p>
+          <div class="line10 meta10">
+            <span id="detail-time"></span>
+            <a id="upstream">前往来源换图 ↗</a>
+          </div>
+        </div>
+      </section>
+      <section id="history" class="panel">
+        <div class="line10">
+          <h2>处置记录 <span class="meta10" id="history-count"></span></h2>
+          <button class="link10" id="forget" hidden>删除本条图片记录</button>
+        </div>
+        <p id="receipt10" class="meta10" hidden></p>
+        <div id="history-list"></div>
+        <p id="detail-id" class="meta10"></p>
+      </section>
+      </div>
+      <div class="right10">
+      <section id="region" class="panel">
+        <div class="line10"><h2>区域示意图</h2><span class="meta10">点位数字为提示数</span></div>
+        <div id="map" aria-label="摄像头示意点位"></div>
+        <div class="line10 meta10"><strong id="spot"></strong><span id="map-hint"></span></div>
+      </section>
+      <section id="review" class="panel">
+        <div class="line10"><h2>人工复核</h2><span id="stage" class="meta10"></span></div>
+        <label>值班代号
+          <input id="operator" maxlength="8" autocomplete="off" placeholder="如 A01，字母开头" required pattern="[A-Za-z][A-Za-z0-9]{1,7}" title="字母开头，2 到 8 位字母或数字">
+        </label>
+        <label>操作说明
+          <input id="note" maxlength="80" autocomplete="off" placeholder="选填，勿填个人信息">
+        </label>
+        <div class="actions10">
+          <button data-action="confirmed" class="primary">确认</button>
+          <button data-action="false">误报</button>
+          <button data-action="resolved">已处置</button>
+        </div>
+      </section>
+      </div>
+    </div>
+    <section id="daily" class="panel">
+      <div class="line10">
+        <h2>值班日报 <time id="day10"></time></h2>
+        <button id="download-report">导出 TXT</button>
+      </div>
+      <p class="meta10">按本机日期汇总全部保留记录。提示按图片时间，送交按送交时间，复核按操作时间统计。待办包含往日。</p>
+      <div id="totals10"></div>
+      <details>
+        <summary>查看日报明细</summary>
+        <pre id="report-preview"></pre>
+      </details>
+    </section>
+    <dialog id="confirm10" aria-labelledby="question">
+      <h2 id="question"></h2>
+      <p id="context10"></p>
+      <div class="line10">
+        <button id="cancel10" autofocus>取消</button>
+        <button id="commit10" class="primary">确定</button>
+      </div>
+    </dialog>
+    <dialog id="photo10" aria-labelledby="image-title">
+      <div class="line10"><h2 id="image-title"></h2><button id="close10">关闭</button></div>
+      <img id="full10" alt="选中提示的完整截图" hidden>
+      <canvas id="sample10" hidden></canvas>
+      <p id="result10" role="status"></p>
+    </dialog>
+  </div>
+</main>
+<script src="../T01/web/desk.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

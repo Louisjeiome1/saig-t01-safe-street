@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#e9eef2"/>
+  <rect x="0" y="0" width="960" height="150" fill="#dfe7ec"/>
+  <rect x="0" y="150" width="960" height="200" fill="#c9d4db"/>
+  <rect x="0" y="350" width="960" height="190" fill="#e3e8ec"/>
+  <rect x="60" y="40" width="140" height="100" fill="#cfd9df"/>
+  <rect x="230" y="60" width="120" height="80" fill="#d6dee4"/>
+  <rect x="390" y="30" width="180" height="110" fill="#cfd9df"/>
+  <rect x="610" y="55" width="130" height="85" fill="#d6dee4"/>
+  <rect x="780" y="35" width="120" height="105" fill="#cfd9df"/>
+  <rect x="0" y="330" width="960" height="20" fill="#f2f5f7"/>
+  <g fill="#b9c5cd">
+    <rect x="80" y="200" width="20" height="120"/>
+    <rect x="240" y="200" width="20" height="120"/>
+    <rect x="400" y="200" width="20" height="120"/>
+    <rect x="560" y="200" width="20" height="120"/>
+    <rect x="720" y="200" width="20" height="120"/>
+    <rect x="880" y="200" width="20" height="120"/>
+  </g>
+  <text x="24" y="520" font-family="sans-serif" font-size="14" fill="#8b98a3">程序合成示意画面 · 非真实监控</text>
+</svg>

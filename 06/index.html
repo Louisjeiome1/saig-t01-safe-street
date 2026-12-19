@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>#06 管制刀具类物品识别</title>
+  <link rel="stylesheet" href="../T01/web/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="desk">
+  <div class="t06-layout split">
+    <div class="t06-main">
+      <div class="panel t06-canvas-panel">
+        <div class="t06-toolbar row">
+          <label class="t06-file-btn button primary">选择本地图片
+            <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" hidden>
+          </label>
+          <span class="muted" id="fileLabel">未选择文件</span>
+          <select id="sceneSelect" class="t06-select"><option value="">— 合成演示场景 —</option></select>
+          <button id="btnReset" class="button">重置</button>
+        </div>
+        <div class="row" style="margin-top:10px">
+          <label>点位
+            <select id="camera">
+              <option value="C1">C1 西门</option>
+              <option value="C2">C2 林荫路</option>
+              <option value="C3">C3 中央广场</option>
+              <option value="C4">C4 东桥</option>
+            </select>
+          </label>
+          <label>抓拍时间
+            <input id="captureAt" type="datetime-local" step="1" min="0001-01-01T00:00" max="9999-12-31T23:59:59" value="2026-12-19T09:00:00">
+          </label>
+        </div>
+        <div class="t06-canvas-wrap">
+          <canvas id="mainCanvas"></canvas>
+          <div id="zoomBox" class="t06-zoom" hidden><canvas id="zoomCanvas" width="240" height="180"></canvas><div class="t06-zoom-label"></div></div>
+          <div class="t06-watermark">AI 合成示意</div>
+        </div>
+        <div class="t06-legend row">
+          <span class="t06-dot t06-dot-knife"></span>疑似刀具
+          <span class="t06-dot t06-dot-fp"></span>长条物（排除）
+          <span class="muted">| 仅作提示，需人工复核</span>
+        </div>
+      </div>
+    </div>
+    <div class="t06-side">
+      <div class="panel">
+        <h3>检测参数</h3>
+        <label class="t06-slider-label">置信度阈值 <span id="threshVal">25</span>%</label>
+        <input id="threshSlider" type="range" min="20" max="95" value="25">
+        <div class="row" style="margin-top:8px">
+          <button id="btnReScan" class="button primary">重新检测</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>检测结果</h3>
+        <div id="resultBox" class="t06-result-box"><span class="muted">尚未检测</span></div>
+        <div id="reviewActions" class="row" style="margin-top:6px" hidden>
+          <button id="btnSendReview" class="button primary">送交复核 #10</button>
+          <button id="btnDismiss" class="button">标记误报</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>复核记录</h3>
+        <ul id="logList" class="t06-log"><li class="empty muted">暂无记录</li></ul>
+        <button id="btnClearLog" class="button" style="margin-top:6px">清空记录</button>
+      </div>
+      <div class="panel">
+        <h3>规则说明</h3>
+        <p class="muted">合成演示基于候选框长宽比、边缘方向一致性、金属色占比等几何特征加权计分；本地图片通过本机 RF-DETR 模型产出候选，不依赖场景预设标签。常见长条物通过形状和纹理规则辅助排除。候选不等于实物定性，请核对局部放大图后人工复核。</p>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="../T01/web/desk.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

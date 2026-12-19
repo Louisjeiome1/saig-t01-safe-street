@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#02 车流统计与穿行识别</title>
+<link rel="stylesheet" href="../T01/web/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="desk t02">
+  <div class="row t02-sources">
+    <label class="t02-field">合成示意
+      <select id="demoSelect">
+        <option value="calm">行人慢行</option>
+        <option value="mixed">混合通行</option>
+        <option value="zone">车辆进入禁行区</option>
+        <option value="fast">两轮车高速穿行</option>
+        <option value="hour">正常通行一小时</option>
+        <option value="recall">禁行进入召回演练</option>
+      </select>
+    </label>
+    <button id="btnDemo" class="primary">载入合成示意</button>
+    <label class="t02-field t02-upload">本地图片序列
+      <input id="fileInput" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+      <button id="btnFiles" type="button">选择图片</button>
+    </label>
+    <span id="sourceLabel" class="t02-source">合成示意</span>
+  </div>
+
+  <div class="row t02-params">
+    <label class="t02-field">帧间隔(秒)
+      <input id="interval" type="number" min="0.05" step="0.05" value="0.2">
+    </label>
+    <label class="t02-field">像素/米
+      <input id="pxPerMeter" type="number" min="1" step="1" value="20">
+    </label>
+    <label class="t02-field">高速阈值(米/秒)
+      <input id="fastThreshold" type="number" min="0" step="0.5" value="3">
+    </label>
+    <label class="t02-field">靠近行人(米)
+      <input id="nearMeters" type="number" min="0" step="0.5" value="1.5">
+    </label>
+    <button id="btnPlay">播放</button>
+    <button id="btnPrev">上一帧</button>
+    <button id="btnNext">下一帧</button>
+    <button id="btnReset">重置</button>
+  </div>
+
+  <div class="split">
+    <section class="panel t02-stage">
+      <div class="t02-canvas-wrap">
+        <canvas id="frame" width="960" height="540"></canvas>
+        <span id="drawHint" class="t02-draw-hint" hidden>在画面上拖拽绘制</span>
+      </div>
+      <div class="row t02-tools">
+        <label class="t02-field">绘制内容
+          <select id="drawType">
+            <option value="forbidden">禁行区</option>
+            <option value="walk">步行区</option>
+            <option value="line">穿线</option>
+          </select>
+        </label>
+        <button id="btnDraw">开始绘制</button>
+        <button id="btnSaveZones">保存区域</button>
+        <button id="btnClearZones">清空区域</button>
+        <span id="zoneStatus" class="muted">区域保存在本机浏览器</span>
+      </div>
+      <div class="t02-legend">
+        <span class="t02-chip t02-motor"></span>机动车
+        <span class="t02-chip t02-nonmotor"></span>非机动车
+        <span class="t02-chip t02-person"></span>行人
+        <span class="t02-zone-chip t02-zone-forbidden"></span>禁行区
+        <span class="t02-zone-chip t02-zone-walk"></span>步行区
+        <span class="t02-line-chip"></span>穿线
+      </div>
+      <p id="frameLabel" class="muted t02-note">载入后显示帧号、来源与耗时。</p>
+    </section>
+
+    <aside class="t02-side">
+      <section class="panel">
+        <h2>本帧统计</h2>
+        <div class="t02-stats">
+          <div class="t02-stat"><b id="statMotor">0</b><span>机动车</span></div>
+          <div class="t02-stat"><b id="statNonmotor">0</b><span>非机动车</span></div>
+          <div class="t02-stat"><b id="statPerson">0</b><span>行人</span></div>
+        </div>
+        <p class="t02-meta">穿线车流 <b id="statFlow">0</b> 次 · <span id="flowRate">—</span></p>
+        <p class="t02-meta muted">正向 <b id="flowPositive">0</b> · 反向 <b id="flowNegative">0</b></p>
+        <p class="t02-meta">本帧处理 <b id="statMs">—</b></p>
+        <p class="t02-meta">来源 <b id="statSource">—</b></p>
+      </section>
+
+      <section class="panel">
+        <h2>轨迹与速度</h2>
+        <p class="muted t02-note">两轮车类别按模型结果分组，可在下方人工校正。</p>
+        <div id="trackList" class="t02-tracks"><p class="muted t02-note">暂无轨迹</p></div>
+      </section>
+
+      <section class="panel">
+        <h2>提示（待人工复核）</h2>
+        <ul id="alertList" class="t02-alerts"><li class="empty">暂无提示</li></ul>
+        <p class="muted t02-meta">已确认 <b id="statConfirmed">0</b> 条 · 已忽略 <b id="statIgnored">0</b> 条</p>
+        <div class="row">
+          <label class="t02-field">摄像头
+            <select id="camera" aria-label="摄像头点位">
+              <option value="C1">C1 西门</option>
+              <option value="C2">C2 林荫路</option>
+              <option value="C3">C3 中央广场</option>
+              <option value="C4">C4 东桥</option>
+            </select>
+          </label>
+          <button id="btnLink" class="primary">送交 #10 复核</button>
+        </div>
+      </section>
+    </aside>
+  </div>
+</main>
+<script src="../T01/web/desk.js"></script>
+<script src="../T01/web/street.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

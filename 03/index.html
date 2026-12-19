@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SAIG #03 跌倒姿态提示</title>
+  <link rel="stylesheet" href="../T01/web/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="desk">
+    <section class="split">
+      <div class="panel hero">
+        <div class="controls">
+          <label>输入来源
+            <select id="source">
+              <option value="demo">AI 合成场景</option>
+              <option value="local">本地图片序列</option>
+            </select>
+          </label>
+          <label>合成场景
+            <select id="kind">
+              <option value="fall">持续倒地</option>
+              <option value="interrupt">倒地后起身再倒</option>
+              <option value="multi">同帧多人：倒地与蹲姿</option>
+              <option value="sit">坐姿</option>
+              <option value="squat">蹲姿</option>
+              <option value="tie">系鞋带</option>
+              <option value="photo">拍照下蹲</option>
+              <option value="lowstand">低处直立</option>
+            </select>
+          </label>
+          <label>摄像头点位
+            <select id="camera">
+              <option value="C1">C1 西门</option>
+              <option value="C2">C2 林荫路</option>
+              <option value="C3">C3 中央广场</option>
+              <option value="C4">C4 东桥</option>
+            </select>
+          </label>
+          <label>帧间隔（秒）
+            <input id="gap" type="number" min="0.2" max="30" step="0.1" value="1">
+          </label>
+          <label>持续阈值（秒）
+            <input id="threshold" type="number" min="2" max="60" value="10">
+          </label>
+          <label>起始本地时间
+            <input id="at" type="datetime-local" step="1">
+          </label>
+        </div>
+        <div class="row actions">
+          <input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+          <button id="choose">选择本地图片</button>
+          <button id="run" class="primary">分析序列</button>
+          <button id="link" disabled>送交复核</button>
+          <button id="reset">重置</button>
+          <span id="sourceLabel" class="pill">AI 合成示意</span>
+        </div>
+        <canvas id="view" width="1200" height="680" role="img"></canvas>
+        <div class="caption">
+          <span id="frameLabel"></span>
+          <span id="placeLabel"></span>
+        </div>
+      </div>
+      <aside class="panel report">
+        <h2>连续姿态分析</h2>
+        <p id="result" class="result" role="status"></p>
+        <div id="eventCard" class="event-card" hidden></div>
+        <div id="captures" class="captures"></div>
+        <div id="metrics" class="metrics"></div>
+        <section id="exercise">
+          <h3>合成规则参数演练 · 间隔 1 秒</h3>
+          <div id="sweep" class="sweep"></div>
+        </section>
+      </aside>
+    </section>
+  </main>
+  <script src="../T01/web/desk.js"></script>
+  <script src="../T01/web/pose-scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

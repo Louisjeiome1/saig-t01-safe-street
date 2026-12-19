@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="540" viewBox="0 0 960 540">
+<defs>
+  <pattern id="paving" width="130" height="74" patternUnits="userSpaceOnUse" patternTransform="rotate(-9)">
+    <rect width="130" height="74" fill="#a4b4b4"/><path d="M0 0H130V74" fill="none" stroke="#84999b" stroke-width="3"/><path d="M2 2H130" stroke="#c9d0c9" stroke-width="2"/>
+  </pattern>
+  <pattern id="mesh" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M0 0H44V44" fill="none" stroke="#769695" stroke-width="2"/></pattern>
+  <g id="tree">
+    <ellipse cy="12" rx="91" ry="56" fill="#1b4145" opacity=".3"/>
+    <ellipse rx="76" ry="49" fill="#5e7271"/><ellipse cy="-15" rx="76" ry="49" fill="#d2d7c9"/>
+    <circle cy="-50" r="62" fill="#34745f"/><circle cx="30" cy="-56" r="45" fill="#4e9063"/><circle cx="-28" cy="-73" r="44" fill="#69a570"/><circle cx="5" cy="-94" r="29" fill="#81b674"/>
+  </g>
+  <linearGradient id="shade" x2=".8" y2="1"><stop stop-color="#c9ffed" stop-opacity=".08"/><stop offset="1" stop-color="#082743" stop-opacity=".24"/></linearGradient>
+</defs>
+<path fill="url(#paving)" d="M0 0H960V540H0Z"/>
+<path d="M0 92H960V452H0Z" fill="#536474"/><path d="M0 107H960M0 437H960" stroke="#f8ca52" stroke-width="7"/><path d="M0 270H960" stroke="white" stroke-width="6" stroke-dasharray="55 40"/>
+<rect x="270" y="119" width="215" height="26" fill="#e3e8df"/>
+<rect x="270" y="165" width="215" height="26" fill="#e3e8df"/>
+<rect x="270" y="211" width="215" height="26" fill="#e3e8df"/>
+<rect x="270" y="257" width="215" height="26" fill="#e3e8df"/>
+<rect x="270" y="303" width="215" height="26" fill="#e3e8df"/>
+<rect x="270" y="349" width="215" height="26" fill="#e3e8df"/>
+<rect x="270" y="395" width="215" height="26" fill="#e3e8df"/>
+<g transform="translate(134 186)"><rect x="-113" y="-49" width="247" height="117" rx="35" fill="#132e38" opacity=".4"/><rect x="-117" y="-57" width="234" height="114" rx="28" fill="#fbd263"/><path d="M-71 -46H63L75 0L63 46H-71Z" fill="#244858"/><rect x="-49" y="-42" width="92" height="84" rx="13" fill="#fbd263"/><path d="M104 -38v20m0 36v20" stroke="white" stroke-width="10"/></g>
+<g transform="translate(540 338)"><rect x="-113" y="-49" width="247" height="117" rx="35" fill="#132e38" opacity=".4"/><rect x="-117" y="-57" width="234" height="114" rx="28" fill="#ef6c4d"/><path d="M-71 -46H63L75 0L63 46H-71Z" fill="#244858"/><rect x="-49" y="-42" width="92" height="84" rx="13" fill="#ef6c4d"/><path d="M104 -38v20m0 36v20" stroke="white" stroke-width="10"/></g>
+<g transform="translate(815 187)"><rect x="-113" y="-49" width="247" height="117" rx="35" fill="#132e38" opacity=".4"/><rect x="-117" y="-57" width="234" height="114" rx="28" fill="#f1f6f2"/><path d="M-71 -46H63L75 0L63 46H-71Z" fill="#244858"/><rect x="-49" y="-42" width="92" height="84" rx="13" fill="#f1f6f2"/><path d="M104 -38v20m0 36v20" stroke="white" stroke-width="10"/></g>
+<g transform="translate(282 487) scale(0.75)">
+    <ellipse cx="17" cy="54" rx="44" ry="10" transform="rotate(-10)" fill="#162934" opacity=".24"/>
+    <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M-10 14L-13 49L-20 55M10 13L13 47L22 51" stroke="#192f3f" stroke-width="14"/>
+      <path d="M-16 -12L-23 7L-21 24M16 -12L24 8L21 25" stroke="#f5f0de" stroke-width="13"/>
+    </g>
+    <path d="M-21 16L-20 -17Q0 -31 20 -17L21 16Q0 23 -21 16" fill="#f5f0de"/>
+    <path d="M-15 13L-14 -12L-4 -18" stroke="white" opacity=".34" stroke-width="4" fill="none"/>
+    <circle cy="-32" r="15" fill="#293843"/><ellipse cy="-38" rx="11" ry="7" fill="#475964"/>
+  </g>
+<g transform="translate(382 479) scale(0.7)">
+    <ellipse cx="17" cy="54" rx="44" ry="10" transform="rotate(-10)" fill="#162934" opacity=".24"/>
+    <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M-10 14L-13 49L-20 55M10 13L13 47L22 51" stroke="#192f3f" stroke-width="14"/>
+      <path d="M-16 -12L-23 7L-21 24M16 -12L24 8L21 25" stroke="#ff8451" stroke-width="13"/>
+    </g>
+    <path d="M-21 16L-20 -17Q0 -31 20 -17L21 16Q0 23 -21 16" fill="#ff8451"/>
+    <path d="M-15 13L-14 -12L-4 -18" stroke="white" opacity=".34" stroke-width="4" fill="none"/>
+    <circle cy="-32" r="15" fill="#293843"/><ellipse cy="-38" rx="11" ry="7" fill="#475964"/>
+  </g>
+<rect width="960" height="540" fill="url(#shade)"/>
+<rect id="zone" x="230" y="115" width="445" height="296" stroke="#ffdd53" stroke-width="4" fill="#ffe766" fill-opacity=".06" stroke-dasharray="14 8"/>
+<path d="M230 154v-39h39 M636 115h39v39 M675 372v39h-39 M269 411h-39v-39" stroke="#ffe872" stroke-width="8" fill="none"/>
+<circle class="target" cx="134" cy="186" r="6" fill="#fff170" stroke="#102e3b" stroke-width="2"/>
+<circle class="target" cx="540" cy="338" r="6" fill="#fff170" stroke="#102e3b" stroke-width="2"/>
+<circle class="target" cx="815" cy="187" r="6" fill="#fff170" stroke="#102e3b" stroke-width="2"/>
+<g font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="bold" fill="white">
+  <rect x="20" y="20" width="224" height="52" rx="8" fill="#102935" opacity=".9"/>
+  <text x="38" y="56">C2　林荫路</text>
+  <rect x="726" y="20" width="214" height="52" rx="8" fill="#102935" opacity=".9"/>
+  <text x="751" y="56">AI 合成示意</text>
+</g>
+</svg>

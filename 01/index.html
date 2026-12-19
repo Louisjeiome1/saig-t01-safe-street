@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>大客流风险识别与预警</title>
+  <link rel="stylesheet" href="../T01/web/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="desk" id="crowd">
+  <div class="row tools">
+    <input type="file" id="images" accept="image/jpeg,image/png,image/webp" multiple hidden>
+    <button id="import" class="primary">＋ 导入本地图片</button>
+    <label>合成演练
+      <select id="scene">
+        <option value="quiet">平峰通行</option>
+        <option value="busy" selected>午间客流</option>
+        <option value="show">演出入场</option>
+        <option value="queue">入口积压</option>
+      </select>
+    </label>
+    <button id="example">载入演练</button>
+    <span id="origin" role="status"></span>
+    <button id="export">导出分析</button>
+    <button id="review">送交复核 ↗</button>
+  </div>
+  <div id="status" role="status" hidden></div>
+  <div class="split">
+    <section class="workspace">
+      <div class="panel metrics" aria-live="polite">
+        <div>区域人数<strong id="count">—</strong><small id="total"></small></div>
+        <div>密度 · 人 / 百㎡<strong id="density">—</strong><small id="scale"></small></div>
+        <div>累计进入 / 离开<strong id="flow">—</strong><small id="period"></small></div>
+        <div>10 分钟后估计<strong id="prediction">—</strong><small id="delta"></small></div>
+      </div>
+      <div class="panel viewport">
+        <div class="row toggles">
+          <h2 id="location"></h2>
+          <label><input id="heat" type="checkbox" checked> 热力图</label>
+          <label><input id="boxes" type="checkbox"> 检测框</label>
+          <label><input id="gate" type="checkbox" checked> 进出线</label>
+        </div>
+        <div class="stage">
+          <canvas id="view" aria-label="客流分布及区域标注，点击添加区域顶点"></canvas>
+        </div>
+        <div class="row timebar">
+          <button id="previous" aria-label="上一张">‹</button>
+          <input id="step" type="range" min="0" value="0" max="0" aria-label="查看图片序列">
+          <button id="next" aria-label="下一张">›</button>
+          <output id="counter"></output>
+          <span id="elapsed" class="muted"></span>
+          <span id="legend" class="muted">相对密度　低 <i></i> 高</span>
+        </div>
+      </div>
+      <div class="panel outlook">
+        <div class="row"><h2>人数趋势</h2><span class="muted"><b>━</b> 区域人数　<i>┄</i> 未来 10 分钟</span></div>
+        <canvas id="trend" width="960" height="174" aria-label="区域历史人数与后续十分钟线性外推"></canvas>
+        <p class="muted" id="summary"></p>
+      </div>
+    </section>
+    <aside class="workspace">
+      <section class="panel alert-card">
+        <div class="row"><h2>密度预警</h2><strong id="level" role="status"></strong></div>
+        <div class="bands" id="bands"></div>
+        <p id="advice"></p>
+        <form id="thresholds">
+          <div class="row caption"><strong>分界值</strong><span>人 / 百㎡</span></div>
+          <div class="threshold-row">
+            <label>黄色起<input id="yellow" type="number" min="1" max="9999" required></label>
+            <label>橙色起<input id="orange" type="number" min="1" max="9999" required></label>
+            <label>红色起<input id="red" type="number" min="1" max="9999" required></label>
+          </div>
+          <div class="row"><button type="submit" id="saveThresholds">应用阈值</button><button type="button" id="default">恢复默认</button></div>
+        </form>
+      </section>
+      <section class="panel settings">
+        <h2>统计范围</h2>
+        <div class="row">
+          <button id="draw">绘制区域</button>
+          <button id="full">全画面</button>
+          <button id="finish" hidden>保存区域</button>
+          <button id="undo" hidden>撤销点</button>
+        </div>
+        <p id="zoneHelp" class="muted"></p>
+        <label>区域面积（㎡）<input id="area" type="number" min="1" max="1000000" step="any" required value="100"></label>
+        <label>进出方向<select id="direction">
+          <option value="right">向右进入</option><option value="left">向左进入</option>
+          <option value="down">向下进入</option><option value="up">向上进入</option>
+        </select></label>
+        <label>计数线位置<input id="line" type="range" min="5" max="95" value="36"><output id="lineValue"></output></label>
+      </section>
+      <section class="panel settings">
+        <h2>抓拍设置</h2>
+        <label>点位<select id="camera">
+          <option value="C1">C1 西门</option><option value="C2">C2 林荫路</option>
+          <option value="C3" selected>C3 中央广场</option><option value="C4">C4 东桥</option>
+        </select></label>
+        <label>间隔（秒）<input id="gap" type="number" min="0.1" max="3600" step="0.1" value="30" required></label>
+        <label class="start">首张时间<input id="at" type="datetime-local" step="1" min="0001-01-01T00:00" max="9999-12-31T23:59:59" required></label>
+        <p class="muted">请按文件名自然顺序导入同一固定视角的连续静态图。单批上限 36 张。</p>
+      </section>
+    </aside>
+  </div>
+</main>
+<script src="../T01/web/desk.js"></script>
+<script src="plaza.js"></script>
+<script src="plots.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

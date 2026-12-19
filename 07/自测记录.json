@@ -1,0 +1,254 @@
+{
+  "code": "07",
+  "title": "人与物图片轨迹溯源（跨摄像头）",
+  "passed": 57,
+  "total": 57,
+  "checks": [
+    {
+      "name": "本机服务与识别模型就绪",
+      "passed": true
+    },
+    {
+      "name": "四点位合成图库",
+      "passed": true
+    },
+    {
+      "name": "跨日按完整时间升序",
+      "passed": true
+    },
+    {
+      "name": "红上衣黑双肩包 期望帧及时间顺序",
+      "passed": true
+    },
+    {
+      "name": "四点位外观检索布局",
+      "passed": true
+    },
+    {
+      "name": "地图驱动时间线和证据",
+      "passed": true
+    },
+    {
+      "name": "跨日候选轨迹布局",
+      "passed": true
+    },
+    {
+      "name": "时间线反选点位",
+      "passed": true
+    },
+    {
+      "name": "复核前记录为空",
+      "passed": true
+    },
+    {
+      "name": "送交按钮触发本机复核确认",
+      "passed": true
+    },
+    {
+      "name": "确认后仅一条待复核记录",
+      "passed": true
+    },
+    {
+      "name": "核对记录的题号、点位、时间和证据",
+      "passed": true
+    },
+    {
+      "name": "#10 手工送交列表显示唯一对应记录",
+      "passed": true
+    },
+    {
+      "name": "#10 选中同一编号，时间、说明和缩略图一致",
+      "passed": true
+    },
+    {
+      "name": "点选第二个目标旁的物件",
+      "passed": true
+    },
+    {
+      "name": "灰行李箱 期望帧及时间顺序",
+      "passed": true
+    },
+    {
+      "name": "行李箱独立检索布局",
+      "passed": true
+    },
+    {
+      "name": "单独修正物件颜色",
+      "passed": true
+    },
+    {
+      "name": "恢复原色后重建四点位结果",
+      "passed": true
+    },
+    {
+      "name": "同图物件不串联",
+      "passed": true
+    },
+    {
+      "name": "红雨伞 期望帧及时间顺序",
+      "passed": true
+    },
+    {
+      "name": "黄手提包 期望帧及时间顺序",
+      "passed": true
+    },
+    {
+      "name": "红上衣蓝双肩包 期望帧及时间顺序",
+      "passed": true
+    },
+    {
+      "name": "按点位浏览图库",
+      "passed": true
+    },
+    {
+      "name": "车辆外观检索",
+      "passed": true
+    },
+    {
+      "name": "蓝色两轮车 期望帧及时间顺序",
+      "passed": true
+    },
+    {
+      "name": "六组独立期望均已核对",
+      "passed": true
+    },
+    {
+      "name": "两轮车外观比对布局",
+      "passed": true
+    },
+    {
+      "name": "手动补框",
+      "passed": true
+    },
+    {
+      "name": "390 宽导入面板",
+      "passed": true
+    },
+    {
+      "name": "空图库可切换",
+      "passed": true
+    },
+    {
+      "name": "手机首屏可见查询图",
+      "passed": true
+    },
+    {
+      "name": "手机四张时间线缩略图同时可见",
+      "passed": true
+    },
+    {
+      "name": "手机触控地图联动",
+      "passed": true
+    },
+    {
+      "name": "手机检索视图布局",
+      "passed": true
+    },
+    {
+      "name": "五张合成场景截图",
+      "passed": true
+    },
+    {
+      "name": "四组 COCO 样本可用",
+      "passed": true
+    },
+    {
+      "name": "批量分析 C1",
+      "passed": true
+    },
+    {
+      "name": "C1逐张请求本机接口",
+      "passed": true
+    },
+    {
+      "name": "首张时间与跨日间隔",
+      "passed": true
+    },
+    {
+      "name": "批量分析 C2",
+      "passed": true
+    },
+    {
+      "name": "C2逐张请求本机接口",
+      "passed": true
+    },
+    {
+      "name": "批量分析 C3",
+      "passed": true
+    },
+    {
+      "name": "C3逐张请求本机接口",
+      "passed": true
+    },
+    {
+      "name": "批量分析 C4",
+      "passed": true
+    },
+    {
+      "name": "C4逐张请求本机接口",
+      "passed": true
+    },
+    {
+      "name": "四点位追加索引",
+      "passed": true
+    },
+    {
+      "name": "逐帧显示本地图处理耗时",
+      "passed": true
+    },
+    {
+      "name": "独立查询图逐张请求本机接口",
+      "passed": true
+    },
+    {
+      "name": "独立查询图可换图",
+      "passed": true
+    },
+    {
+      "name": "独立查询找回 C1 原帧与 C4 再导入帧",
+      "passed": true
+    },
+    {
+      "name": "实图地图切到 C4",
+      "passed": true
+    },
+    {
+      "name": "本地图库桌面",
+      "passed": true
+    },
+    {
+      "name": "页面不展示原始文件名",
+      "passed": true
+    },
+    {
+      "name": "清空本地图库与独立查询图",
+      "passed": true
+    },
+    {
+      "name": "无页面脚本异常",
+      "passed": true
+    },
+    {
+      "name": "无外部网络请求",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "01-四点位外观检索.png",
+    "02-跨日候选轨迹.png",
+    "03-行李箱独立检索.png",
+    "04-两轮车外观比对.png",
+    "05-手机检索视图.png"
+  ],
+  "public_measurements": [
+    "本机公开图推理：19张，平均328.4ms，最慢508.6ms。",
+    "合成六组固定检索24/24，排除查询源18/18；按图圈选只使用外观类别、颜色与物件关联。",
+    "同源变换8源×4视图：按页面时间排序前五找回20/32（按源7/8）；按相似度排序25/32（按源7/8）。",
+    "两种排序口径均不等于真实跨镜头召回，箱包小目标漏检较多。"
+  ],
+  "limitations": [
+    "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+    "同源变换不代表真实跨镜头；光照、遮挡、换装和物件归属会影响候选，不识别个人身份。"
+  ],
+  "source_result": "tmp/t01/verified/07/result.json"
+}

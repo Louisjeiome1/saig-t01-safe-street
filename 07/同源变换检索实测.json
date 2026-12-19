@@ -1,0 +1,242 @@
+{
+  "task": "#07 本机按图检索的同源变换稳定性",
+  "statistics": {
+    "service_detector": "RF-DETR Medium",
+    "desk_read_calls": 56,
+    "gallery_frames": 48,
+    "empty_gallery_frames": 0,
+    "all": {
+      "sources": 8,
+      "query_target_misses": 1,
+      "gallery_target_misses_all_views": 5,
+      "min_foreign_frames_with_same_category": 16,
+      "queries_with_foreign_candidates": 2,
+      "foreign_candidates": 33,
+      "score": {
+        "source_hit_at_5": {
+          "hits": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "source_misses_at_5": 1,
+        "view_recall_at_5": {
+          "hits": 25,
+          "total": 32,
+          "rate": 0.78125
+        },
+        "view_outcomes": {
+          "query_miss": 4,
+          "view_miss": 2,
+          "below_threshold": 1,
+          "different_box_selected": 0,
+          "outside_top5": 0,
+          "hit": 25
+        },
+        "hits_by_point": {
+          "C1": 7,
+          "C2": 6,
+          "C3": 6,
+          "C4": 6
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "same_source_frames_at_5": 25,
+        "foreign_frames_at_5": 2
+      },
+      "timeline": {
+        "source_hit_at_5": {
+          "hits": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "source_misses_at_5": 1,
+        "view_recall_at_5": {
+          "hits": 20,
+          "total": 32,
+          "rate": 0.625
+        },
+        "view_outcomes": {
+          "query_miss": 4,
+          "view_miss": 2,
+          "below_threshold": 1,
+          "different_box_selected": 0,
+          "outside_top5": 5,
+          "hit": 20
+        },
+        "hits_by_point": {
+          "C1": 6,
+          "C2": 5,
+          "C3": 4,
+          "C4": 5
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 7,
+          "total": 8,
+          "rate": 0.875
+        },
+        "same_source_frames_at_5": 20,
+        "foreign_frames_at_5": 7
+      }
+    },
+    "count": {
+      "sources": 4,
+      "query_target_misses": 0,
+      "gallery_target_misses_all_views": 0,
+      "min_foreign_frames_with_same_category": 44,
+      "queries_with_foreign_candidates": 1,
+      "foreign_candidates": 22,
+      "score": {
+        "source_hit_at_5": {
+          "hits": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "source_misses_at_5": 0,
+        "view_recall_at_5": {
+          "hits": 15,
+          "total": 16,
+          "rate": 0.9375
+        },
+        "view_outcomes": {
+          "query_miss": 0,
+          "view_miss": 0,
+          "below_threshold": 1,
+          "different_box_selected": 0,
+          "outside_top5": 0,
+          "hit": 15
+        },
+        "hits_by_point": {
+          "C1": 4,
+          "C2": 4,
+          "C3": 3,
+          "C4": 4
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "same_source_frames_at_5": 15,
+        "foreign_frames_at_5": 1
+      },
+      "timeline": {
+        "source_hit_at_5": {
+          "hits": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "source_misses_at_5": 0,
+        "view_recall_at_5": {
+          "hits": 13,
+          "total": 16,
+          "rate": 0.8125
+        },
+        "view_outcomes": {
+          "query_miss": 0,
+          "view_miss": 0,
+          "below_threshold": 1,
+          "different_box_selected": 0,
+          "outside_top5": 2,
+          "hit": 13
+        },
+        "hits_by_point": {
+          "C1": 4,
+          "C2": 4,
+          "C3": 2,
+          "C4": 3
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 4,
+          "total": 4,
+          "rate": 1.0
+        },
+        "same_source_frames_at_5": 13,
+        "foreign_frames_at_5": 3
+      }
+    },
+    "luggage": {
+      "sources": 4,
+      "query_target_misses": 1,
+      "gallery_target_misses_all_views": 5,
+      "min_foreign_frames_with_same_category": 16,
+      "queries_with_foreign_candidates": 1,
+      "foreign_candidates": 11,
+      "score": {
+        "source_hit_at_5": {
+          "hits": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "source_misses_at_5": 1,
+        "view_recall_at_5": {
+          "hits": 10,
+          "total": 16,
+          "rate": 0.625
+        },
+        "view_outcomes": {
+          "query_miss": 4,
+          "view_miss": 2,
+          "below_threshold": 0,
+          "different_box_selected": 0,
+          "outside_top5": 0,
+          "hit": 10
+        },
+        "hits_by_point": {
+          "C1": 3,
+          "C2": 2,
+          "C3": 3,
+          "C4": 2
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "same_source_frames_at_5": 10,
+        "foreign_frames_at_5": 1
+      },
+      "timeline": {
+        "source_hit_at_5": {
+          "hits": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "source_misses_at_5": 1,
+        "view_recall_at_5": {
+          "hits": 7,
+          "total": 16,
+          "rate": 0.4375
+        },
+        "view_outcomes": {
+          "query_miss": 4,
+          "view_miss": 2,
+          "below_threshold": 0,
+          "different_box_selected": 0,
+          "outside_top5": 3,
+          "hit": 7
+        },
+        "hits_by_point": {
+          "C1": 2,
+          "C2": 1,
+          "C3": 2,
+          "C4": 2
+        },
+        "same_source_ignoring_returned_box_at_5": {
+          "hits": 3,
+          "total": 4,
+          "rate": 0.75
+        },
+        "same_source_frames_at_5": 7,
+        "foreign_frames_at_5": 4
+      }
+    }
+  },
+  "limitations": [
+    "只测同一来源图片的轻度变换稳定性。点位、时间为虚拟值，无法代表真实跨镜头、不同角度、遮挡或换装。",
+    "仅八个查询源，四个视图相互相关。按源命中与找回全部目标图片的比例口径不同。",
+    "标注辅助指定一个衣着或物件区域。复杂场景中框偏移、颜色量化、同分排序会影响结果。全程不做身份比对。"
+  ]
+}

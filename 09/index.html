@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>#09 一句话检索抓拍图</title>
+  <link rel="stylesheet" href="../T01/web/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="desk">
+  <section class="panel intake">
+    <div class="row">
+      <button id="demo">合成图 · 规则演练</button>
+      <button id="local">本地图库</button>
+      <button id="import" class="primary">批量导入图片</button>
+      <button id="clear">清空本地导入</button>
+      <span id="inventory" class="muted"></span>
+    </div>
+    <form id="batch" hidden>
+      <div class="row">
+        <label>虚拟点位<select id="point"></select></label>
+        <label>首张本地时间<input type="datetime-local" step="1" id="start" required></label>
+        <label>间隔（秒）<input type="number" min="1" max="86400" value="30" id="interval" required></label>
+        <label>每批最多 24 张<input id="files" type="file" multiple accept="image/jpeg,image/png,image/webp" required></label>
+        <button class="primary">开始分析</button>
+      </div>
+      <p class="muted">每批对应一个点位。按文件名自然排序，从首张起依次累加间隔，时间由你指定。仅用授权图片，禁用真实监控。图库最多 48 张，仅存本页内存。</p>
+    </form>
+    <div id="status" role="status"></div>
+  </section>
+  <section class="panel lookup">
+    <form id="lookup">
+      <div class="row question">
+        <input id="query" type="search" aria-label="用中文描述时间、地点和外观" maxlength="128" placeholder="输入衣着、物件或时间，如下午三点后穿红衣背黑包的人">
+        <button class="primary" id="search-btn">检索图片</button>
+        <button type="button" id="reset">查看全部</button>
+      </div>
+      <details id="filters" open>
+        <summary>时间和点位筛选</summary>
+        <div class="row fields">
+          <label>起始时间<input id="from-time" type="datetime-local" step="1"></label>
+          <label>截止时间<input id="to-time" type="datetime-local" step="1"></label>
+          <label>虚拟点位<select id="camera"><option value="">全部点位</option></select></label>
+          <button type="button" id="clear-filters">清除筛选</button>
+        </div>
+      </details>
+    </form>
+    <details id="examples">
+      <summary>试试 10 组中文查询</summary>
+      <div id="prompts"></div>
+    </details>
+    <div id="terms" role="status"></div>
+    <p class="muted">时间词按每天本地时段筛选。请核对已识别条件及物件归属。</p>
+  </section>
+  <section class="matches">
+    <div class="row">
+      <h2 id="count">候选图片</h2>
+      <span id="timing" class="muted"></span>
+      <select id="sort" aria-label="结果排序">
+        <option value="rank">相关度优先</option>
+        <option value="new">时间从晚到早</option>
+        <option value="old">时间从早到晚</option>
+      </select>
+      <button id="export-images" class="primary">一键导出图片 ZIP</button>
+    </div>
+    <div id="results"></div>
+  </section>
+  <dialog id="detail">
+    <div class="row"><h2 id="title"></h2><button id="close">关闭</button></div>
+    <canvas id="large" aria-label="候选图与目标框"></canvas>
+    <p id="description"></p>
+    <div class="row">
+      <button id="review" class="primary">送交 #10 复核</button>
+      <button id="save">导出此图</button>
+    </div>
+  </dialog>
+</main>
+<script src="../T01/web/desk.js"></script>
+<script src="assets/demo-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#274f71"/><stop offset="1" stop-color="#9cc0ba"/></linearGradient><pattern id="p" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 47h48M47 0v48" stroke="#fff" stroke-opacity=".12"/></pattern></defs>
+  <rect width="1000" height="520" fill="url(#bg)"/><rect width="1000" height="520" fill="url(#p)"/><path d="M0 120h1000M0 390h1000" stroke="#fff" stroke-opacity=".28" stroke-width="4"/><path d="M500 0v520" stroke="#fff" stroke-opacity=".22" stroke-width="4"/>
+  <g fill="#f5d276" stroke="#173b68" stroke-width="3"><circle cx="170" cy="195" r="16"/><circle cx="230" cy="220" r="16"/><circle cx="280" cy="175" r="16"/><circle cx="770" cy="180" r="16"/><circle cx="830" cy="220" r="16"/><circle cx="710" cy="240" r="16"/><circle cx="180" cy="430" r="16"/><circle cx="245" cy="405" r="16"/><circle cx="750" cy="420" r="16"/><circle cx="820" cy="385" r="16"/></g>
+  <g fill="#d8f0ec" font-family="Arial, sans-serif" font-size="20" font-weight="700"><text x="36" y="48">合成演示图 · 仅显示匿名区域分布</text><text x="68" y="105">东入口</text><text x="876" y="105">北侧通道</text><text x="68" y="485">西出口</text><text x="844" y="485">连廊</text></g>
+</svg>

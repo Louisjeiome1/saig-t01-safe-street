@@ -1,0 +1,115 @@
+.split { align-items: start; }
+.controls {
+  display: grid;
+  grid-template-columns: 1.15fr 1.4fr 1fr .82fr .9fr 1.9fr;
+  gap: 10px;
+}
+.controls label {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.controls input, .controls select {
+  width: 100%;
+  color: var(--ink);
+  padding-inline: 8px;
+  height: 38px;
+}
+.actions { margin: 14px 0; }
+.pill {
+  margin-left: auto;
+  padding: 5px 10px;
+  color: var(--accent);
+  background: #e0efec;
+  border-radius: 6px;
+  font-weight: 600;
+}
+#view {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #c9d8d6;
+  border-radius: 10px;
+  background: #e7efef;
+}
+.caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 13px;
+}
+#placeLabel { flex-shrink: 0; }
+.report h2 { margin-bottom: 12px; }
+.result, .event-card {
+  padding: 12px 14px;
+  line-height: 1.75;
+  border-radius: 8px;
+}
+.result { font-weight: 600; background: #edf5f4; }
+.event-card {
+  margin-top: 12px;
+  background: #fff4e9;
+  color: #793614;
+  border-left: 4px solid var(--warn);
+  white-space: pre-line;
+}
+.metrics {
+  white-space: pre-line;
+  line-height: 1.95;
+  margin-top: 14px;
+  color: var(--muted);
+}
+.report h3 {
+  margin: 18px 0 10px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.sweep { display: grid; gap: 6px; }
+.sweep div {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  background: #f4f7f7;
+  padding: 7px 9px;
+  border-radius: 7px;
+  font-size: 13px;
+}
+.sweep strong { color: var(--accent); }
+.captures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.captures figure { margin: 12px 0 0; }
+figure canvas {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+figcaption {
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 4px;
+}
+@media (max-width: 1350px) {
+  .controls { grid-template-columns: 1fr 1.3fr 1.45fr; }
+}
+@media (max-width: 1100px) {
+  .split { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .controls { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
+  .controls label { grid-column: span 2; }
+  .controls label:nth-child(-n+2) { grid-column: span 3; }
+  .controls label:last-child { grid-column: 1 / -1; }
+  .controls input, .controls select { padding-inline: 5px; }
+  .actions { gap: 8px; margin-block: 10px; }
+  .actions button { padding-inline: 9px; }
+  .caption { font-size: 12px; }
+}

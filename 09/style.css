@@ -1,0 +1,67 @@
+.desk .intake { padding-block: 12px; margin-bottom: 14px; }
+.intake #inventory { margin-left: auto; font-variant-numeric: tabular-nums; }
+.intake #batch { padding-top: 12px; margin-top: 12px; border-top: 1px solid var(--line); }
+.intake #batch .row { align-items: end; }
+.intake label, .desk .fields label { display: grid; gap: 5px; min-width: 0; max-width: 100%; }
+.intake #files { max-width: 100%; width: 230px; }
+.intake #interval { width: 108px; }
+.intake #status:not(:empty) { padding-top: 8px; color: var(--accent); overflow-wrap: anywhere; }
+.desk .panel p { margin: 8px 0 0; line-height: 1.6; }
+.desk .row h2 { margin: 0 auto 0 0; font-size: 18px; }
+.desk canvas { display: block; max-width: 100%; border-radius: 7px; }
+.desk .panel, .desk .panel select, .desk .panel input { min-width: 0; max-width: 100%; }
+.desk button:focus-visible, .desk select:focus-visible, .desk input:focus-visible { outline: 3px solid #ca691b; outline-offset: 2px; }
+@media (max-width: 560px) {
+  .desk .panel { padding: 12px; }
+  .intake #inventory { margin-left: 0; font-size: 12px; }
+  .intake #batch .row { display: grid; grid-template-columns: minmax(0,1fr); }
+}
+.lookup .question { gap: 8px; }
+.lookup #query { flex: 1; min-width: 225px; font-size: 17px; padding: 10px 14px; border-color: #97bcb9; }
+.lookup .question button { min-height: 47px; padding-inline: 20px; }
+.lookup .fields { align-items: end; margin: 14px 0; }
+.lookup .fields label { color: var(--muted); font-size: 13px; }
+.lookup .fields input, .lookup .fields select { color: var(--ink); font-size: 14px; }
+.lookup #examples { border-top: 1px solid var(--line); padding-top: 10px; }
+.lookup #filters summary { display: none; }
+.lookup summary { color: var(--accent); font-weight: 600; cursor: pointer; }
+.lookup #prompts { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,315px),1fr)); gap: 6px; margin-top: 8px; }
+.lookup #prompts button { text-align: left; font-size: 13px; }
+.lookup #terms { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.lookup #terms span { background: #e0f3ef; color: #005851; padding: 3px 10px; border-radius: 4px; }
+.lookup #terms .error { background: #fff0de; color: #843211; }
+.lookup p { font-size: 13px; }
+.matches { margin-top: 18px; }
+.matches .row h2 { margin: 0; }
+.matches #timing { margin-right: auto; }
+.matches #results { display: grid; grid-template-columns: repeat(auto-fill,minmax(min(100%,315px),1fr)); gap: 14px; margin-top: 12px; }
+.matches .result { padding: 0; overflow: hidden; }
+.matches .picture { display: block; padding: 0; width: 100%; background: #132e3b; border: none; border-radius: 0; }
+.matches .picture:focus-visible { outline-offset: -4px; }
+.matches .picture canvas { width: 100%; aspect-ratio: 16/9; object-fit: contain; border-radius: 0; }
+.matches .info { padding: 12px 14px; }
+.matches .info h3 { margin-block: 8px; font-size: 16px; }
+.matches time { font-variant-numeric: tabular-nums; font-size: 13px; }
+.matches .info strong { color: var(--accent); }
+.matches .info .row { justify-content: space-between; gap: 6px; }
+.matches .info .muted { font-size: 12px; }
+.matches .info button { padding: 5px 10px; }
+.matches .empty { grid-column: 1 / -1; text-align: center; padding: 40px 16px; color: var(--muted); }
+.desk #detail { padding: 18px; width: min(93vw, 800px); max-height: 94vh; color: var(--ink); border: 0; border-radius: 12px; }
+.desk #detail::backdrop { background: #0e293ac4; }
+.desk #large { margin: 12px auto; max-height: 60vh; object-fit: contain; }
+.desk #description { margin-block: 12px; }
+@media (max-width: 650px) {
+  .lookup #query { flex-basis: 100%; font-size: 15px; }
+  .lookup .question button { flex: 1; padding: 6px; min-height: 39px; }
+  .lookup .fields { display: grid; grid-template-columns: 1fr 1fr; }
+  .lookup .fields label:nth-child(-n+2) { grid-column: 1 / -1; }
+  .lookup #filters summary { display: list-item; }
+  .lookup #filters { margin: 10px 0; }
+  .lookup #terms { margin-top: 8px; }
+  .matches > .row { display: grid; grid-template-columns: 1fr 1fr; }
+  .matches .row h2 { font-size: 17px; }
+  .matches #timing { margin-left: auto; font-size: 12px; }
+  .matches #sort { flex: 1; }
+  .matches #export-images { padding-inline: 8px; }
+}

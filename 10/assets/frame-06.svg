@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="540" viewBox="0 0 960 540">
+<defs>
+  <pattern id="paving" width="130" height="74" patternUnits="userSpaceOnUse" patternTransform="rotate(-9)">
+    <rect width="130" height="74" fill="#a4b4b4"/><path d="M0 0H130V74" fill="none" stroke="#84999b" stroke-width="3"/><path d="M2 2H130" stroke="#c9d0c9" stroke-width="2"/>
+  </pattern>
+  <pattern id="mesh" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M0 0H44V44" fill="none" stroke="#769695" stroke-width="2"/></pattern>
+  <g id="tree">
+    <ellipse cy="12" rx="91" ry="56" fill="#1b4145" opacity=".3"/>
+    <ellipse rx="76" ry="49" fill="#5e7271"/><ellipse cy="-15" rx="76" ry="49" fill="#d2d7c9"/>
+    <circle cy="-50" r="62" fill="#34745f"/><circle cx="30" cy="-56" r="45" fill="#4e9063"/><circle cx="-28" cy="-73" r="44" fill="#69a570"/><circle cx="5" cy="-94" r="29" fill="#81b674"/>
+  </g>
+  <linearGradient id="shade" x2=".8" y2="1"><stop stop-color="#c9ffed" stop-opacity=".08"/><stop offset="1" stop-color="#082743" stop-opacity=".24"/></linearGradient>
+</defs>
+<rect width="960" height="540" fill="#416b6d"/><rect width="960" height="540" fill="url(#mesh)"/><g transform="translate(495 274) rotate(-17)"><rect x="-351" y="-152" width="703" height="326" rx="34" fill="#153f4b" opacity=".5"/><rect x="-359" y="-169" width="705" height="315" rx="34" fill="#c29565" stroke="#e0b57d" stroke-width="13"/><path d="M-289 18L-281 -25H-78V29Z" fill="#263847"/><path d="M-80 -38H283Q201 50 50 52H-80Z" fill="#c4d7db" stroke="#65838b" stroke-width="4"/><path d="M-79 28H159L267 -25Q195 52 23 52H-79Z" fill="#f5ffff"/><path d="M-256 0H-123" stroke="#ccdae0" stroke-width="12" stroke-dasharray="12 30"/></g>
+<rect width="960" height="540" fill="url(#shade)"/>
+<rect id="zone" x="209" y="127" width="566" height="318" stroke="#ffdd53" stroke-width="4" fill="#ffe766" fill-opacity=".06" stroke-dasharray="14 8"/>
+<path d="M209 166v-39h39 M736 127h39v39 M775 406v39h-39 M248 445h-39v-39" stroke="#ffe872" stroke-width="8" fill="none"/>
+<circle class="target" cx="486" cy="264" r="6" fill="#fff170" stroke="#102e3b" stroke-width="2"/>
+<g font-family="Microsoft YaHei,sans-serif" font-size="26" font-weight="bold" fill="white">
+  <rect x="20" y="20" width="224" height="52" rx="8" fill="#102935" opacity=".9"/>
+  <text x="38" y="56">C1　西门</text>
+  <rect x="726" y="20" width="214" height="52" rx="8" fill="#102935" opacity=".9"/>
+  <text x="751" y="56">AI 合成示意</text>
+</g>
+</svg>

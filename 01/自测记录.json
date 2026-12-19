@@ -1,0 +1,131 @@
+{
+  "code": "01",
+  "title": "大客流风险识别与预警",
+  "passed": 26,
+  "total": 26,
+  "checks": [
+    {
+      "name": "浏览器已连接本机",
+      "passed": true
+    },
+    {
+      "name": "合成序列首屏",
+      "passed": true
+    },
+    {
+      "name": "选区各边及顶点一致纳入，凹多边形留空区域排除",
+      "passed": true
+    },
+    {
+      "name": "触线返回、边界抖动不累计，跨线后仅计一次",
+      "passed": true
+    },
+    {
+      "name": "越过四位数年份时停止导出与送审",
+      "passed": true
+    },
+    {
+      "name": "无效间隔禁用趋势估计",
+      "passed": true
+    },
+    {
+      "name": "quiet触发蓝色",
+      "passed": true
+    },
+    {
+      "name": "busy触发黄色",
+      "passed": true
+    },
+    {
+      "name": "show触发橙色",
+      "passed": true
+    },
+    {
+      "name": "queue触发红色",
+      "passed": true
+    },
+    {
+      "name": "恰好达到红线时触发红色",
+      "passed": true
+    },
+    {
+      "name": "逆序阈值拒绝生效",
+      "passed": true
+    },
+    {
+      "name": "点位阈值刷新恢复",
+      "passed": true
+    },
+    {
+      "name": "方向反转后进出对调",
+      "passed": true
+    },
+    {
+      "name": "手绘范围按检测点重算",
+      "passed": true
+    },
+    {
+      "name": "区域刷新保留",
+      "passed": true
+    },
+    {
+      "name": "按秒换算十分钟外推",
+      "passed": true
+    },
+    {
+      "name": "导出历史人数、阈值、当前抓拍时间",
+      "passed": true
+    },
+    {
+      "name": "证据到达看板且重复提交拦截",
+      "passed": true
+    },
+    {
+      "name": "390宽手机无横向溢出",
+      "passed": true
+    },
+    {
+      "name": "公开图片逐张识别，单图隐藏进出及预测",
+      "passed": true
+    },
+    {
+      "name": "换图序列仅按已查看帧计算",
+      "passed": true
+    },
+    {
+      "name": "换图保留指定时间并按帧间隔写入报告",
+      "passed": true
+    },
+    {
+      "name": "历史回看禁止使用后续帧",
+      "passed": true
+    },
+    {
+      "name": "坏图不覆盖上一组分析",
+      "passed": true
+    },
+    {
+      "name": "仅本机网络且无脚本错误",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "01-午间客流热力图.png",
+    "02-入口积压与趋势.png",
+    "03-多边形区域与检测框.png",
+    "04-双向计数线与历史回看.png",
+    "05-手机端预警与阈值.png"
+  ],
+  "public_measurements": [
+    "本机公开图推理：24张，平均265.2ms，最慢328.2ms。",
+    "sample：普通人数MAPE 8.77%（15张）；密集人数MAPE 14.71%（12张）。",
+    "holdout：普通人数MAPE 12.59%（30张）；密集人数MAPE 17.33%（20张）。",
+    "reserve：普通人数MAPE 10.87%（82张）；密集人数MAPE 19.52%（35张）。",
+    "普通样本部分超过10%目标，密集场景仍有漏检/重复计数，导师三张换图结果另计。"
+  ],
+  "limitations": [
+    "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+    "趋势是最近至多20个已查看点的线性外推，非事件预测；固定视角、尺度和帧间隔由使用人填写。"
+  ],
+  "source_result": "tmp/t01/verified/01/result.json"
+}

@@ -1,0 +1,180 @@
+{
+  "code": "04",
+  "title": "打架斗殴（激烈肢体冲突）识别",
+  "passed": 39,
+  "total": 39,
+  "checks": [
+    {
+      "name": "1440px 首屏画面和操作完整、页面无横向滚动",
+      "passed": true
+    },
+    {
+      "name": "默认激烈运动窗口中心为第 6 帧",
+      "passed": true
+    },
+    {
+      "name": "截图 1 仅含指定合成演练",
+      "passed": true
+    },
+    {
+      "name": "变更点位和间隔后中心、起止时刻重算",
+      "passed": true
+    },
+    {
+      "name": "前后各五张、中心一张，人体区域逐帧变化",
+      "passed": true
+    },
+    {
+      "name": "11 张抓拍的点位、帧号与跨日时间全部对齐",
+      "passed": true
+    },
+    {
+      "name": "截图 2 仅含指定合成演练",
+      "passed": true
+    },
+    {
+      "name": "取消送交后记录仍为空",
+      "passed": true
+    },
+    {
+      "name": "确认后只增加一条记录",
+      "passed": true
+    },
+    {
+      "name": "原图重复送交被拦截",
+      "passed": true
+    },
+    {
+      "name": "送交 JPEG 对应主画布，来源、点位和图片时间一致",
+      "passed": true
+    },
+    {
+      "name": "#10 详情、地图、时间及证据图与送交记录一致",
+      "passed": true
+    },
+    {
+      "name": "打闹对照无触发时刻和证据",
+      "passed": true
+    },
+    {
+      "name": "截图 3 仅含指定合成演练",
+      "passed": true
+    },
+    {
+      "name": "舞蹈对照无触发时刻和证据",
+      "passed": true
+    },
+    {
+      "name": "编排表演对照无触发时刻和证据",
+      "passed": true
+    },
+    {
+      "name": "拥抱对照无触发时刻和证据",
+      "passed": true
+    },
+    {
+      "name": "interrupted 姿态不足时禁止拼接抓拍",
+      "passed": true
+    },
+    {
+      "name": "noPose 姿态不足时禁止拼接抓拍",
+      "passed": true
+    },
+    {
+      "name": "0.025 阈值的五个场景与界面统计一致",
+      "passed": true
+    },
+    {
+      "name": "0.045 阈值的五个场景与界面统计一致",
+      "passed": true
+    },
+    {
+      "name": "0.065 阈值的五个场景与界面统计一致",
+      "passed": true
+    },
+    {
+      "name": "本地样本可读",
+      "passed": true
+    },
+    {
+      "name": "直接选择图片切到本机来源并撤下合成证据",
+      "passed": true
+    },
+    {
+      "name": "重置后迟到的成功响应不会恢复旧图",
+      "passed": true
+    },
+    {
+      "name": "中断后可重新选择，无残留提示",
+      "passed": true
+    },
+    {
+      "name": "相同图片重试成功，单张不形成时序提示",
+      "passed": true
+    },
+    {
+      "name": "本机 Desk.read 三张换图和单帧计时",
+      "passed": true
+    },
+    {
+      "name": "短序列无触发抓拍、无送交、无合成数据残留",
+      "passed": true
+    },
+    {
+      "name": "短序列运动统计和不足提示分开显示",
+      "passed": true
+    },
+    {
+      "name": "换图重置后再次分析不会恢复本地图片",
+      "passed": true
+    },
+    {
+      "name": "切回合成演练，真实序列与耗时已清除",
+      "passed": true
+    },
+    {
+      "name": "截图 4 仅含指定合成演练",
+      "passed": true
+    },
+    {
+      "name": "390px 首屏画面和操作完整、页面无横向滚动",
+      "passed": true
+    },
+    {
+      "name": "手机 11 帧证据均可查看",
+      "passed": true
+    },
+    {
+      "name": "手机编排表演对照撤下证据",
+      "passed": true
+    },
+    {
+      "name": "截图 5 仅含指定合成演练",
+      "passed": true
+    },
+    {
+      "name": "页面无运行时异常",
+      "passed": true
+    },
+    {
+      "name": "五张合成全页截图齐全且场景画面有区别",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "01-首屏合成关节.png",
+    "02-激烈运动与证据组.png",
+    "03-打闹对照.png",
+    "04-本地导入后合成舞蹈对照.png",
+    "05-手机编排表演对照.png"
+  ],
+  "public_measurements": [
+    "本机公开图推理：12张，平均307.4ms，最慢372.6ms。",
+    "公开图片共有80个人框，返回47份姿态；公开图不作事件真值。"
+  ],
+  "limitations": [
+    "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+    "真实冲突与正常接触事件集未建立；姿态中断时提示证据不足，不作行为定性。"
+  ],
+  "source_result": "tmp/t01/verified/04/result.json"
+}

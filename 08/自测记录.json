@@ -1,0 +1,192 @@
+{
+  "code": "08",
+  "title": "特殊装束与遮面提示",
+  "passed": 42,
+  "total": 42,
+  "checks": [
+    {
+      "name": "01 页面加载无脚本报错",
+      "passed": true
+    },
+    {
+      "name": "01 标题含#08",
+      "passed": true
+    },
+    {
+      "name": "02 开关默认关闭",
+      "passed": true
+    },
+    {
+      "name": "02 开关文字默认关闭",
+      "passed": true
+    },
+    {
+      "name": "02 时段默认22:00-06:00",
+      "passed": true
+    },
+    {
+      "name": "02 持续帧数默认3",
+      "passed": true
+    },
+    {
+      "name": "03 S1帧号1/3",
+      "passed": true
+    },
+    {
+      "name": "03 开关关闭无持续标记",
+      "passed": true
+    },
+    {
+      "name": "03 开关关闭复核隐藏",
+      "passed": true
+    },
+    {
+      "name": "04 开关文字已开启",
+      "passed": true
+    },
+    {
+      "name": "04 持续标记显示",
+      "passed": true
+    },
+    {
+      "name": "04 日志含持续停留",
+      "passed": true
+    },
+    {
+      "name": "04 复核按钮可见",
+      "passed": true
+    },
+    {
+      "name": "05 下一帧2/3",
+      "passed": true
+    },
+    {
+      "name": "05 上一帧1/3",
+      "passed": true
+    },
+    {
+      "name": "06 S3不需提示",
+      "passed": true
+    },
+    {
+      "name": "06 S3无持续标记",
+      "passed": true
+    },
+    {
+      "name": "07 S6仅1帧",
+      "passed": true
+    },
+    {
+      "name": "07 S6无持续标记",
+      "passed": true
+    },
+    {
+      "name": "08 S7含遮挡触发",
+      "passed": true
+    },
+    {
+      "name": "08 S7帧数3",
+      "passed": true
+    },
+    {
+      "name": "09 复核送交日志",
+      "passed": true
+    },
+    {
+      "name": "09 #10收到记录",
+      "passed": true
+    },
+    {
+      "name": "09 送交为最后触发帧及对应时间",
+      "passed": true
+    },
+    {
+      "name": "10 误报日志",
+      "passed": true
+    },
+    {
+      "name": "10 误报后复核隐藏",
+      "passed": true
+    },
+    {
+      "name": "11 重置清空",
+      "passed": true
+    },
+    {
+      "name": "12 关闭后复核隐藏",
+      "passed": true
+    },
+    {
+      "name": "12b 夜间时段内触发",
+      "passed": true
+    },
+    {
+      "name": "12b 窗口外不触发",
+      "passed": true
+    },
+    {
+      "name": "12b 窗口外复核隐藏",
+      "passed": true
+    },
+    {
+      "name": "12b 恢复跨日时段后重新触发",
+      "passed": true
+    },
+    {
+      "name": "13 清空日志",
+      "passed": true
+    },
+    {
+      "name": "16 多文件标签",
+      "passed": true
+    },
+    {
+      "name": "16 多文件帧号",
+      "passed": true
+    },
+    {
+      "name": "16 画面为实际合成图内容",
+      "passed": true
+    },
+    {
+      "name": "16 真hints映射为全脸遮挡",
+      "passed": true
+    },
+    {
+      "name": "16 时间取首张日期加帧间隔",
+      "passed": true
+    },
+    {
+      "name": "16 合成序列触发持续停留",
+      "passed": true
+    },
+    {
+      "name": "16 连续帧为3不跨对象拼接",
+      "passed": true
+    },
+    {
+      "name": "16 送交时间来自触发帧",
+      "passed": true
+    },
+    {
+      "name": "15 390px无横向溢出",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "01-默认关闭与遮挡候选.png",
+    "02-连续遮挡触发.png",
+    "03-正常面部对照.png",
+    "04-合成序列持续停留与时间.png",
+    "05-手机端遮挡提示.png"
+  ],
+  "public_measurements": [
+    "本机公开图推理：19张，平均279.9ms，最慢313.0ms。",
+    "19张普通公开图返回遮挡0、大件0个候选，不构成专门误报率。"
+  ],
+  "limitations": [
+    "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+    "普通帽子口罩与服装风格不应提示；模型只生成上部覆盖物/大件候选，误报须人工标记。"
+  ],
+  "source_result": "tmp/t01/verified/08/result.json"
+}

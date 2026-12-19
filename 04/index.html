@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SAIG #04 激烈肢体冲突提示</title>
+  <link rel="stylesheet" href="../T01/web/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="desk">
+    <section class="split">
+      <div class="panel hero">
+        <div class="controls">
+          <label>输入来源
+            <select id="source">
+              <option value="demo">AI 合成关节序列</option>
+              <option value="local">本地图片序列</option>
+            </select>
+          </label>
+          <label>动作对照
+            <select id="kind">
+              <option value="fight">快速不对称接触</option>
+              <option value="play">打闹推搡</option>
+              <option value="dance">同步舞蹈</option>
+              <option value="performance">编排表演</option>
+              <option value="hug">拥抱</option>
+              <option value="interrupted">姿态中断（证据不足）</option>
+              <option value="noPose">无有效姿态（证据不足）</option>
+            </select>
+          </label>
+          <label>摄像头点位
+            <select id="camera">
+              <option value="C1">C1 西门</option>
+              <option value="C2">C2 林荫路</option>
+              <option value="C3">C3 中央广场</option>
+              <option value="C4">C4 东桥</option>
+            </select>
+          </label>
+          <label>帧间隔（秒）
+            <input id="gap" type="number" min="0.2" max="30" step="0.1" value="1">
+          </label>
+          <label>运动阈值
+            <input id="motionThreshold" type="number" min="0.02" max="0.1" step="0.005" value="0.045">
+          </label>
+          <label>起始本地时间
+            <input id="at" type="datetime-local" step="1">
+          </label>
+        </div>
+        <div class="row actions">
+          <input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden>
+          <button id="choose">选择本地图片</button>
+          <button id="run" class="primary">分析动作</button>
+          <button id="link" disabled>送交复核</button>
+          <button id="reset">重置</button>
+          <span id="sourceLabel" class="pill">AI 合成示意</span>
+        </div>
+        <canvas id="view" width="1200" height="680" role="img"></canvas>
+        <div class="caption">
+          <span id="frameLabel"></span>
+          <span id="placeLabel"></span>
+        </div>
+        <div class="evidence-title">
+          <strong>事件抓拍</strong>
+          <span id="evidenceState"></span>
+        </div>
+        <div id="strip" class="strip"></div>
+      </div>
+      <aside class="panel report">
+        <h2>运动分析</h2>
+        <p id="result" class="result" role="status"></p>
+        <div id="eventCard" class="event-card" hidden></div>
+        <div id="metrics" class="metrics"></div>
+        <section id="exercise">
+          <h3>合成规则参数演练</h3>
+          <div id="sweep" class="sweep"></div>
+        </section>
+      </aside>
+    </section>
+  </main>
+  <script src="../T01/web/desk.js"></script>
+  <script src="../T01/web/pose-scene.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+

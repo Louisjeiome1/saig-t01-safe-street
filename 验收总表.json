@@ -1,0 +1,1995 @@
+{
+  "01": {
+    "code": "01",
+    "title": "大客流风险识别与预警",
+    "passed": 26,
+    "total": 26,
+    "checks": [
+      {
+        "name": "浏览器已连接本机",
+        "passed": true
+      },
+      {
+        "name": "合成序列首屏",
+        "passed": true
+      },
+      {
+        "name": "选区各边及顶点一致纳入，凹多边形留空区域排除",
+        "passed": true
+      },
+      {
+        "name": "触线返回、边界抖动不累计，跨线后仅计一次",
+        "passed": true
+      },
+      {
+        "name": "越过四位数年份时停止导出与送审",
+        "passed": true
+      },
+      {
+        "name": "无效间隔禁用趋势估计",
+        "passed": true
+      },
+      {
+        "name": "quiet触发蓝色",
+        "passed": true
+      },
+      {
+        "name": "busy触发黄色",
+        "passed": true
+      },
+      {
+        "name": "show触发橙色",
+        "passed": true
+      },
+      {
+        "name": "queue触发红色",
+        "passed": true
+      },
+      {
+        "name": "恰好达到红线时触发红色",
+        "passed": true
+      },
+      {
+        "name": "逆序阈值拒绝生效",
+        "passed": true
+      },
+      {
+        "name": "点位阈值刷新恢复",
+        "passed": true
+      },
+      {
+        "name": "方向反转后进出对调",
+        "passed": true
+      },
+      {
+        "name": "手绘范围按检测点重算",
+        "passed": true
+      },
+      {
+        "name": "区域刷新保留",
+        "passed": true
+      },
+      {
+        "name": "按秒换算十分钟外推",
+        "passed": true
+      },
+      {
+        "name": "导出历史人数、阈值、当前抓拍时间",
+        "passed": true
+      },
+      {
+        "name": "证据到达看板且重复提交拦截",
+        "passed": true
+      },
+      {
+        "name": "390宽手机无横向溢出",
+        "passed": true
+      },
+      {
+        "name": "公开图片逐张识别，单图隐藏进出及预测",
+        "passed": true
+      },
+      {
+        "name": "换图序列仅按已查看帧计算",
+        "passed": true
+      },
+      {
+        "name": "换图保留指定时间并按帧间隔写入报告",
+        "passed": true
+      },
+      {
+        "name": "历史回看禁止使用后续帧",
+        "passed": true
+      },
+      {
+        "name": "坏图不覆盖上一组分析",
+        "passed": true
+      },
+      {
+        "name": "仅本机网络且无脚本错误",
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      "01-午间客流热力图.png",
+      "02-入口积压与趋势.png",
+      "03-多边形区域与检测框.png",
+      "04-双向计数线与历史回看.png",
+      "05-手机端预警与阈值.png"
+    ],
+    "public_measurements": [
+      "本机公开图推理：24张，平均265.2ms，最慢328.2ms。",
+      "sample：普通人数MAPE 8.77%（15张）；密集人数MAPE 14.71%（12张）。",
+      "holdout：普通人数MAPE 12.59%（30张）；密集人数MAPE 17.33%（20张）。",
+      "reserve：普通人数MAPE 10.87%（82张）；密集人数MAPE 19.52%（35张）。",
+      "普通样本部分超过10%目标，密集场景仍有漏检/重复计数，导师三张换图结果另计。"
+    ],
+    "limitations": [
+      "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+      "趋势是最近至多20个已查看点的线性外推，非事件预测；固定视角、尺度和帧间隔由使用人填写。"
+    ],
+    "source_result": "tmp/t01/verified/01/result.json"
+  },
+  "02": {
+    "code": "02",
+    "title": "车流统计与机动车、非机动车穿行识别",
+    "passed": 39,
+    "total": 39,
+    "checks": [
+      {
+        "name": "页面无脚本错误",
+        "passed": true
+      },
+      {
+        "name": "合成示意载入",
+        "passed": true
+      },
+      {
+        "name": "首帧识别出三类目标",
+        "passed": true
+      },
+      {
+        "name": "混合场景首帧人数为 8",
+        "passed": true
+      },
+      {
+        "name": "连续帧后出现测速",
+        "passed": true
+      },
+      {
+        "name": "穿线计数随车辆过线增加",
+        "passed": true
+      },
+      {
+        "name": "穿线含正向与反向计数",
+        "passed": true
+      },
+      {
+        "name": "穿线正反向均有车辆",
+        "passed": true
+      },
+      {
+        "name": "禁行区提示出现",
+        "passed": true
+      },
+      {
+        "name": "禁行提示含帧号证据",
+        "passed": true
+      },
+      {
+        "name": "同一目标禁行不重复提示",
+        "passed": true
+      },
+      {
+        "name": "提示可确认",
+        "passed": true
+      },
+      {
+        "name": "高速穿行提示出现",
+        "passed": true
+      },
+      {
+        "name": "高速提示含测算速度",
+        "passed": true
+      },
+      {
+        "name": "区域绘制并保存",
+        "passed": true
+      },
+      {
+        "name": "保存状态反馈",
+        "passed": true
+      },
+      {
+        "name": "区域刷新后保留",
+        "passed": true
+      },
+      {
+        "name": "清空区域",
+        "passed": true
+      },
+      {
+        "name": "重置回到第 1 帧",
+        "passed": true
+      },
+      {
+        "name": "重置清空提示",
+        "passed": true
+      },
+      {
+        "name": "一小时正常序列无禁行误报",
+        "passed": true
+      },
+      {
+        "name": "一小时正常序列无高速误报",
+        "passed": true
+      },
+      {
+        "name": "一小时序列覆盖 3599 秒以上",
+        "passed": true
+      },
+      {
+        "name": "合成禁行进入召回 <= 100%",
+        "passed": true
+      },
+      {
+        "name": "合成禁行进入召回达标",
+        "passed": true
+      },
+      {
+        "name": "送交 #10 生成记录",
+        "passed": true
+      },
+      {
+        "name": "记录点位与界面一致",
+        "passed": true
+      },
+      {
+        "name": "记录不含文件名",
+        "passed": true
+      },
+      {
+        "name": "#10 复核看板读到 #02 记录",
+        "passed": true
+      },
+      {
+        "name": "逐条提示可单独送交",
+        "passed": true
+      },
+      {
+        "name": "送交记录带触发帧号",
+        "passed": true
+      },
+      {
+        "name": "送交记录点位与提示一致",
+        "passed": true
+      },
+      {
+        "name": "送交画面为触发帧",
+        "passed": true
+      },
+      {
+        "name": "真实换图样本存在",
+        "passed": true
+      },
+      {
+        "name": "真实换图识别完成",
+        "passed": true
+      },
+      {
+        "name": "真实图检测到目标",
+        "passed": true
+      },
+      {
+        "name": "真实图序列可推进",
+        "passed": true
+      },
+      {
+        "name": "390 宽无横向溢出",
+        "passed": true
+      },
+      {
+        "name": "手机截图为合成演练",
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      "01-混合通行识别.png",
+      "02-禁行区提示与复核.png",
+      "03-两轮车高速穿行.png",
+      "04-绘制并保存禁行区.png",
+      "05-移动端 390.png"
+    ],
+    "public_measurements": [
+      "本机公开图推理：28张，平均255.4ms，最慢294.5ms。",
+      "sample IoU50三类合计：精确率92.0%，召回81.42%，F1 86.38%（28张）。",
+      "holdout IoU50三类合计：精确率86.78%，召回76.09%，F1 81.08%（25张）。",
+      "reserve IoU50三类合计：精确率77.72%，召回68.49%，F1 72.82%（66张）。"
+    ],
+    "limitations": [
+      "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+      "像素/米需人工标定，轨迹关联可能受遮挡影响；目标准确率与事件召回分别评价。"
+    ],
+    "source_result": "tmp/t01/verified/02/result.json"
+  },
+  "03": {
+    "code": "03",
+    "title": "有人晕倒、跌倒识别",
+    "passed": 34,
+    "total": 34,
+    "checks": [
+      {
+        "name": "1440px 首屏画面和操作完整、页面无横向滚动",
+        "passed": true
+      },
+      {
+        "name": "默认 10 秒，首帧为 0 秒，触发位于第 12 帧",
+        "passed": true
+      },
+      {
+        "name": "截图 1 仅含指定合成演练",
+        "passed": true
+      },
+      {
+        "name": "小数帧间隔跨日，10.4 秒首次超过阈值",
+        "passed": true
+      },
+      {
+        "name": "起点与触发两张抓拍对准点位和时间",
+        "passed": true
+      },
+      {
+        "name": "截图 2 仅含指定合成演练",
+        "passed": true
+      },
+      {
+        "name": "取消送交后记录仍为空",
+        "passed": true
+      },
+      {
+        "name": "确认后只增加一条记录",
+        "passed": true
+      },
+      {
+        "name": "原图重复送交被拦截",
+        "passed": true
+      },
+      {
+        "name": "送交 JPEG 对应主画布，来源、点位和图片时间一致",
+        "passed": true
+      },
+      {
+        "name": "#10 详情、地图、时间及证据图与送交记录一致",
+        "passed": true
+      },
+      {
+        "name": "恰好 14 秒不越过 14 秒阈值",
+        "passed": true
+      },
+      {
+        "name": "中途起身，两段各 5 秒分开计时",
+        "passed": true
+      },
+      {
+        "name": "截图 3 仅含指定合成演练",
+        "passed": true
+      },
+      {
+        "name": "同帧多人触发只采用连续倒地轨迹",
+        "passed": true
+      },
+      {
+        "name": "截图 4 仅含指定合成演练",
+        "passed": true
+      },
+      {
+        "name": "6 秒的八个演练结果及界面统计一致",
+        "passed": true
+      },
+      {
+        "name": "10 秒的八个演练结果及界面统计一致",
+        "passed": true
+      },
+      {
+        "name": "14 秒的八个演练结果及界面统计一致",
+        "passed": true
+      },
+      {
+        "name": "390px 首屏画面和操作完整、页面无横向滚动",
+        "passed": true
+      },
+      {
+        "name": "手机触发抓拍两帧可见",
+        "passed": true
+      },
+      {
+        "name": "手机坐姿对照撤下抓拍和复核入口状态",
+        "passed": true
+      },
+      {
+        "name": "截图 5 仅含指定合成演练",
+        "passed": true
+      },
+      {
+        "name": "本地样本可读",
+        "passed": true
+      },
+      {
+        "name": "直接选择图片切到本机来源并撤下合成证据",
+        "passed": true
+      },
+      {
+        "name": "重置后迟到的成功响应不会恢复旧图",
+        "passed": true
+      },
+      {
+        "name": "中断后可重新选择，无残留提示",
+        "passed": true
+      },
+      {
+        "name": "相同图片重试成功，单张不形成时序提示",
+        "passed": true
+      },
+      {
+        "name": "本机 Desk.read 三张换图和单帧计时",
+        "passed": true
+      },
+      {
+        "name": "短序列无触发抓拍、无送交、无合成数据残留",
+        "passed": true
+      },
+      {
+        "name": "换图重置后再次分析不会恢复本地图片",
+        "passed": true
+      },
+      {
+        "name": "切回合成来源后重新从关节序列计算",
+        "passed": true
+      },
+      {
+        "name": "页面无运行时异常",
+        "passed": true
+      },
+      {
+        "name": "五张合成全页截图齐全且场景画面有区别",
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      "01-首屏合成场景.png",
+      "02-持续倒地提示.png",
+      "03-起身中断对照.png",
+      "04-同帧多人提示.png",
+      "05-移动端坐姿对照.png"
+    ],
+    "public_measurements": [
+      "本机公开图推理：12张，平均294.0ms，最慢351.2ms。",
+      "公开图片共有80个人框，返回47份姿态；公开图不作事件真值。"
+    ],
+    "limitations": [
+      "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+      "真实倒地/坐姿公开事件集未建立，合成关节通过不等于真实召回；短于阈值的序列不会触发。"
+    ],
+    "source_result": "tmp/t01/verified/03/result.json"
+  },
+  "04": {
+    "code": "04",
+    "title": "打架斗殴（激烈肢体冲突）识别",
+    "passed": 39,
+    "total": 39,
+    "checks": [
+      {
+        "name": "1440px 首屏画面和操作完整、页面无横向滚动",
+        "passed": true
+      },
+      {
+        "name": "默认激烈运动窗口中心为第 6 帧",
+        "passed": true
+      },
+      {
+        "name": "截图 1 仅含指定合成演练",
+        "passed": true
+      },
+      {
+        "name": "变更点位和间隔后中心、起止时刻重算",
+        "passed": true
+      },
+      {
+        "name": "前后各五张、中心一张，人体区域逐帧变化",
+        "passed": true
+      },
+      {
+        "name": "11 张抓拍的点位、帧号与跨日时间全部对齐",
+        "passed": true
+      },
+      {
+        "name": "截图 2 仅含指定合成演练",
+        "passed": true
+      },
+      {
+        "name": "取消送交后记录仍为空",
+        "passed": true
+      },
+      {
+        "name": "确认后只增加一条记录",
+        "passed": true
+      },
+      {
+        "name": "原图重复送交被拦截",
+        "passed": true
+      },
+      {
+        "name": "送交 JPEG 对应主画布，来源、点位和图片时间一致",
+        "passed": true
+      },
+      {
+        "name": "#10 详情、地图、时间及证据图与送交记录一致",
+        "passed": true
+      },
+      {
+        "name": "打闹对照无触发时刻和证据",
+        "passed": true
+      },
+      {
+        "name": "截图 3 仅含指定合成演练",
+        "passed": true
+      },
+      {
+        "name": "舞蹈对照无触发时刻和证据",
+        "passed": true
+      },
+      {
+        "name": "编排表演对照无触发时刻和证据",
+        "passed": true
+      },
+      {
+        "name": "拥抱对照无触发时刻和证据",
+        "passed": true
+      },
+      {
+        "name": "interrupted 姿态不足时禁止拼接抓拍",
+        "passed": true
+      },
+      {
+        "name": "noPose 姿态不足时禁止拼接抓拍",
+        "passed": true
+      },
+      {
+        "name": "0.025 阈值的五个场景与界面统计一致",
+        "passed": true
+      },
+      {
+        "name": "0.045 阈值的五个场景与界面统计一致",
+        "passed": true
+      },
+      {
+        "name": "0.065 阈值的五个场景与界面统计一致",
+        "passed": true
+      },
+      {
+        "name": "本地样本可读",
+        "passed": true
+      },
+      {
+        "name": "直接选择图片切到本机来源并撤下合成证据",
+        "passed": true
+      },
+      {
+        "name": "重置后迟到的成功响应不会恢复旧图",
+        "passed": true
+      },
+      {
+        "name": "中断后可重新选择，无残留提示",
+        "passed": true
+      },
+      {
+        "name": "相同图片重试成功，单张不形成时序提示",
+        "passed": true
+      },
+      {
+        "name": "本机 Desk.read 三张换图和单帧计时",
+        "passed": true
+      },
+      {
+        "name": "短序列无触发抓拍、无送交、无合成数据残留",
+        "passed": true
+      },
+      {
+        "name": "短序列运动统计和不足提示分开显示",
+        "passed": true
+      },
+      {
+        "name": "换图重置后再次分析不会恢复本地图片",
+        "passed": true
+      },
+      {
+        "name": "切回合成演练，真实序列与耗时已清除",
+        "passed": true
+      },
+      {
+        "name": "截图 4 仅含指定合成演练",
+        "passed": true
+      },
+      {
+        "name": "390px 首屏画面和操作完整、页面无横向滚动",
+        "passed": true
+      },
+      {
+        "name": "手机 11 帧证据均可查看",
+        "passed": true
+      },
+      {
+        "name": "手机编排表演对照撤下证据",
+        "passed": true
+      },
+      {
+        "name": "截图 5 仅含指定合成演练",
+        "passed": true
+      },
+      {
+        "name": "页面无运行时异常",
+        "passed": true
+      },
+      {
+        "name": "五张合成全页截图齐全且场景画面有区别",
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      "01-首屏合成关节.png",
+      "02-激烈运动与证据组.png",
+      "03-打闹对照.png",
+      "04-本地导入后合成舞蹈对照.png",
+      "05-手机编排表演对照.png"
+    ],
+    "public_measurements": [
+      "本机公开图推理：12张，平均307.4ms，最慢372.6ms。",
+      "公开图片共有80个人框，返回47份姿态；公开图不作事件真值。"
+    ],
+    "limitations": [
+      "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+      "真实冲突与正常接触事件集未建立；姿态中断时提示证据不足，不作行为定性。"
+    ],
+    "source_result": "tmp/t01/verified/04/result.json"
+  },
+  "05": {
+    "code": "05",
+    "title": "异常聚集识别",
+    "passed": 34,
+    "total": 34,
+    "checks": [
+      {
+        "name": "页面无脚本错误",
+        "passed": true
+      },
+      {
+        "name": "合成示意载入",
+        "passed": true
+      },
+      {
+        "name": "正常通行不告警",
+        "passed": true
+      },
+      {
+        "name": "突增提示出现",
+        "passed": true
+      },
+      {
+        "name": "突增状态标记",
+        "passed": true
+      },
+      {
+        "name": "突增提示带触发帧",
+        "passed": true
+      },
+      {
+        "name": "同一突增事件不重复提示",
+        "passed": true
+      },
+      {
+        "name": "围聚提示出现",
+        "passed": true
+      },
+      {
+        "name": "围聚提示可确认",
+        "passed": true
+      },
+      {
+        "name": "排队区演示载入",
+        "passed": true
+      },
+      {
+        "name": "关注区域只统计区域内人数",
+        "passed": true
+      },
+      {
+        "name": "恢复全区后统计其余点",
+        "passed": true
+      },
+      {
+        "name": "跨日时段生效",
+        "passed": true
+      },
+      {
+        "name": "白名单期间无突增提示",
+        "passed": true
+      },
+      {
+        "name": "时段外恢复统计",
+        "passed": true
+      },
+      {
+        "name": "白名单可删除",
+        "passed": true
+      },
+      {
+        "name": "重置清空提示",
+        "passed": true
+      },
+      {
+        "name": "重置回到第 1 帧",
+        "passed": true
+      },
+      {
+        "name": "一小时正常序列无突增误报",
+        "passed": true
+      },
+      {
+        "name": "一小时正常序列无围聚误报",
+        "passed": true
+      },
+      {
+        "name": "一小时序列覆盖 3599 秒以上",
+        "passed": true
+      },
+      {
+        "name": "送交 #10 生成记录",
+        "passed": true
+      },
+      {
+        "name": "#10 复核看板读到 #05 记录",
+        "passed": true
+      },
+      {
+        "name": "逐条提示可单独送交",
+        "passed": true
+      },
+      {
+        "name": "送交记录含触发时间",
+        "passed": true
+      },
+      {
+        "name": "送交记录点位与提示一致",
+        "passed": true
+      },
+      {
+        "name": "送交画面为触发帧",
+        "passed": true
+      },
+      {
+        "name": "真实换图样本存在",
+        "passed": true
+      },
+      {
+        "name": "真实换图识别完成",
+        "passed": true
+      },
+      {
+        "name": "真实图检测到人数",
+        "passed": true
+      },
+      {
+        "name": "真实图序列可推进",
+        "passed": true
+      },
+      {
+        "name": "手机截图前跨夜白名单生效",
+        "passed": true
+      },
+      {
+        "name": "390 宽无横向溢出",
+        "passed": true
+      },
+      {
+        "name": "手机截图为合成演练",
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      "01-正常通行.png",
+      "02-人数突增.png",
+      "03-长时间围聚.png",
+      "04-区域白名单排除.png",
+      "05-跨日时段与曲线.png"
+    ],
+    "public_measurements": [
+      "本机公开图推理：12张，平均275.4ms，最慢293.9ms。"
+    ],
+    "limitations": [
+      "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+      "固定视角连续图是必要条件；区域外人数、白名单及时间范围需人工核对。"
+    ],
+    "source_result": "tmp/t01/verified/05/result.json"
+  },
+  "06": {
+    "code": "06",
+    "title": "管制刀具类物品识别",
+    "passed": 35,
+    "total": 35,
+    "checks": [
+      {
+        "name": "01 页面加载无脚本报错",
+        "passed": true
+      },
+      {
+        "name": "01 标题含#06",
+        "passed": true
+      },
+      {
+        "name": "01 默认阈值25%",
+        "passed": true
+      },
+      {
+        "name": "02 S1刀具检出",
+        "passed": true
+      },
+      {
+        "name": "02 合成来源标注",
+        "passed": true
+      },
+      {
+        "name": "02 复核按钮可见",
+        "passed": true
+      },
+      {
+        "name": "02 合成画面有实际内容",
+        "passed": true
+      },
+      {
+        "name": "02 画面内含合成水印",
+        "passed": true
+      },
+      {
+        "name": "02 悬停显示局部放大",
+        "passed": true
+      },
+      {
+        "name": "02 点选结果固定放大",
+        "passed": true
+      },
+      {
+        "name": "02 放大框标注来源与置信度",
+        "passed": true
+      },
+      {
+        "name": "03 阈值90%刀具排除",
+        "passed": true
+      },
+      {
+        "name": "03 阈值25%恢复检出",
+        "passed": true
+      },
+      {
+        "name": "04 S3雨伞排除",
+        "passed": true
+      },
+      {
+        "name": "05 S7混合检出+排除",
+        "passed": true
+      },
+      {
+        "name": "06 复核送交日志",
+        "passed": true
+      },
+      {
+        "name": "06 #10收到复核记录",
+        "passed": true
+      },
+      {
+        "name": "06 送交抓拍时间与画面一致",
+        "passed": true
+      },
+      {
+        "name": "06 详情含抓拍时间与点位",
+        "passed": true
+      },
+      {
+        "name": "06 送交记录非当刻补写",
+        "passed": true
+      },
+      {
+        "name": "06b 结果区同步新抓拍时间",
+        "passed": true
+      },
+      {
+        "name": "06b 第二条证据使用新抓拍时间",
+        "passed": true
+      },
+      {
+        "name": "06b 两条证据时间互不相同",
+        "passed": true
+      },
+      {
+        "name": "07 误报标记日志",
+        "passed": true
+      },
+      {
+        "name": "08 重置清空",
+        "passed": true
+      },
+      {
+        "name": "08 重置复核隐藏",
+        "passed": true
+      },
+      {
+        "name": "09 清空日志",
+        "passed": true
+      },
+      {
+        "name": "10 文件标签显示载入",
+        "passed": true
+      },
+      {
+        "name": "10 画面为实际合成图内容",
+        "passed": true
+      },
+      {
+        "name": "10 仅映射 knife 类型 hints",
+        "passed": true
+      },
+      {
+        "name": "10 不使用 objects 里的刀类别",
+        "passed": true
+      },
+      {
+        "name": "10 结果标注本机模型来源",
+        "passed": true
+      },
+      {
+        "name": "10 结果区显示抓拍时间",
+        "passed": true
+      },
+      {
+        "name": "11 重新检测可用",
+        "passed": true
+      },
+      {
+        "name": "12 390px无横向溢出",
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      "01-刀具候选与抓拍时间.png",
+      "02-局部放大与置信度.png",
+      "03-雨伞排除对照.png",
+      "04-混合场景候选.png",
+      "05-手机端刀具候选.png"
+    ],
+    "public_measurements": [
+      "本机公开图推理：20张，平均271.1ms，最慢285.1ms。",
+      "sample 阈值25%：定位命中9/10，对照长条物误报0/10。",
+      "holdout 阈值25%：定位命中15/18，对照长条物误报0/35。",
+      "reserve 阈值25%：定位命中1/7，对照长条物误报0/2。",
+      "reserve刀具框最长边18–42像素，仅属一般刀具；道具长刀及≥80%召回尚未证实。"
+    ],
+    "limitations": [
+      "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+      "候选可能过小、类别或位置不准；人工复核不可省略，不能据此判断管制属性或持有人身份。"
+    ],
+    "source_result": "tmp/t01/verified/06/result.json"
+  },
+  "07": {
+    "code": "07",
+    "title": "人与物图片轨迹溯源（跨摄像头）",
+    "passed": 57,
+    "total": 57,
+    "checks": [
+      {
+        "name": "本机服务与识别模型就绪",
+        "passed": true
+      },
+      {
+        "name": "四点位合成图库",
+        "passed": true
+      },
+      {
+        "name": "跨日按完整时间升序",
+        "passed": true
+      },
+      {
+        "name": "红上衣黑双肩包 期望帧及时间顺序",
+        "passed": true
+      },
+      {
+        "name": "四点位外观检索布局",
+        "passed": true
+      },
+      {
+        "name": "地图驱动时间线和证据",
+        "passed": true
+      },
+      {
+        "name": "跨日候选轨迹布局",
+        "passed": true
+      },
+      {
+        "name": "时间线反选点位",
+        "passed": true
+      },
+      {
+        "name": "复核前记录为空",
+        "passed": true
+      },
+      {
+        "name": "送交按钮触发本机复核确认",
+        "passed": true
+      },
+      {
+        "name": "确认后仅一条待复核记录",
+        "passed": true
+      },
+      {
+        "name": "核对记录的题号、点位、时间和证据",
+        "passed": true
+      },
+      {
+        "name": "#10 手工送交列表显示唯一对应记录",
+        "passed": true
+      },
+      {
+        "name": "#10 选中同一编号，时间、说明和缩略图一致",
+        "passed": true
+      },
+      {
+        "name": "点选第二个目标旁的物件",
+        "passed": true
+      },
+      {
+        "name": "灰行李箱 期望帧及时间顺序",
+        "passed": true
+      },
+      {
+        "name": "行李箱独立检索布局",
+        "passed": true
+      },
+      {
+        "name": "单独修正物件颜色",
+        "passed": true
+      },
+      {
+        "name": "恢复原色后重建四点位结果",
+        "passed": true
+      },
+      {
+        "name": "同图物件不串联",
+        "passed": true
+      },
+      {
+        "name": "红雨伞 期望帧及时间顺序",
+        "passed": true
+      },
+      {
+        "name": "黄手提包 期望帧及时间顺序",
+        "passed": true
+      },
+      {
+        "name": "红上衣蓝双肩包 期望帧及时间顺序",
+        "passed": true
+      },
+      {
+        "name": "按点位浏览图库",
+        "passed": true
+      },
+      {
+        "name": "车辆外观检索",
+        "passed": true
+      },
+      {
+        "name": "蓝色两轮车 期望帧及时间顺序",
+        "passed": true
+      },
+      {
+        "name": "六组独立期望均已核对",
+        "passed": true
+      },
+      {
+        "name": "两轮车外观比对布局",
+        "passed": true
+      },
+      {
+        "name": "手动补框",
+        "passed": true
+      },
+      {
+        "name": "390 宽导入面板",
+        "passed": true
+      },
+      {
+        "name": "空图库可切换",
+        "passed": true
+      },
+      {
+        "name": "手机首屏可见查询图",
+        "passed": true
+      },
+      {
+        "name": "手机四张时间线缩略图同时可见",
+        "passed": true
+      },
+      {
+        "name": "手机触控地图联动",
+        "passed": true
+      },
+      {
+        "name": "手机检索视图布局",
+        "passed": true
+      },
+      {
+        "name": "五张合成场景截图",
+        "passed": true
+      },
+      {
+        "name": "四组 COCO 样本可用",
+        "passed": true
+      },
+      {
+        "name": "批量分析 C1",
+        "passed": true
+      },
+      {
+        "name": "C1逐张请求本机接口",
+        "passed": true
+      },
+      {
+        "name": "首张时间与跨日间隔",
+        "passed": true
+      },
+      {
+        "name": "批量分析 C2",
+        "passed": true
+      },
+      {
+        "name": "C2逐张请求本机接口",
+        "passed": true
+      },
+      {
+        "name": "批量分析 C3",
+        "passed": true
+      },
+      {
+        "name": "C3逐张请求本机接口",
+        "passed": true
+      },
+      {
+        "name": "批量分析 C4",
+        "passed": true
+      },
+      {
+        "name": "C4逐张请求本机接口",
+        "passed": true
+      },
+      {
+        "name": "四点位追加索引",
+        "passed": true
+      },
+      {
+        "name": "逐帧显示本地图处理耗时",
+        "passed": true
+      },
+      {
+        "name": "独立查询图逐张请求本机接口",
+        "passed": true
+      },
+      {
+        "name": "独立查询图可换图",
+        "passed": true
+      },
+      {
+        "name": "独立查询找回 C1 原帧与 C4 再导入帧",
+        "passed": true
+      },
+      {
+        "name": "实图地图切到 C4",
+        "passed": true
+      },
+      {
+        "name": "本地图库桌面",
+        "passed": true
+      },
+      {
+        "name": "页面不展示原始文件名",
+        "passed": true
+      },
+      {
+        "name": "清空本地图库与独立查询图",
+        "passed": true
+      },
+      {
+        "name": "无页面脚本异常",
+        "passed": true
+      },
+      {
+        "name": "无外部网络请求",
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      "01-四点位外观检索.png",
+      "02-跨日候选轨迹.png",
+      "03-行李箱独立检索.png",
+      "04-两轮车外观比对.png",
+      "05-手机检索视图.png"
+    ],
+    "public_measurements": [
+      "本机公开图推理：19张，平均328.4ms，最慢508.6ms。",
+      "合成六组固定检索24/24，排除查询源18/18；按图圈选只使用外观类别、颜色与物件关联。",
+      "同源变换8源×4视图：按页面时间排序前五找回20/32（按源7/8）；按相似度排序25/32（按源7/8）。",
+      "两种排序口径均不等于真实跨镜头召回，箱包小目标漏检较多。"
+    ],
+    "limitations": [
+      "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+      "同源变换不代表真实跨镜头；光照、遮挡、换装和物件归属会影响候选，不识别个人身份。"
+    ],
+    "source_result": "tmp/t01/verified/07/result.json"
+  },
+  "08": {
+    "code": "08",
+    "title": "特殊装束与遮面提示",
+    "passed": 42,
+    "total": 42,
+    "checks": [
+      {
+        "name": "01 页面加载无脚本报错",
+        "passed": true
+      },
+      {
+        "name": "01 标题含#08",
+        "passed": true
+      },
+      {
+        "name": "02 开关默认关闭",
+        "passed": true
+      },
+      {
+        "name": "02 开关文字默认关闭",
+        "passed": true
+      },
+      {
+        "name": "02 时段默认22:00-06:00",
+        "passed": true
+      },
+      {
+        "name": "02 持续帧数默认3",
+        "passed": true
+      },
+      {
+        "name": "03 S1帧号1/3",
+        "passed": true
+      },
+      {
+        "name": "03 开关关闭无持续标记",
+        "passed": true
+      },
+      {
+        "name": "03 开关关闭复核隐藏",
+        "passed": true
+      },
+      {
+        "name": "04 开关文字已开启",
+        "passed": true
+      },
+      {
+        "name": "04 持续标记显示",
+        "passed": true
+      },
+      {
+        "name": "04 日志含持续停留",
+        "passed": true
+      },
+      {
+        "name": "04 复核按钮可见",
+        "passed": true
+      },
+      {
+        "name": "05 下一帧2/3",
+        "passed": true
+      },
+      {
+        "name": "05 上一帧1/3",
+        "passed": true
+      },
+      {
+        "name": "06 S3不需提示",
+        "passed": true
+      },
+      {
+        "name": "06 S3无持续标记",
+        "passed": true
+      },
+      {
+        "name": "07 S6仅1帧",
+        "passed": true
+      },
+      {
+        "name": "07 S6无持续标记",
+        "passed": true
+      },
+      {
+        "name": "08 S7含遮挡触发",
+        "passed": true
+      },
+      {
+        "name": "08 S7帧数3",
+        "passed": true
+      },
+      {
+        "name": "09 复核送交日志",
+        "passed": true
+      },
+      {
+        "name": "09 #10收到记录",
+        "passed": true
+      },
+      {
+        "name": "09 送交为最后触发帧及对应时间",
+        "passed": true
+      },
+      {
+        "name": "10 误报日志",
+        "passed": true
+      },
+      {
+        "name": "10 误报后复核隐藏",
+        "passed": true
+      },
+      {
+        "name": "11 重置清空",
+        "passed": true
+      },
+      {
+        "name": "12 关闭后复核隐藏",
+        "passed": true
+      },
+      {
+        "name": "12b 夜间时段内触发",
+        "passed": true
+      },
+      {
+        "name": "12b 窗口外不触发",
+        "passed": true
+      },
+      {
+        "name": "12b 窗口外复核隐藏",
+        "passed": true
+      },
+      {
+        "name": "12b 恢复跨日时段后重新触发",
+        "passed": true
+      },
+      {
+        "name": "13 清空日志",
+        "passed": true
+      },
+      {
+        "name": "16 多文件标签",
+        "passed": true
+      },
+      {
+        "name": "16 多文件帧号",
+        "passed": true
+      },
+      {
+        "name": "16 画面为实际合成图内容",
+        "passed": true
+      },
+      {
+        "name": "16 真hints映射为全脸遮挡",
+        "passed": true
+      },
+      {
+        "name": "16 时间取首张日期加帧间隔",
+        "passed": true
+      },
+      {
+        "name": "16 合成序列触发持续停留",
+        "passed": true
+      },
+      {
+        "name": "16 连续帧为3不跨对象拼接",
+        "passed": true
+      },
+      {
+        "name": "16 送交时间来自触发帧",
+        "passed": true
+      },
+      {
+        "name": "15 390px无横向溢出",
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      "01-默认关闭与遮挡候选.png",
+      "02-连续遮挡触发.png",
+      "03-正常面部对照.png",
+      "04-合成序列持续停留与时间.png",
+      "05-手机端遮挡提示.png"
+    ],
+    "public_measurements": [
+      "本机公开图推理：19张，平均279.9ms，最慢313.0ms。",
+      "19张普通公开图返回遮挡0、大件0个候选，不构成专门误报率。"
+    ],
+    "limitations": [
+      "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+      "普通帽子口罩与服装风格不应提示；模型只生成上部覆盖物/大件候选，误报须人工标记。"
+    ],
+    "source_result": "tmp/t01/verified/08/result.json"
+  },
+  "09": {
+    "code": "09",
+    "title": "用一句话查抓拍图片",
+    "passed": 92,
+    "total": 92,
+    "checks": [
+      {
+        "name": "本机服务与识别模型就绪",
+        "passed": true
+      },
+      {
+        "name": "默认查询有多张候选",
+        "passed": true
+      },
+      {
+        "name": "下午三点后严格排除整点及以前",
+        "passed": true
+      },
+      {
+        "name": "同框衣着与包袋绑定",
+        "passed": true
+      },
+      {
+        "name": "一句话检索布局",
+        "passed": true
+      },
+      {
+        "name": "十组自然查询入口",
+        "passed": true
+      },
+      {
+        "name": "中文查询示例布局",
+        "passed": true
+      },
+      {
+        "name": "附加描述独立于十个示例",
+        "passed": true
+      },
+      {
+        "name": "examples 下午三点后穿红外套、背黑色双肩包的人",
+        "passed": true
+      },
+      {
+        "name": "examples 上午十点半以前，二号摄像头拍到的蓝衣服",
+        "passed": true
+      },
+      {
+        "name": "examples 晚上七点到九点在东桥打黄色雨伞的人",
+        "passed": true
+      },
+      {
+        "name": "examples 找一找拎红色手袋、穿灰色上衣的人",
+        "passed": true
+      },
+      {
+        "name": "examples 西门附近穿白衬衫和黑裤子的人",
+        "passed": true
+      },
+      {
+        "name": "examples 中午十二点至下午两点的蓝色电动车",
+        "passed": true
+      },
+      {
+        "name": "examples 穿黄夹克、背蓝书包的行人",
+        "passed": true
+      },
+      {
+        "name": "examples 凌晨在 C3 出现的黑色拉杆箱",
+        "passed": true
+      },
+      {
+        "name": "examples 早上八点一刻之后穿绿衣撑伞的路人",
+        "passed": true
+      },
+      {
+        "name": "examples 16:00 到 18:30，背红色背包穿黑衣的人",
+        "passed": true
+      },
+      {
+        "name": "examples 全部候选帧与预期集合、外观一致",
+        "passed": true
+      },
+      {
+        "name": "反向颜色绑定",
+        "passed": true
+      },
+      {
+        "name": "additional 十点之前在林荫路，穿蓝色衬衣拎白色手提袋",
+        "passed": true
+      },
+      {
+        "name": "additional 中央广场零点至一点，紫外套配灰裤子，旁边有蓝色旅行箱",
+        "passed": true
+      },
+      {
+        "name": "additional 找穿米色衣服、手拿绿手包的行人",
+        "passed": true
+      },
+      {
+        "name": "additional 傍晚六点半以后在二号镜头背蓝双肩背包的黄衣行人",
+        "passed": true
+      },
+      {
+        "name": "additional 四号摄像头，晚上八点左右撑黄伞、穿黑上装的路人",
+        "passed": true
+      },
+      {
+        "name": "additional 下午两点到三点在西门，红衣蓝裤配黄色书包",
+        "passed": true
+      },
+      {
+        "name": "additional 找一下夜间的灰外套和红色斜挎包",
+        "passed": true
+      },
+      {
+        "name": "additional C2 中午经过的蓝色电瓶车",
+        "passed": true
+      },
+      {
+        "name": "additional 穿白衣拖着银灰色拉杆箱，时间在上午十一点之后",
+        "passed": true
+      },
+      {
+        "name": "additional 晚十一点半到凌晨一点之间，红外套黑裤子背黑包",
+        "passed": true
+      },
+      {
+        "name": "additional 全部候选帧与预期集合、外观一致",
+        "passed": true
+      },
+      {
+        "name": "自然描述时间、点位和颜色组合 在东桥，早上八点到九点之间，找穿米色衣服、手拿绿手包的行人",
+        "passed": true
+      },
+      {
+        "name": "自然描述时间、点位和颜色组合 夜间在中央广场拍到的黑色箱包",
+        "passed": true
+      },
+      {
+        "name": "自然描述时间、点位和颜色组合 C4 晚上十一点半到凌晨一点之间，米色外套配蓝裤子、手拿着绿色手提包",
+        "passed": true
+      },
+      {
+        "name": "自然描述时间、点位和颜色组合 下午四点到六点在林荫路，穿黑色上衣背红色书包的人",
+        "passed": true
+      },
+      {
+        "name": "自然描述时间、点位和颜色组合 在西门，下午两点至三点，穿大红外套、蓝裤子，背黄色书包的行人",
+        "passed": true
+      },
+      {
+        "name": "自然描述时间、点位和颜色组合 找一下晚上八点在东桥，穿黑色上装撑黄色伞的人",
+        "passed": true
+      },
+      {
+        "name": "否定或不支持条件不产生候选 不要穿红色上衣的人",
+        "passed": true
+      },
+      {
+        "name": "否定或不支持条件不产生候选 穿红色上衣但不背黑色双肩包的人",
+        "passed": true
+      },
+      {
+        "name": "否定或不支持条件不产生候选 没有背黑色双肩包的行人",
+        "passed": true
+      },
+      {
+        "name": "否定或不支持条件不产生候选 东桥未携带绿手包的米色衣服行人",
+        "passed": true
+      },
+      {
+        "name": "否定或不支持条件不产生候选 排除黑包，只看红衣",
+        "passed": true
+      },
+      {
+        "name": "否定或不支持条件不产生候选 C5 的蓝外套",
+        "passed": true
+      },
+      {
+        "name": "否定或不支持条件不产生候选 25:75 西门的黄雨伞",
+        "passed": true
+      },
+      {
+        "name": "否定或不支持条件不产生候选 红衣或蓝衣的人",
+        "passed": true
+      },
+      {
+        "name": "否定或不支持条件不产生候选 穿红衣开车的人",
+        "passed": true
+      },
+      {
+        "name": "否定或不支持条件不产生候选 帮我找戴墨镜穿红色上衣的人",
+        "passed": true
+      },
+      {
+        "name": "否定或不支持条件不产生候选 C2和东桥的红衣人",
+        "passed": true
+      },
+      {
+        "name": "晚十一点半至凌晨一点排除白天帧",
+        "passed": true
+      },
+      {
+        "name": "禁止跨两个目标拼接衣包颜色",
+        "passed": true
+      },
+      {
+        "name": "未知查询有提示",
+        "passed": true
+      },
+      {
+        "name": "跨夜时间窗",
+        "passed": true
+      },
+      {
+        "name": "时间正序及相关度切换",
+        "passed": true
+      },
+      {
+        "name": "恢复相关度顺序",
+        "passed": true
+      },
+      {
+        "name": "单文件批量下载与 CRC 校验",
+        "passed": true
+      },
+      {
+        "name": "重编码 JPEG，仅序号文件名，无 EXIF/XMP",
+        "passed": true
+      },
+      {
+        "name": "单张候选图导出为无元数据 JPEG",
+        "passed": true
+      },
+      {
+        "name": "点位与时间交集含边界",
+        "passed": true
+      },
+      {
+        "name": "时间和点位筛选布局",
+        "passed": true
+      },
+      {
+        "name": "放大图核对外观",
+        "passed": true
+      },
+      {
+        "name": "候选图人工复核布局",
+        "passed": true
+      },
+      {
+        "name": "复核前记录为空",
+        "passed": true
+      },
+      {
+        "name": "送交按钮触发本机复核确认",
+        "passed": true
+      },
+      {
+        "name": "确认后仅一条待复核记录",
+        "passed": true
+      },
+      {
+        "name": "核对记录的题号、点位、时间和证据",
+        "passed": true
+      },
+      {
+        "name": "#10 手工送交列表显示唯一对应记录",
+        "passed": true
+      },
+      {
+        "name": "#10 选中同一编号，时间、说明和缩略图一致",
+        "passed": true
+      },
+      {
+        "name": "倒置时间拒绝导出",
+        "passed": true
+      },
+      {
+        "name": "只清除筛选保留查询词",
+        "passed": true
+      },
+      {
+        "name": "重置恢复全库",
+        "passed": true
+      },
+      {
+        "name": "390 宽导入面板",
+        "passed": true
+      },
+      {
+        "name": "空图库可切换",
+        "passed": true
+      },
+      {
+        "name": "手机展开时间与点位筛选",
+        "passed": true
+      },
+      {
+        "name": "手机点位筛选",
+        "passed": true
+      },
+      {
+        "name": "手机首屏显示候选图",
+        "passed": true
+      },
+      {
+        "name": "手机检索视图布局",
+        "passed": true
+      },
+      {
+        "name": "五张合成场景截图",
+        "passed": true
+      },
+      {
+        "name": "四组 COCO 样本可用",
+        "passed": true
+      },
+      {
+        "name": "批量分析 C3",
+        "passed": true
+      },
+      {
+        "name": "C3逐张请求本机接口",
+        "passed": true
+      },
+      {
+        "name": "本地图片全量索引，包含跨日帧",
+        "passed": true
+      },
+      {
+        "name": "逐帧显示分析耗时",
+        "passed": true
+      },
+      {
+        "name": "本地图库桌面",
+        "passed": true
+      },
+      {
+        "name": "本地画面不展示文件名",
+        "passed": true
+      },
+      {
+        "name": "指定点位查询本地图",
+        "passed": true
+      },
+      {
+        "name": "实图提取衣着框",
+        "passed": true
+      },
+      {
+        "name": "实图有上衣色",
+        "passed": true
+      },
+      {
+        "name": "实测颜色与点位联合检索能找回选中帧",
+        "passed": true
+      },
+      {
+        "name": "其他点位无结果",
+        "passed": true
+      },
+      {
+        "name": "清空本地索引",
+        "passed": true
+      },
+      {
+        "name": "无页面脚本异常",
+        "passed": true
+      },
+      {
+        "name": "无外部网络请求",
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      "01-一句话检索.png",
+      "02-中文查询示例.png",
+      "03-时间和点位筛选.png",
+      "04-候选图人工复核.png",
+      "05-手机检索视图.png"
+    ],
+    "public_measurements": [
+      "本机公开图推理：19张，平均267.4ms，最慢296.3ms。",
+      "合成内置10条与新增中文查询覆盖颜色、物件、否定、点位、跨日时段；92项浏览器回归通过。"
+    ],
+    "limitations": [
+      "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+      "固定合成查询不是导师盲测；未登记说法会明确提示未识别，复杂语言需人工修正条件。"
+    ],
+    "source_result": "tmp/t01/verified/09/result.json"
+  },
+  "10": {
+    "code": "10",
+    "title": "统一预警看板与人工复核闭环",
+    "passed": 38,
+    "total": 38,
+    "checks": [
+      {
+        "name": "首屏证据和复核按钮完整可见",
+        "passed": true
+      },
+      {
+        "name": "首屏证据和复核按钮完整可见",
+        "passed": true
+      },
+      {
+        "name": "首屏证据和复核按钮完整可见",
+        "passed": true
+      },
+      {
+        "name": "九条演练均待复核，四个点位名称、坐标与条数一致",
+        "passed": true
+      },
+      {
+        "name": "地图悬浮对比度与列表悬浮保持当前选中",
+        "passed": true
+      },
+      {
+        "name": "手工送交为空时清除旧图片、标签与地图计数，支持重置",
+        "passed": true
+      },
+      {
+        "name": "九张演练图的图内点位、地点与地图一致，均含 AI 合成示意标注",
+        "passed": true
+      },
+      {
+        "name": "列表、地图、同点轮换、证据翻页与放大联动",
+        "passed": true
+      },
+      {
+        "name": "空代号、越级处置及取消均未写入",
+        "passed": true
+      },
+      {
+        "name": "两标签页过期提交拦截、刷新恢复、处置完整留痕和终态防重复",
+        "passed": true
+      },
+      {
+        "name": "误报、双筛选、空列表重置、日报全量汇总和 TXT 一致性",
+        "passed": true
+      },
+      {
+        "name": "切换至次日本机日期后日报自动更新，保留往日待办",
+        "passed": true
+      },
+      {
+        "name": "首屏证据和复核按钮完整可见",
+        "passed": true
+      },
+      {
+        "name": "390px 首屏可操作、无横向溢出、点位跳转、复核、日报下载",
+        "passed": true
+      },
+      {
+        "name": "#01 取消送交后看板和存储中的收件均未增加",
+        "passed": true
+      },
+      {
+        "name": "#01 正常页面送交，源画布与三处 JPEG、时间、题号及点位相符",
+        "passed": true
+      },
+      {
+        "name": "同一帧重复送交由 Desk 去重",
+        "passed": true
+      },
+      {
+        "name": "#02 正常页面送交，源画布与三处 JPEG、时间、题号及点位相符",
+        "passed": true
+      },
+      {
+        "name": "#03 正常页面送交，源画布与三处 JPEG、时间、题号及点位相符",
+        "passed": true
+      },
+      {
+        "name": "#04 正常页面送交，源画布与三处 JPEG、时间、题号及点位相符",
+        "passed": true
+      },
+      {
+        "name": "#05 正常页面送交，源画布与三处 JPEG、时间、题号及点位相符",
+        "passed": true
+      },
+      {
+        "name": "#06 取消送交后看板和存储中的收件均未增加",
+        "passed": true
+      },
+      {
+        "name": "#06 正常页面送交，源画布与三处 JPEG、时间、题号及点位相符",
+        "passed": true
+      },
+      {
+        "name": "#07 正常页面送交，源画布与三处 JPEG、时间、题号及点位相符",
+        "passed": true
+      },
+      {
+        "name": "#08 取消送交后看板和存储中的收件均未增加",
+        "passed": true
+      },
+      {
+        "name": "#08 正常页面送交，源画布与三处 JPEG、时间、题号及点位相符",
+        "passed": true
+      },
+      {
+        "name": "#09 正常页面送交，源画布与三处 JPEG、时间、题号及点位相符",
+        "passed": true
+      },
+      {
+        "name": "九种来源同时保留，刷新后送交优先、逐题筛选和证据对应",
+        "passed": true
+      },
+      {
+        "name": "按题号取消及删除两条，跨页关闭放大图、清除处置记录并更新计数",
+        "passed": true
+      },
+      {
+        "name": "逐条删除至空队列，两个标签页及刷新后地图、列表与日报均无残留",
+        "passed": true
+      },
+      {
+        "name": "同题号切换送交与演练，处置、草稿、代号及隐藏记录的删除入口隔离",
+        "passed": true
+      },
+      {
+        "name": "跨午夜以提交时刻记账，图片、送交与操作分日，跨日结案及日报分组与 TXT 一致",
+        "passed": true
+      },
+      {
+        "name": "390px 筛选清理仅删除可见送交，另一页撤销失效对话框，清理后日报与演练记录一致",
+        "passed": true
+      },
+      {
+        "name": "单条演练历史损坏时保留原文、暂停该条复核，手工收件继续办理且日报提示缺项",
+        "passed": true
+      },
+      {
+        "name": "空文件拒绝并恢复换图入口",
+        "passed": true
+      },
+      {
+        "name": "本地 JPG 换图、黄框与人员标注、关闭清除及无自动送交",
+        "passed": true
+      },
+      {
+        "name": "同一 JPG 与 #01 全画面候选计数相符，送交、刷新、证据比对和删除通过",
+        "passed": true
+      },
+      {
+        "name": "五张演练全页截图，各组独立隐身上下文均无未捕获异常",
+        "passed": true
+      }
+    ],
+    "screenshots": [
+      "01-区域复核总览.png",
+      "02-九题手工送交.png",
+      "03-人工处置记录.png",
+      "04-当日复核明细.png",
+      "05-移动端东桥复核.png"
+    ],
+    "public_measurements": [
+      "本机公开图推理：19张，平均253.5ms，最慢297.2ms。",
+      "实际九题送交、证据去重、三类处置、删除、日报和390px移动端均通过浏览器回归。"
+    ],
+    "limitations": [
+      "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+      "送交缩略图、复核和日报仅存当前浏览器同源localStorage，清理浏览器数据会删除记录。"
+    ],
+    "source_result": "tmp/t01/verified/10/result.json"
+  }
+}

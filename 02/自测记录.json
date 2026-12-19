@@ -1,0 +1,182 @@
+{
+  "code": "02",
+  "title": "车流统计与机动车、非机动车穿行识别",
+  "passed": 39,
+  "total": 39,
+  "checks": [
+    {
+      "name": "页面无脚本错误",
+      "passed": true
+    },
+    {
+      "name": "合成示意载入",
+      "passed": true
+    },
+    {
+      "name": "首帧识别出三类目标",
+      "passed": true
+    },
+    {
+      "name": "混合场景首帧人数为 8",
+      "passed": true
+    },
+    {
+      "name": "连续帧后出现测速",
+      "passed": true
+    },
+    {
+      "name": "穿线计数随车辆过线增加",
+      "passed": true
+    },
+    {
+      "name": "穿线含正向与反向计数",
+      "passed": true
+    },
+    {
+      "name": "穿线正反向均有车辆",
+      "passed": true
+    },
+    {
+      "name": "禁行区提示出现",
+      "passed": true
+    },
+    {
+      "name": "禁行提示含帧号证据",
+      "passed": true
+    },
+    {
+      "name": "同一目标禁行不重复提示",
+      "passed": true
+    },
+    {
+      "name": "提示可确认",
+      "passed": true
+    },
+    {
+      "name": "高速穿行提示出现",
+      "passed": true
+    },
+    {
+      "name": "高速提示含测算速度",
+      "passed": true
+    },
+    {
+      "name": "区域绘制并保存",
+      "passed": true
+    },
+    {
+      "name": "保存状态反馈",
+      "passed": true
+    },
+    {
+      "name": "区域刷新后保留",
+      "passed": true
+    },
+    {
+      "name": "清空区域",
+      "passed": true
+    },
+    {
+      "name": "重置回到第 1 帧",
+      "passed": true
+    },
+    {
+      "name": "重置清空提示",
+      "passed": true
+    },
+    {
+      "name": "一小时正常序列无禁行误报",
+      "passed": true
+    },
+    {
+      "name": "一小时正常序列无高速误报",
+      "passed": true
+    },
+    {
+      "name": "一小时序列覆盖 3599 秒以上",
+      "passed": true
+    },
+    {
+      "name": "合成禁行进入召回 <= 100%",
+      "passed": true
+    },
+    {
+      "name": "合成禁行进入召回达标",
+      "passed": true
+    },
+    {
+      "name": "送交 #10 生成记录",
+      "passed": true
+    },
+    {
+      "name": "记录点位与界面一致",
+      "passed": true
+    },
+    {
+      "name": "记录不含文件名",
+      "passed": true
+    },
+    {
+      "name": "#10 复核看板读到 #02 记录",
+      "passed": true
+    },
+    {
+      "name": "逐条提示可单独送交",
+      "passed": true
+    },
+    {
+      "name": "送交记录带触发帧号",
+      "passed": true
+    },
+    {
+      "name": "送交记录点位与提示一致",
+      "passed": true
+    },
+    {
+      "name": "送交画面为触发帧",
+      "passed": true
+    },
+    {
+      "name": "真实换图样本存在",
+      "passed": true
+    },
+    {
+      "name": "真实换图识别完成",
+      "passed": true
+    },
+    {
+      "name": "真实图检测到目标",
+      "passed": true
+    },
+    {
+      "name": "真实图序列可推进",
+      "passed": true
+    },
+    {
+      "name": "390 宽无横向溢出",
+      "passed": true
+    },
+    {
+      "name": "手机截图为合成演练",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "01-混合通行识别.png",
+    "02-禁行区提示与复核.png",
+    "03-两轮车高速穿行.png",
+    "04-绘制并保存禁行区.png",
+    "05-移动端 390.png"
+  ],
+  "public_measurements": [
+    "本机公开图推理：28张，平均255.4ms，最慢294.5ms。",
+    "sample IoU50三类合计：精确率92.0%，召回81.42%，F1 86.38%（28张）。",
+    "holdout IoU50三类合计：精确率86.78%，召回76.09%，F1 81.08%（25张）。",
+    "reserve IoU50三类合计：精确率77.72%，召回68.49%，F1 72.82%（66张）。"
+  ],
+  "limitations": [
+    "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+    "像素/米需人工标定，轨迹关联可能受遮挡影响；目标准确率与事件召回分别评价。"
+  ],
+  "source_result": "tmp/t01/verified/02/result.json"
+}

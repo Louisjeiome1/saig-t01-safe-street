@@ -1,0 +1,392 @@
+{
+  "code": "09",
+  "title": "用一句话查抓拍图片",
+  "passed": 92,
+  "total": 92,
+  "checks": [
+    {
+      "name": "本机服务与识别模型就绪",
+      "passed": true
+    },
+    {
+      "name": "默认查询有多张候选",
+      "passed": true
+    },
+    {
+      "name": "下午三点后严格排除整点及以前",
+      "passed": true
+    },
+    {
+      "name": "同框衣着与包袋绑定",
+      "passed": true
+    },
+    {
+      "name": "一句话检索布局",
+      "passed": true
+    },
+    {
+      "name": "十组自然查询入口",
+      "passed": true
+    },
+    {
+      "name": "中文查询示例布局",
+      "passed": true
+    },
+    {
+      "name": "附加描述独立于十个示例",
+      "passed": true
+    },
+    {
+      "name": "examples 下午三点后穿红外套、背黑色双肩包的人",
+      "passed": true
+    },
+    {
+      "name": "examples 上午十点半以前，二号摄像头拍到的蓝衣服",
+      "passed": true
+    },
+    {
+      "name": "examples 晚上七点到九点在东桥打黄色雨伞的人",
+      "passed": true
+    },
+    {
+      "name": "examples 找一找拎红色手袋、穿灰色上衣的人",
+      "passed": true
+    },
+    {
+      "name": "examples 西门附近穿白衬衫和黑裤子的人",
+      "passed": true
+    },
+    {
+      "name": "examples 中午十二点至下午两点的蓝色电动车",
+      "passed": true
+    },
+    {
+      "name": "examples 穿黄夹克、背蓝书包的行人",
+      "passed": true
+    },
+    {
+      "name": "examples 凌晨在 C3 出现的黑色拉杆箱",
+      "passed": true
+    },
+    {
+      "name": "examples 早上八点一刻之后穿绿衣撑伞的路人",
+      "passed": true
+    },
+    {
+      "name": "examples 16:00 到 18:30，背红色背包穿黑衣的人",
+      "passed": true
+    },
+    {
+      "name": "examples 全部候选帧与预期集合、外观一致",
+      "passed": true
+    },
+    {
+      "name": "反向颜色绑定",
+      "passed": true
+    },
+    {
+      "name": "additional 十点之前在林荫路，穿蓝色衬衣拎白色手提袋",
+      "passed": true
+    },
+    {
+      "name": "additional 中央广场零点至一点，紫外套配灰裤子，旁边有蓝色旅行箱",
+      "passed": true
+    },
+    {
+      "name": "additional 找穿米色衣服、手拿绿手包的行人",
+      "passed": true
+    },
+    {
+      "name": "additional 傍晚六点半以后在二号镜头背蓝双肩背包的黄衣行人",
+      "passed": true
+    },
+    {
+      "name": "additional 四号摄像头，晚上八点左右撑黄伞、穿黑上装的路人",
+      "passed": true
+    },
+    {
+      "name": "additional 下午两点到三点在西门，红衣蓝裤配黄色书包",
+      "passed": true
+    },
+    {
+      "name": "additional 找一下夜间的灰外套和红色斜挎包",
+      "passed": true
+    },
+    {
+      "name": "additional C2 中午经过的蓝色电瓶车",
+      "passed": true
+    },
+    {
+      "name": "additional 穿白衣拖着银灰色拉杆箱，时间在上午十一点之后",
+      "passed": true
+    },
+    {
+      "name": "additional 晚十一点半到凌晨一点之间，红外套黑裤子背黑包",
+      "passed": true
+    },
+    {
+      "name": "additional 全部候选帧与预期集合、外观一致",
+      "passed": true
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 在东桥，早上八点到九点之间，找穿米色衣服、手拿绿手包的行人",
+      "passed": true
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 夜间在中央广场拍到的黑色箱包",
+      "passed": true
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 C4 晚上十一点半到凌晨一点之间，米色外套配蓝裤子、手拿着绿色手提包",
+      "passed": true
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 下午四点到六点在林荫路，穿黑色上衣背红色书包的人",
+      "passed": true
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 在西门，下午两点至三点，穿大红外套、蓝裤子，背黄色书包的行人",
+      "passed": true
+    },
+    {
+      "name": "自然描述时间、点位和颜色组合 找一下晚上八点在东桥，穿黑色上装撑黄色伞的人",
+      "passed": true
+    },
+    {
+      "name": "否定或不支持条件不产生候选 不要穿红色上衣的人",
+      "passed": true
+    },
+    {
+      "name": "否定或不支持条件不产生候选 穿红色上衣但不背黑色双肩包的人",
+      "passed": true
+    },
+    {
+      "name": "否定或不支持条件不产生候选 没有背黑色双肩包的行人",
+      "passed": true
+    },
+    {
+      "name": "否定或不支持条件不产生候选 东桥未携带绿手包的米色衣服行人",
+      "passed": true
+    },
+    {
+      "name": "否定或不支持条件不产生候选 排除黑包，只看红衣",
+      "passed": true
+    },
+    {
+      "name": "否定或不支持条件不产生候选 C5 的蓝外套",
+      "passed": true
+    },
+    {
+      "name": "否定或不支持条件不产生候选 25:75 西门的黄雨伞",
+      "passed": true
+    },
+    {
+      "name": "否定或不支持条件不产生候选 红衣或蓝衣的人",
+      "passed": true
+    },
+    {
+      "name": "否定或不支持条件不产生候选 穿红衣开车的人",
+      "passed": true
+    },
+    {
+      "name": "否定或不支持条件不产生候选 帮我找戴墨镜穿红色上衣的人",
+      "passed": true
+    },
+    {
+      "name": "否定或不支持条件不产生候选 C2和东桥的红衣人",
+      "passed": true
+    },
+    {
+      "name": "晚十一点半至凌晨一点排除白天帧",
+      "passed": true
+    },
+    {
+      "name": "禁止跨两个目标拼接衣包颜色",
+      "passed": true
+    },
+    {
+      "name": "未知查询有提示",
+      "passed": true
+    },
+    {
+      "name": "跨夜时间窗",
+      "passed": true
+    },
+    {
+      "name": "时间正序及相关度切换",
+      "passed": true
+    },
+    {
+      "name": "恢复相关度顺序",
+      "passed": true
+    },
+    {
+      "name": "单文件批量下载与 CRC 校验",
+      "passed": true
+    },
+    {
+      "name": "重编码 JPEG，仅序号文件名，无 EXIF/XMP",
+      "passed": true
+    },
+    {
+      "name": "单张候选图导出为无元数据 JPEG",
+      "passed": true
+    },
+    {
+      "name": "点位与时间交集含边界",
+      "passed": true
+    },
+    {
+      "name": "时间和点位筛选布局",
+      "passed": true
+    },
+    {
+      "name": "放大图核对外观",
+      "passed": true
+    },
+    {
+      "name": "候选图人工复核布局",
+      "passed": true
+    },
+    {
+      "name": "复核前记录为空",
+      "passed": true
+    },
+    {
+      "name": "送交按钮触发本机复核确认",
+      "passed": true
+    },
+    {
+      "name": "确认后仅一条待复核记录",
+      "passed": true
+    },
+    {
+      "name": "核对记录的题号、点位、时间和证据",
+      "passed": true
+    },
+    {
+      "name": "#10 手工送交列表显示唯一对应记录",
+      "passed": true
+    },
+    {
+      "name": "#10 选中同一编号，时间、说明和缩略图一致",
+      "passed": true
+    },
+    {
+      "name": "倒置时间拒绝导出",
+      "passed": true
+    },
+    {
+      "name": "只清除筛选保留查询词",
+      "passed": true
+    },
+    {
+      "name": "重置恢复全库",
+      "passed": true
+    },
+    {
+      "name": "390 宽导入面板",
+      "passed": true
+    },
+    {
+      "name": "空图库可切换",
+      "passed": true
+    },
+    {
+      "name": "手机展开时间与点位筛选",
+      "passed": true
+    },
+    {
+      "name": "手机点位筛选",
+      "passed": true
+    },
+    {
+      "name": "手机首屏显示候选图",
+      "passed": true
+    },
+    {
+      "name": "手机检索视图布局",
+      "passed": true
+    },
+    {
+      "name": "五张合成场景截图",
+      "passed": true
+    },
+    {
+      "name": "四组 COCO 样本可用",
+      "passed": true
+    },
+    {
+      "name": "批量分析 C3",
+      "passed": true
+    },
+    {
+      "name": "C3逐张请求本机接口",
+      "passed": true
+    },
+    {
+      "name": "本地图片全量索引，包含跨日帧",
+      "passed": true
+    },
+    {
+      "name": "逐帧显示分析耗时",
+      "passed": true
+    },
+    {
+      "name": "本地图库桌面",
+      "passed": true
+    },
+    {
+      "name": "本地画面不展示文件名",
+      "passed": true
+    },
+    {
+      "name": "指定点位查询本地图",
+      "passed": true
+    },
+    {
+      "name": "实图提取衣着框",
+      "passed": true
+    },
+    {
+      "name": "实图有上衣色",
+      "passed": true
+    },
+    {
+      "name": "实测颜色与点位联合检索能找回选中帧",
+      "passed": true
+    },
+    {
+      "name": "其他点位无结果",
+      "passed": true
+    },
+    {
+      "name": "清空本地索引",
+      "passed": true
+    },
+    {
+      "name": "无页面脚本异常",
+      "passed": true
+    },
+    {
+      "name": "无外部网络请求",
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    "01-一句话检索.png",
+    "02-中文查询示例.png",
+    "03-时间和点位筛选.png",
+    "04-候选图人工复核.png",
+    "05-手机检索视图.png"
+  ],
+  "public_measurements": [
+    "本机公开图推理：19张，平均267.4ms，最慢296.3ms。",
+    "合成内置10条与新增中文查询覆盖颜色、物件、否定、点位、跨日时段；92项浏览器回归通过。"
+  ],
+  "limitations": [
+    "仅授权静态图片/有序序列；不处理真实监控、不做人脸识别或身份输出；提示均须人工复核。",
+    "固定合成查询不是导师盲测；未登记说法会明确提示未识别，复杂语言需人工修正条件。"
+  ],
+  "source_result": "tmp/t01/verified/09/result.json"
+}

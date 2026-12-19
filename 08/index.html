@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#08 特殊装束与遮面提示</title>
+<link rel="stylesheet" href="../T01/web/base.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="desk">
+  <div class="t08-layout split">
+    <div class="t08-main">
+      <div class="panel t08-canvas-panel">
+        <div class="t08-toolbar row">
+          <label class="t08-file-btn button primary">选择本地图片<input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" multiple hidden></label>
+          <span class="muted" id="fileLabel">未选择文件</span>
+          <select id="sceneSelect" class="t08-select">
+            <option value="">— 合成演示场景 —</option>
+          </select>
+          <button id="btnReset" class="button">重置</button>
+        </div>
+        <div class="t08-canvas-wrap">
+          <canvas id="mainCanvas"></canvas>
+          <div class="t08-watermark">AI 合成示意</div>
+        </div>
+        <div class="t08-frame-bar row" id="frameBar">
+          <span class="muted">多帧序列：</span>
+          <button id="btnPrevFrame" class="button" disabled>&larr; 上一帧</button>
+          <span id="frameInfo" class="muted">0 / 0</span>
+          <button id="btnNextFrame" class="button" disabled>下一帧 &rarr;</button>
+          <span id="sustainedBadge" class="t08-sustained-badge" hidden>&#x23f1; 持续停留</span>
+        </div>
+        <div class="t08-legend row">
+          <span class="t08-dot t08-dot-cover"></span>全脸遮挡
+          <span class="t08-dot t08-dot-parcel"></span>大件包裹
+          <span class="t08-dot t08-dot-exclude"></span>不需提示
+          <span class="muted">| 仅作提示，需人工复核</span>
+        </div>
+      </div>
+    </div>
+    <div class="t08-side">
+      <div class="panel">
+        <h3>提示开关</h3>
+        <label class="t08-switch-label">
+          <input type="checkbox" id="alertToggle">
+          <span class="t08-switch-text off">提示默认关闭</span>
+        </label>
+      </div>
+      <div class="panel">
+        <h3>时段与序列参数</h3>
+        <div class="row">
+          <label>开始 <input type="time" id="timeStart" value="22:00"></label>
+          <label>结束 <input type="time" id="timeEnd" value="06:00"></label>
+        </div>
+        <label style="margin-top:6px">首张日期时间 <input type="datetime-local" id="fileDateTime" style="width:100%"></label>
+        <label>帧间隔（分钟）<input type="number" id="fileInterval" value="5" min="1" max="1440" style="width:80px"></label>
+        <div class="muted" style="margin-top:4px">时段支持跨日。开关/时段/间隔变化时清理旧结果。</div>
+      </div>
+      <div class="panel">
+        <h3>持续停留要求</h3>
+        <label>最少连续帧数 <input type="number" id="minFrames" value="3" min="2" max="10" style="width:60px"></label>
+      </div>
+      <div class="panel">
+        <h3>检测结果</h3>
+        <div id="resultBox" class="t08-result-box">
+          <span class="muted">尚未检测</span>
+        </div>
+        <div id="reviewActions" class="row" style="margin-top:6px" hidden>
+          <button id="btnSendReview" class="button primary">送交复核 #10</button>
+          <button id="btnDismiss" class="button">标记误报</button>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>提示记录</h3>
+        <ul id="logList" class="t08-log"><li class="empty muted">暂无记录</li></ul>
+        <button id="btnClearLog" class="button" style="margin-top:6px">清空记录</button>
+      </div>
+      <div class="panel">
+        <h3>规则说明</h3>
+        <p class="muted">仅关注全脸遮挡（头套/全脸面具）和超大件不明包裹。合成演示基于几何候选框预设特征判定；本地图片通过本机模型产出检测结果。不区分或记录任何服装、身份、风格标签。提示默认关闭，由操作员手动开启。同一区域需在多帧中连续出现达到设定帧数才触发。所有结果仅作提示，决定由人工做出。</p>
+      </div>
+    </div>
+  </div>
+</main>
+<script src="../T01/web/desk.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

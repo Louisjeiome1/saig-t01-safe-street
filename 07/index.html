@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>#07 跨点位外观检索</title>
+  <link rel="stylesheet" href="../T01/web/base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="desk">
+  <section class="panel intake">
+    <div class="row">
+      <button id="demo">合成图 · 规则演练</button>
+      <button id="local">本地图库</button>
+      <button id="import" class="primary">批量导入图片</button>
+      <button id="clear">清空本地导入</button>
+      <span id="inventory" class="muted"></span>
+    </div>
+    <form id="batch" hidden>
+      <div class="row">
+        <label>虚拟点位<select id="point"></select></label>
+        <label>首张本地时间<input type="datetime-local" step="1" id="start" required></label>
+        <label>间隔（秒）<input type="number" min="1" max="86400" value="30" id="interval" required></label>
+        <label>每批最多 24 张<input id="files" type="file" multiple accept="image/jpeg,image/png,image/webp" required></label>
+        <button class="primary">开始分析</button>
+      </div>
+      <p class="muted">每批对应一个点位。按文件名自然排序，从首张起依次累加间隔，时间由你指定。仅用授权图片，禁用真实监控。图库最多 48 张，仅存本页内存。</p>
+    </form>
+    <div id="status" role="status"></div>
+  </section>
+  <div class="workspace">
+    <section class="panel inspect">
+      <div class="row">
+        <h2>查询图</h2>
+        <button id="choose">另选本地查询图</button>
+        <input type="file" accept="image/jpeg,image/png,image/webp" id="single" hidden>
+      </div>
+      <p class="muted" id="origin"></p>
+      <canvas id="photo" aria-label="点选图中目标，也可用下方列表选择"></canvas>
+      <div class="row">
+        <select aria-label="选择单个目标" id="target"></select>
+        <button id="draw">手动画框</button>
+      </div>
+      <form id="editor">
+        <div class="fields">
+          <label>目标类别<select id="kind"></select></label>
+          <label><span id="tone">上衣</span><select id="color"></select></label>
+          <label id="lower">下装<select id="bottom"></select></label>
+          <label id="ownerField">关联对象<select id="owner"></select></label>
+        </div>
+        <div id="items" class="muted"></div>
+        <button id="search" class="primary">应用修正并检索</button>
+      </form>
+      <p class="muted">点选图中目标即可检索。选择物件可修正颜色与关联对象。物件按框位置关联，重叠时请核对。</p>
+      <details class="rules">
+        <summary>检索规则</summary>
+        <p>衣着按上衣 3 份、下装 2 份、每件关联物 2 份计算。仅计已指定的条件，匹配权重达到七成即列为候选。单独查物件按类别及指定颜色筛选。每张图只展示最相似的一个框。</p>
+      </details>
+    </section>
+    <section class="panel route">
+      <div class="row"><h2>候选轨迹</h2><span class="muted" id="stats" role="status"></span></div>
+      <div class="routeBody">
+        <div class="plan">
+          <div id="map">
+            <canvas id="streets" width="800" height="520" aria-label="虚拟街区平面图，按抓拍时间连线"></canvas>
+          </div>
+          <p class="muted">虚拟街区 · 连线表示候选图的时间顺序。重复点击点位可切换该处的不同时间。</p>
+          <div id="evidence">
+            <canvas id="preview" aria-label="选中候选的外观框"></canvas>
+            <strong id="caption"></strong>
+            <div class="row">
+              <button id="review" class="primary">送交 #10 复核</button>
+              <button id="use">用此图查询</button>
+            </div>
+          </div>
+        </div>
+        <div id="timeline" aria-label="按时间正序的候选图"></div>
+      </div>
+    </section>
+  </div>
+  <section class="panel gallery">
+    <div class="row"><h2>点图选择查询来源</h2><select id="filter" aria-label="筛选查询图库点位"><option value="">全部点位</option></select></div>
+    <div id="library"></div>
+  </section>
+</main>
+<script src="../T01/web/desk.js"></script>
+<script src="assets/demo-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
