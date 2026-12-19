@@ -2,123 +2,130 @@
   "topic": "02",
   "title": "车流统计与机动车非机动车穿行识别",
   "file": "02-车流统计与机动车非机动车穿行识别.mp4",
-  "durationSeconds": 261.92,
-  "sizeBytes": 5092598,
-  "sizeMiB": 4.86,
+  "durationSeconds": 268.8,
+  "sizeBytes": 5792219,
+  "sizeMiB": 5.52,
   "codec": "h264",
   "width": 1440,
   "height": 1000,
   "audio": "无声画面演示，配套中文分镜稿",
-  "sourceRecordingSha256": "ec1c978e493c96037b2211805ad0591bf6cbafb620313cd5e1f358800a85996c",
-  "mp4Sha256": "9f2f9919248afb7ce4c8928b4f979f1a341c452f18d71bec8b0bca2f1cd12808",
-  "productCommit": "f9561d05fccaf9aac9579ebd5c5d71a4859d181e",
+  "sourceRecordingSha256": "83988648692e17d5e50cab8fb2390f3a1d8f50b36c873135a898bb4639120d15",
+  "mp4Sha256": "6dea28da3290a80d1ea628d8b07f920fa0c304ca30c2f513c996c3a820414cd7",
+  "productCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+  "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
   "recordingResult": {
     "topic": "02",
     "title": "车流统计与穿行识别",
     "passed": true,
     "video": "tmp/t01/demos/video/02.webm",
-    "videoSha256": "ec1c978e493c96037b2211805ad0591bf6cbafb620313cd5e1f358800a85996c",
-    "durationSeconds": 261.92,
+    "videoSha256": "83988648692e17d5e50cab8fb2390f3a1d8f50b36c873135a898bb4639120d15",
+    "durationSeconds": 268.8,
     "metadata": {
       "codec": "vp9",
       "width": 1440,
       "height": 1000,
       "decodedFrames": 0,
-      "sizeBytes": 42943512
+      "sizeBytes": 46216919
     },
     "recordingMethod": "Playwright Chromium 真实页面与控件录制；源码说明页直接读取本机文件与 Git 命令输出",
     "manualReviewRequired": true,
     "repoUrl": "https://github.com/Louisjeiome1/saig-t01-safe-street",
     "previewMontage": "tmp/t01/demos/preview/02-contact.jpg",
     "previewFrameSha256": [
-      "db1c47554ba2e22c3a67c3dbdccb1a557403b1164991c89ac916c9f9e509acff",
-      "e02aa38cd929a71343d511fe2334bc3d27507cbce575235baf70c342dc07ce54",
-      "f8923aabca2627fc6a06e15f21b577f19ce99d2015cdb6bda0c30cb4cb4aeeea",
-      "ee9ae2110022594b9da6f0d93ba178a0e3bc2d7c6ee89d3bb057eb5765e1e82c",
-      "3c7d0bf127cc8d6396db3cbc0ff2e44ac1a751914c0e7baaae7d22f52f9ea71f",
-      "6a32e92c76150ff054590712a7537b0818acf33f1ea48b25e7fd22901ccc16f6"
+      "ef0e62a7be35866a6d2f12cd630f8b081b51d6f90bdd6749f99b1677a44fd1b1",
+      "cab765321acccf05cc266fb768814da2bde82dd8449c4810c9c2e8560c6c6e77",
+      "53f4d32247ff31a897805e94cd87ceddf1ce039a4bd87b369002481afc3a0a12",
+      "2bcae5e48ba1d06545834cb891f8b81212503a94af5303643e3da892676e9c70",
+      "77fd5049d283e43afbe54a37d19672cd0c2f2a18753c1867a7134afccdd29799",
+      "127e409f53d15116809894f225eae2330ff9aa9474cfe904131ea3fc35463140"
     ],
     "timeline": [
       {
-        "atSeconds": 1.042,
+        "atSeconds": 1.845,
         "name": "十题统一入口与本地离线运行",
         "holdSeconds": 5,
         "section": "产品介绍"
       },
       {
-        "atSeconds": 6.673,
+        "atSeconds": 7.602,
         "name": "三类目标、连续轨迹、车流与人工复核",
         "holdSeconds": 25,
         "section": "产品介绍"
       },
       {
-        "atSeconds": 31.7,
+        "atSeconds": 32.622,
         "name": "本地目录、启动入口和离线运行方式",
         "holdSeconds": 30,
         "section": "本地目录"
       },
       {
-        "atSeconds": 61.735,
+        "atSeconds": 62.653,
         "name": "前端交互与本机模型接口的真实源码",
         "holdSeconds": 30,
         "section": "前后端源码"
       },
       {
-        "atSeconds": 92.019,
+        "atSeconds": 93.032,
         "name": "本地提交、仓库地址与源码提交说明",
         "holdSeconds": 30,
         "section": "Git / GitHub"
       },
       {
-        "atSeconds": 122.891,
+        "atSeconds": 123.835,
         "name": "逐帧推进混合通行，显示轨迹与速度",
         "holdSeconds": 15,
         "section": "完整演示"
       },
       {
-        "atSeconds": 138.819,
+        "atSeconds": 139.38,
         "name": "车辆驶入禁行区，生成带帧号的证据",
         "holdSeconds": 18,
         "section": "完整演示"
       },
       {
-        "atSeconds": 157.737,
+        "atSeconds": 158.201,
         "name": "人工确认后送交 #10，保留原始画面",
         "holdSeconds": 10,
         "section": "完整演示"
       },
       {
-        "atSeconds": 168.825,
+        "atSeconds": 168.78,
         "name": "切换两轮车高速穿行，显示速度与靠近行人提示",
         "holdSeconds": 16,
         "section": "完整演示"
       },
       {
-        "atSeconds": 185.472,
+        "atSeconds": 185.179,
         "name": "拖拽绘制禁行区并保存到本机浏览器",
         "holdSeconds": 12,
         "section": "完整演示"
       },
       {
-        "atSeconds": 197.547,
+        "atSeconds": 198.03,
         "name": "导入公开图片，由本机模型返回候选目标",
         "holdSeconds": 20,
         "section": "完整演示"
       },
       {
-        "atSeconds": 219.794,
+        "atSeconds": 218.058,
+        "name": "演示人工清空区域，模型不会把合成规则带入本地图片",
+        "holdSeconds": 8,
+        "section": "完整演示"
+      },
+      {
+        "atSeconds": 227.541,
         "name": "#10 核对禁行证据、点位、来源和送交时间",
         "holdSeconds": 11,
         "section": "完整演示"
       },
       {
-        "atSeconds": 231.093,
+        "atSeconds": 238.671,
         "name": "值班员核对后确认，记录操作人和时间",
         "holdSeconds": 10,
         "section": "完整演示"
       },
       {
-        "atSeconds": 241.132,
+        "atSeconds": 248.691,
         "name": "AI 使用、隐私边界与待完成的现场验证",
         "holdSeconds": 15,
         "section": "AI 声明"
@@ -137,6 +144,11 @@
       },
       {
         "name": "本地提交已读取",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "录制前独立核对视频对应公开提交",
         "passed": true,
         "detail": null
       },
@@ -181,6 +193,16 @@
         "detail": null
       },
       {
+        "name": "本地换图移除合成区域与穿线，保留人工绘制区域",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "人工清空已绘制区域",
+        "passed": true,
+        "detail": null
+      },
+      {
         "name": "#10 收到人工送交证据",
         "passed": true,
         "detail": null
@@ -193,7 +215,7 @@
       {
         "name": "WebM 时长在 3–5 分钟",
         "passed": true,
-        "detail": 261.92
+        "detail": 268.8
       },
       {
         "name": "抽样画面具有变化",
@@ -213,8 +235,9 @@
     ],
     "scriptErrors": [],
     "externalRequests": [],
-    "generatedAt": "2026-12-19T16:00:58",
-    "limitations": "录屏功能演示不替代导师换图、真实事件测试或现场评分。"
+    "generatedAt": "2026-12-19T18:25:53",
+    "limitations": "录屏功能演示不替代导师换图、真实事件测试或现场评分。",
+    "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery"
   },
   "checks": {
     "时长为3至5分钟": true,
@@ -227,7 +250,7 @@
   },
   "passed": true,
   "preview": "抽帧/02-contact.jpg",
-  "visualInspection": "待最终抽帧目检",
-  "generatedAt": "2026-12-19T16:01:47",
+  "visualInspection": "六帧抽帧目检：车辆与行人界面、区域操作、前后端源码、Git提交及AI声明清晰；中文无乱码。",
+  "generatedAt": "2026-12-19T18:42:58",
   "limitations": "画面使用合成素材。功能录屏不替代导师换图、真实事件测试或现场评分。"
 }

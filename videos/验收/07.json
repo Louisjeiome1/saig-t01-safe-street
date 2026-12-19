@@ -2,86 +2,280 @@
   "topic": "07",
   "title": "人与物图片轨迹溯源",
   "file": "07-人与物图片轨迹溯源.mp4",
-  "durationSeconds": 209.6,
-  "sizeBytes": 4421633,
-  "sizeMiB": 4.22,
+  "durationSeconds": 212.24,
+  "sizeBytes": 4499545,
+  "sizeMiB": 4.29,
   "codec": "h264",
   "width": 1440,
   "height": 1000,
   "audio": "无声画面演示，配套中文分镜稿",
-  "sourceRecordingSha256": "40f8c3c4275bc7a362ef4b7fb6cae8717cd74be0e65965a28e5e9086c0d3faaa",
-  "mp4Sha256": "c219b58018401fc58dac8acf8c41d38253aa4c2b9fa3fd8449b4cd45c1a40154",
-  "productCommit": "f9561d05fccaf9aac9579ebd5c5d71a4859d181e",
+  "sourceRecordingSha256": "21b885c2b4f2856ba3be6aff2d16fc8616763bda6037149abc94fdac365acab1",
+  "mp4Sha256": "0fe51320cfe5f4a4cba576d165d3040d6be1d9afec95ce1acd30d561ba0c13d9",
+  "productCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+  "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
   "recordingResult": {
     "topic": "07",
+    "title": "人与物图片轨迹溯源",
     "passed": true,
     "video": "tmp/t01/demos/video/07.webm",
-    "videoSha256": "40f8c3c4275bc7a362ef4b7fb6cae8717cd74be0e65965a28e5e9086c0d3faaa",
-    "durationSeconds": 209.6,
+    "videoSha256": "21b885c2b4f2856ba3be6aff2d16fc8616763bda6037149abc94fdac365acab1",
+    "durationSeconds": 212.24,
     "metadata": {
       "streams": [
         {
           "codec_name": "vp9",
           "width": 1440,
           "height": 1000,
-          "nb_read_frames": "5240",
+          "nb_read_frames": "5306",
           "full_stream_decode_ok": true
         }
       ],
       "format": {
-        "duration": "209.6",
-        "size": "35361591"
+        "duration": "212.24",
+        "size": "35954411"
       }
     },
-    "recordingMethod": "Playwright Chromium 真实页面与控件录制，包含本机真实源码、目录与 Git 信息",
+    "recordingMethod": "Playwright Chromium 真实页面与控件录制；about:blank 展示本机实际源码、目录和 Git 信息",
     "syntheticOnly": true,
     "manualReviewRequired": true,
+    "repoUrlFromEnvironment": "https://github.com/Louisjeiome1/saig-t01-safe-street",
     "repository": {
       "path": "C:\\Users\\chen\\Documents\\ChatGPT\\SAIG\\release\\t01-repository",
       "branch": "main",
       "remote": "origin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (fetch)\norigin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (push)",
-      "latest_commit": "f9561d0 Deliver SAIG T01 offline image analysis suite",
-      "url": "https://github.com/Louisjeiome1/saig-t01-safe-street"
+      "latest_commit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
+      "url": "https://github.com/Louisjeiome1/saig-t01-safe-street",
+      "remoteMainVerification": {
+        "repository": "https://github.com/Louisjeiome1/saig-t01-safe-street",
+        "method": "git ls-remote origin refs/heads/main before timed browser recording",
+        "localCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+        "remoteCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+        "matchesRecordedProduct": true,
+        "checkedAt": "2026-12-19T10:09:09+00:00",
+        "attempts": 1
+      }
     },
+    "repoUrlNote": "用户已创建公开仓库，Git 信息读取 release/t01-repository",
+    "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
+    "coverage": [
+      "aiDeclaration",
+      "backendSource",
+      "directory",
+      "frontendSource",
+      "git"
+    ],
     "previewMontage": "tmp/t01/demos/preview/07-contact.jpg",
     "previewFrameSha256": [
-      "6d9bf13cfa1277de743762ada5bfb64b56e87dc6663e5e3f1cf77725bf71b0ca",
-      "ba084996913e62891e63fdd7fd1a694261ef0ebf0938abfbe7be5889afe1afc2",
-      "d4a92eec98d31cdccaa1816d94538489f9ede702a13ec5c66203392c7bced472",
-      "8549d56b66b976396147950ff205924416aa9b20715646cb1b56a1ea2d9ec6dc",
-      "6b1afa6774a61e462a7fbb62fdb43fed04177404dc4a5468b1c57b4fad21a2ee",
-      "292f388d298479135228c79eae4dde25a01540fa70097c11c2176856769ffafa"
+      "1631a0072934fff1e918929403a1c9471431e3ad38f6895bcb40293b091a0ab5",
+      "e5d4ec42a109690478e77fbe7df8d7f2d17e6fae5b30f738f851a55b101abbd7",
+      "c8a6be470257cc994ead7a09bc79ff138c39efc4711ab55e05bbb8ac858d2277",
+      "57beb61af84b7e6c70f87bb53b67f2a280f78a9e656a67252064cc8dbd2ac318",
+      "d2a323c2ca8b0889c106faa901b03a9af7a2d0038a6c4c14be34f554bf298455",
+      "944dff3bca5024720cf01b7bc2d2a5782b61164be64f6f0da22bbf42ad335910"
+    ],
+    "timeline": [
+      {
+        "atSeconds": 1.43,
+        "name": "赛题 #07：从衣着或随身物件寻找相似抓拍，所有候选均须人工复核",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 13.45,
+        "name": "默认查询图与四点位候选；画面明确标注合成图，不代表真实跨摄像头识别性能",
+        "holdSeconds": 14
+      },
+      {
+        "atSeconds": 27.5,
+        "name": "授权静态图片通过统一本机接口分析，页内图库不持久保存原始图片",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 39.58,
+        "name": "点击东桥点位，地图、时间线和证据图使用同一候选索引",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 51.61,
+        "name": "从时间线选择另一帧，核对点位、完整日期时间和外观",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 63.72,
+        "name": "改查灰色行李箱，类别与颜色只作为外观条件，不与无关人物自动串联",
+        "holdSeconds": 15
+      },
+      {
+        "atSeconds": 78.75,
+        "name": "逐张人工核对候选，外观相似不能确认同一人或同一物",
+        "holdSeconds": 10
+      },
+      {
+        "atSeconds": 88.8,
+        "name": "操作人确认后送交 #10，未确认不会写入复核记录",
+        "holdSeconds": 8
+      },
+      {
+        "atSeconds": 98.3,
+        "name": "复核看板读取同一条真实 Desk 送交记录",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 110.33,
+        "name": "展示真实项目目录、统一启动服务、单题页面和交付入口",
+        "holdSeconds": 15
+      },
+      {
+        "atSeconds": 125.36,
+        "name": "阅读真实前端源码，说明物件归属与检索流程",
+        "holdSeconds": 18
+      },
+      {
+        "atSeconds": 143.39,
+        "name": "候选只供复核，不能将合成命中表述为真实跨镜召回",
+        "holdSeconds": 7
+      },
+      {
+        "atSeconds": 150.44,
+        "name": "后端读取静态图片，在本机内存中调用模型并返回 JSON",
+        "holdSeconds": 20
+      },
+      {
+        "atSeconds": 173.04,
+        "name": "Git/GitHub 对应信息、AI 辅助开发声明与真实场景验证边界",
+        "holdSeconds": 20
+      }
     ],
     "checks": [
       {
-        "name": "时长在 3–5 分钟",
+        "name": "本机服务与 #07 入口就绪",
         "passed": true,
-        "actual": 209.6
+        "actual": null
       },
       {
-        "name": "WebM 关键帧可正常解码",
+        "name": "十二张合成图覆盖四个虚拟点位",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "默认候选按完整抓拍时间升序",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "本地批量导入需要点位、起始时间和帧间隔",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "点位按钮联动候选证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "时间线反向选择林荫路",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "点选独立行李箱目标",
+        "passed": true,
+        "actual": "C1 西门 · 2026-12-18 23:30:00\n灰行李箱 · 合成图 · 规则演练"
+      },
+      {
+        "name": "物件独立检索保留对应外观候选",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "物件候选同样支持地图切换",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "确认后由 Desk 保存本题、点位、时间和 JPEG 证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #07 人工送交证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 证据编号、来源题号和说明一致",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "录制前独立核对本地与 GitHub 产品提交",
+        "passed": true,
+        "actual": {
+          "commit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+          "checkedAt": "2026-12-19T10:09:09+00:00"
+        }
+      },
+      {
+        "name": "AI 声明与人工复核可见",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "GitHub 公开仓库已展示",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "WebM 时长在 3–5 分钟",
+        "passed": true,
+        "actual": 212.24
+      },
+      {
+        "name": "WebM 已编码且全视频可解码",
+        "passed": true,
+        "actual": {
+          "codec_name": "vp9",
+          "width": 1440,
+          "height": 1000,
+          "nb_read_frames": "5306",
+          "full_stream_decode_ok": true
+        }
+      },
+      {
+        "name": "抽样画面具有变化",
         "passed": true,
         "actual": 6
       },
       {
-        "name": "抽样画面有变化",
+        "name": "页面无运行时异常",
         "passed": true,
-        "actual": 6
+        "actual": []
       },
       {
-        "name": "合成演示和人工复核口径",
+        "name": "没有第三方网络请求",
         "passed": true,
-        "actual": "录制脚本已断言"
+        "actual": []
       },
       {
-        "name": "公开仓库与真实本地提交",
+        "name": "关键帧可以正常解码",
         "passed": true,
-        "actual": "f9561d0 Deliver SAIG T01 offline image analysis suite"
+        "actual": null
+      },
+      {
+        "name": "录屏覆盖产品、目录、前后端代码、Git 与 AI 声明",
+        "passed": true,
+        "actual": [
+          "aiDeclaration",
+          "backendSource",
+          "directory",
+          "frontendSource",
+          "git"
+        ]
       }
     ],
-    "visualInspection": "待目检",
-    "generatedAt": "2026-12-19T15:58:58",
-    "limitations": "功能录屏不替代导师换图、真实事件测试或现场评分。合成画面不是实际监控素材。"
+    "scriptErrors": [],
+    "externalRequests": [],
+    "generatedAt": "2026-12-19T18:39:24",
+    "limitations": "录屏功能验收不替代导师换图、真实事件测试或现场评分。合成画面不是实际监控素材。"
   },
   "checks": {
     "时长为3至5分钟": true,
@@ -94,7 +288,7 @@
   },
   "passed": true,
   "preview": "抽帧/07-contact.jpg",
-  "visualInspection": "待最终抽帧目检",
-  "generatedAt": "2026-12-19T16:00:17",
+  "visualInspection": "六帧抽帧目检：外观候选与点位、前后端源码、Git提交及AI声明清晰；中文无乱码。",
+  "generatedAt": "2026-12-19T18:44:23",
   "limitations": "画面使用合成素材。功能录屏不替代导师换图、真实事件测试或现场评分。"
 }

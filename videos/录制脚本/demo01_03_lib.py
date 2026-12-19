@@ -37,7 +37,10 @@ def arguments():
 
 
 def file_lines(path, start, end):
-    lines = (ROOT / path).read_text(encoding="utf-8").splitlines()
+    source = ROOT / path
+    if not source.is_file():
+        source = REPOSITORY / path
+    lines = source.read_text(encoding="utf-8").splitlines()
     return "\n".join(f"{number:4d}  {line}" for number, line in enumerate(lines[start - 1:end], start))
 
 
@@ -167,11 +170,14 @@ h2{{font-size:22px;margin:0 0 10px;color:#086c65}}pre{{white-space:pre-wrap;over
         url = os.environ.get("SAIG_REPO_URL", "").strip()
         address = url or "未设置 SAIG_REPO_URL。提交时使用实际可访问的仓库地址。"
         status = "来自 SAIG_REPO_URL" if url else "录屏环境未确认公开状态"
-        body = f"本地目录：{REPOSITORY}\n分支：{command('branch', '--show-current')}\n最近提交：{command('log', '-1', '--oneline')}\nremote：{command('remote', '-v') or '尚未配置'}\n\nGitHub 地址：{address}\n地址状态：{status}"
+        verification_path = WORK / "remote-main-verification.json"
+        verification = json.loads(verification_path.read_text(encoding="utf-8")) if verification_path.is_file() else {}
+        body = f"本地目录：{REPOSITORY}\n分支：{command('branch', '--show-current')}\n最近提交：{command('log', '-1', '--oneline')}\nremote：{command('remote', '-v') or '尚未配置'}\n\nGitHub 地址：{address}\n地址状态：{status}\n\n录屏启动前已用 git ls-remote 独立核对公开远端 main：{verification.get('remoteCommit', '尚未核对')}\n核对时间：{verification.get('checkedAt', '尚未核对')}"
         self.document("Git / GitHub", "以下信息由本地 Git 命令读取", [{"heading": "代码仓库", "body": body}])
         self.check("本地提交已读取", re.search(r"最近提交：[0-9a-f]{7,40} ", body) is not None)
-        self.check("视频对应已推送的公开提交", url == "https://github.com/Louisjeiome1/saig-t01-safe-street"
-                   and command("ls-remote", "origin", "refs/heads/main").startswith(command("rev-parse", "HEAD")))
+        local_commit = command("rev-parse", "HEAD")
+        self.check("录制前独立核对视频对应公开提交", url == "https://github.com/Louisjeiome1/saig-t01-safe-street"
+                   and verification.get("remoteCommit") == local_commit and verification.get("localCommit") == local_commit)
         self.hold("本地提交、仓库地址与源码提交说明", 30, "Git / GitHub")
 
     def return_to_product(self):
@@ -266,6 +272,9 @@ h2{{font-size:22px;margin:0 0 10px;color:#086c65}}pre{{white-space:pre-wrap;over
             "timeline": self.timeline, "checks": self.checks, "scriptErrors": self.errors,
             "externalRequests": self.external_requests, "generatedAt": datetime.now().isoformat(timespec="seconds"),
             "limitations": "录屏功能演示不替代导师换图、真实事件测试或现场评分。",
+            "displayedProductCommit": subprocess.check_output(
+                ["git", "log", "-1", "--format=%H %s"], cwd=REPOSITORY, text=True,
+            ).strip(),
         }
         (self.out / f"{self.code}-result.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"#{self.code} VIDEO {destination} {duration:.3f}s", flush=True)

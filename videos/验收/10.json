@@ -2,89 +2,536 @@
   "topic": "10",
   "title": "统一预警看板与人工复核闭环",
   "file": "10-统一预警看板与人工复核闭环.mp4",
-  "durationSeconds": 284.6,
-  "sizeBytes": 9882000,
-  "sizeMiB": 9.42,
+  "durationSeconds": 291.32,
+  "sizeBytes": 10640848,
+  "sizeMiB": 10.15,
   "codec": "h264",
   "width": 1440,
   "height": 1000,
   "audio": "无声画面演示，配套中文分镜稿",
-  "sourceRecordingSha256": "17aaa03d0028b9faaad572b17b1b305a40d4ddf1c7a14fcc588ac2c68c6f73ab",
-  "mp4Sha256": "a826559cb14d2b458fa0cd4e07d0fd5d56db23b3fed2c8a967ba780adaacd7af",
-  "productCommit": "f9561d05fccaf9aac9579ebd5c5d71a4859d181e",
+  "sourceRecordingSha256": "2fa082907bb6ea379afc82c63123b61011276149c8fd57519b7033d8f31f78e1",
+  "mp4Sha256": "6137f66e485bc0ece7eeba4c41f61925399fb25c9b51e3652f55e9914f4c17fe",
+  "productCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+  "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
   "recordingResult": {
     "topic": "10",
+    "title": "统一预警看板与人工复核",
     "passed": true,
     "video": "tmp/t01/demos/video/10.webm",
-    "videoSha256": "17aaa03d0028b9faaad572b17b1b305a40d4ddf1c7a14fcc588ac2c68c6f73ab",
-    "durationSeconds": 284.6,
+    "videoSha256": "2fa082907bb6ea379afc82c63123b61011276149c8fd57519b7033d8f31f78e1",
+    "durationSeconds": 291.32,
     "metadata": {
       "streams": [
         {
           "codec_name": "vp9",
           "width": 1440,
           "height": 1000,
-          "nb_read_frames": "7115",
+          "nb_read_frames": "7283",
           "full_stream_decode_ok": true
         }
       ],
       "format": {
-        "duration": "284.6",
-        "size": "58390177"
+        "duration": "291.32",
+        "size": "60695675"
       }
     },
-    "recordingMethod": "Playwright Chromium 真实页面与控件录制，包含本机真实源码、目录与 Git 信息",
+    "recordingMethod": "Playwright Chromium 真实页面与控件录制；about:blank 展示本机实际源码、目录和 Git 信息",
     "syntheticOnly": true,
     "manualReviewRequired": true,
+    "repoUrlFromEnvironment": "https://github.com/Louisjeiome1/saig-t01-safe-street",
     "repository": {
       "path": "C:\\Users\\chen\\Documents\\ChatGPT\\SAIG\\release\\t01-repository",
       "branch": "main",
       "remote": "origin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (fetch)\norigin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (push)",
-      "latest_commit": "f9561d0 Deliver SAIG T01 offline image analysis suite",
-      "url": "https://github.com/Louisjeiome1/saig-t01-safe-street"
+      "latest_commit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
+      "url": "https://github.com/Louisjeiome1/saig-t01-safe-street",
+      "remoteMainVerification": {
+        "repository": "https://github.com/Louisjeiome1/saig-t01-safe-street",
+        "method": "git ls-remote origin refs/heads/main before timed browser recording",
+        "localCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+        "remoteCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+        "matchesRecordedProduct": true,
+        "checkedAt": "2026-12-19T10:09:09+00:00",
+        "attempts": 1
+      }
     },
+    "repoUrlNote": "用户已创建公开仓库，Git 信息读取 release/t01-repository",
+    "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
+    "coverage": [
+      "aiDeclaration",
+      "backendSource",
+      "directory",
+      "frontendSource",
+      "git"
+    ],
     "previewMontage": "tmp/t01/demos/preview/10-contact.jpg",
     "previewFrameSha256": [
-      "68b02435c8abeef1cda14fa5c585128c7c80fe8a6eda0525da9f3ed2ef224077",
-      "d8afcebd7c3d95b80dec76a8c3b01aa5ed9602ec079741979e7fbb14d23938b3",
-      "9fb12450eb848fae2a71597e1b2e7e3b9751560426a02303e4cbe4b9dcef3497",
-      "7925f6d32e9d27012412e1fcaee7c3a2e55bcd4be472bda5f45ae023a0b47711",
-      "ddc12c54ab9510732c48e509e22a8ea1c55d6fa973b7b3ee2dcb6261a1bfb8b1",
-      "4b52495f842c0d75c1b1910a4e928c0afaf81c6a10d130cd780e7b4eb64de86a"
+      "ec512f2cddc69d197f7382d112317b25a1f63d545923ef198a5567fb6ab2057c",
+      "0c97ac99f208bd4cba28fcd631a2b4d9d78f3f3ca5522eea96a6a9f0d98a28a0",
+      "b476df7e100faaf29ff8eda4eb4c3cd84172384f79952df3bec768ff203eaa2b",
+      "e62d5bac18062f1c7fcbfb8ae70769c59ac9dab1c6567d1db3ab5ac6e8811ed2",
+      "da655a8d699734f7c1520ed808c73e5828304728fa1fda1fd347ea6cd4083090",
+      "7937ae6651239a17684fe7b34c515f699660065287dc23bcefa47a15b2e41b04"
+    ],
+    "timeline": [
+      {
+        "atSeconds": 4.76,
+        "name": "赛题 #10：集中接收 #01–#09 人工送交的证据，形成复核、处置和日报闭环",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 16.95,
+        "name": "先清空视角核对初始收件，不使用脚本随意构造提示记录",
+        "holdSeconds": 8
+      },
+      {
+        "atSeconds": 25.5,
+        "name": "#01 操作人确认送交当前合成证据、时间和点位",
+        "holdSeconds": 4
+      },
+      {
+        "atSeconds": 30.98,
+        "name": "看板核对 #01 证据编号、题号、点位、时间和图片",
+        "holdSeconds": 3
+      },
+      {
+        "atSeconds": 34.38,
+        "name": "#02 操作人确认送交当前合成证据、时间和点位",
+        "holdSeconds": 4
+      },
+      {
+        "atSeconds": 39.95,
+        "name": "看板核对 #02 证据编号、题号、点位、时间和图片",
+        "holdSeconds": 3
+      },
+      {
+        "atSeconds": 43.47,
+        "name": "#03 操作人确认送交当前合成证据、时间和点位",
+        "holdSeconds": 4
+      },
+      {
+        "atSeconds": 49.11,
+        "name": "看板核对 #03 证据编号、题号、点位、时间和图片",
+        "holdSeconds": 3
+      },
+      {
+        "atSeconds": 52.83,
+        "name": "#04 操作人确认送交当前合成证据、时间和点位",
+        "holdSeconds": 4
+      },
+      {
+        "atSeconds": 58.84,
+        "name": "看板核对 #04 证据编号、题号、点位、时间和图片",
+        "holdSeconds": 3
+      },
+      {
+        "atSeconds": 62.3,
+        "name": "#05 操作人确认送交当前合成证据、时间和点位",
+        "holdSeconds": 4
+      },
+      {
+        "atSeconds": 67.73,
+        "name": "看板核对 #05 证据编号、题号、点位、时间和图片",
+        "holdSeconds": 3
+      },
+      {
+        "atSeconds": 70.94,
+        "name": "#06 操作人确认送交当前合成证据、时间和点位",
+        "holdSeconds": 4
+      },
+      {
+        "atSeconds": 75.71,
+        "name": "看板核对 #06 证据编号、题号、点位、时间和图片",
+        "holdSeconds": 3
+      },
+      {
+        "atSeconds": 78.89,
+        "name": "#07 操作人确认送交当前合成证据、时间和点位",
+        "holdSeconds": 4
+      },
+      {
+        "atSeconds": 83.64,
+        "name": "看板核对 #07 证据编号、题号、点位、时间和图片",
+        "holdSeconds": 3
+      },
+      {
+        "atSeconds": 87.01,
+        "name": "#08 操作人确认送交当前合成证据、时间和点位",
+        "holdSeconds": 4
+      },
+      {
+        "atSeconds": 91.78,
+        "name": "看板核对 #08 证据编号、题号、点位、时间和图片",
+        "holdSeconds": 3
+      },
+      {
+        "atSeconds": 95.02,
+        "name": "#09 操作人确认送交当前合成证据、时间和点位",
+        "holdSeconds": 4
+      },
+      {
+        "atSeconds": 99.83,
+        "name": "看板核对 #09 证据编号、题号、点位、时间和图片",
+        "holdSeconds": 3
+      },
+      {
+        "atSeconds": 102.86,
+        "name": "九题来源已齐全，列表、证据和区域点位显示同一批真实送交记录",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 114.96,
+        "name": "复核操作需要再次确认，保留记录编号、操作说明和值班代号",
+        "holdSeconds": 5
+      },
+      {
+        "atSeconds": 120.41,
+        "name": "确认 #01 候选后，处置记录写入同一浏览器本机存储",
+        "holdSeconds": 10
+      },
+      {
+        "atSeconds": 130.49,
+        "name": "复核操作需要再次确认，保留记录编号、操作说明和值班代号",
+        "holdSeconds": 5
+      },
+      {
+        "atSeconds": 135.94,
+        "name": "完成处置，状态流转与操作说明全程留痕",
+        "holdSeconds": 10
+      },
+      {
+        "atSeconds": 146.06,
+        "name": "复核操作需要再次确认，保留记录编号、操作说明和值班代号",
+        "holdSeconds": 5
+      },
+      {
+        "atSeconds": 151.5,
+        "name": "另一来源可标记误报，系统不代替值班人员自动定性",
+        "holdSeconds": 10
+      },
+      {
+        "atSeconds": 162.15,
+        "name": "刷新页面，九条送交及处置历史从 localStorage 恢复",
+        "holdSeconds": 10
+      },
+      {
+        "atSeconds": 172.24,
+        "name": "日报按图片、送交和操作时间统计，规则演练与人工送交分组",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 184.49,
+        "name": "导出真实值班日报 TXT，内容与本机保留记录一致",
+        "holdSeconds": 9
+      },
+      {
+        "atSeconds": 193.53,
+        "name": "真实项目目录、统一前后端服务、启动入口和交付文件",
+        "holdSeconds": 15
+      },
+      {
+        "atSeconds": 208.55,
+        "name": "阅读真实前端状态流转与本机保存代码",
+        "holdSeconds": 18
+      },
+      {
+        "atSeconds": 226.56,
+        "name": "同源网页锁防止陈旧页面重复提交",
+        "holdSeconds": 7
+      },
+      {
+        "atSeconds": 233.58,
+        "name": "证据送交使用浏览器本机存储，图片模型分析走本机后端 API",
+        "holdSeconds": 20
+      },
+      {
+        "atSeconds": 253.94,
+        "name": "Git/GitHub、AI 使用声明、本机存储范围与人工复核要求",
+        "holdSeconds": 20
+      }
     ],
     "checks": [
       {
-        "name": "时长在 3–5 分钟",
+        "name": "本机服务与 #10 入口就绪",
         "passed": true,
-        "actual": 284.6
+        "actual": null
       },
       {
-        "name": "WebM 关键帧可正常解码",
+        "name": "独立录屏上下文的手工送交初始为空",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#01 通过正常页面确认并真实写入 Desk",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #01 的同一证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#02 通过正常页面确认并真实写入 Desk",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #02 的同一证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#03 通过正常页面确认并真实写入 Desk",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #03 的同一证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#04 通过正常页面确认并真实写入 Desk",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #04 的同一证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#05 通过正常页面确认并真实写入 Desk",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #05 的同一证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#06 通过正常页面确认并真实写入 Desk",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #06 的同一证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#07 通过正常页面确认并真实写入 Desk",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #07 的同一证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#08 通过正常页面确认并真实写入 Desk",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #08 的同一证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#09 通过正常页面确认并真实写入 Desk",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #09 的同一证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "九条来源均通过真实 Desk 送交并去重保存",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "手工送交列表同时保留九条证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "操作前显示记录上下文和值班代号",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "人工确认状态已保存",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "操作前显示记录上下文和值班代号",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "已确认记录可以完成处置",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "操作前显示记录上下文和值班代号",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "误报状态独立保存",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "刷新后已处置记录和两条操作历史仍在",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "日报同时汇总送交和今日复核操作",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "导出 TXT 与页面日报一致",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "录制前独立核对本地与 GitHub 产品提交",
+        "passed": true,
+        "actual": {
+          "commit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+          "checkedAt": "2026-12-19T10:09:09+00:00"
+        }
+      },
+      {
+        "name": "AI 声明与人工复核可见",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "GitHub 公开仓库已展示",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "WebM 时长在 3–5 分钟",
+        "passed": true,
+        "actual": 291.32
+      },
+      {
+        "name": "WebM 已编码且全视频可解码",
+        "passed": true,
+        "actual": {
+          "codec_name": "vp9",
+          "width": 1440,
+          "height": 1000,
+          "nb_read_frames": "7283",
+          "full_stream_decode_ok": true
+        }
+      },
+      {
+        "name": "抽样画面具有变化",
         "passed": true,
         "actual": 6
       },
       {
-        "name": "抽样画面有变化",
+        "name": "页面无运行时异常",
         "passed": true,
-        "actual": 6
+        "actual": []
       },
       {
-        "name": "合成演示和人工复核口径",
+        "name": "没有第三方网络请求",
         "passed": true,
-        "actual": "录制脚本已断言"
+        "actual": []
       },
       {
-        "name": "公开仓库与真实本地提交",
+        "name": "关键帧可以正常解码",
         "passed": true,
-        "actual": "f9561d0 Deliver SAIG T01 offline image analysis suite"
+        "actual": null
+      },
+      {
+        "name": "录屏覆盖产品、目录、前后端代码、Git 与 AI 声明",
+        "passed": true,
+        "actual": [
+          "aiDeclaration",
+          "backendSource",
+          "directory",
+          "frontendSource",
+          "git"
+        ]
       }
     ],
-    "visualInspection": "六帧拼图已目检，九题真实Desk送交、人工处置、后端源码与正式Git/AI声明清晰可见",
-    "generatedAt": "2026-12-19T15:59:11",
-    "limitations": "功能录屏不替代导师换图、真实事件测试或现场评分。合成画面不是实际监控素材。",
-    "recordingComplete": true,
-    "audio": "无声WebM，配套中文分镜稿供参赛者按画面配音",
-    "interactionVerification": "实际录制脚本已逐项断言；#10九条均通过正常来源页面确认送交并核对Desk证据"
+    "scriptErrors": [],
+    "externalRequests": [],
+    "generatedAt": "2026-12-19T18:48:14",
+    "limitations": "录屏功能验收不替代导师换图、真实事件测试或现场评分。合成画面不是实际监控素材。",
+    "genuineDeskSubmissions": [
+      {
+        "code": "01",
+        "id": "rbbdeb8c4-1467-4b2c-ae0f-702f65009f76",
+        "camera": "C1",
+        "at": "2026-12-19T18:43:46"
+      },
+      {
+        "code": "02",
+        "id": "r719a4556-320d-4994-abbd-d23a39e98cdd",
+        "camera": "C2",
+        "at": "2026-12-19T18:43:55"
+      },
+      {
+        "code": "03",
+        "id": "r37d4e966-5317-4172-abd0-661bcc9c4988",
+        "camera": "C3",
+        "at": "2026-12-19T18:44:11"
+      },
+      {
+        "code": "04",
+        "id": "r78eeff97-47fb-4539-979e-6ea2f69d7b5a",
+        "camera": "C4",
+        "at": "2026-12-19T18:44:05"
+      },
+      {
+        "code": "05",
+        "id": "r17c1c764-8568-4a7a-9680-aa7622f6cc20",
+        "camera": "C1",
+        "at": "2026-12-19T18:44:23"
+      },
+      {
+        "code": "06",
+        "id": "rdd0956ef-bdc8-4c34-9001-250aea23b228",
+        "camera": "C1",
+        "at": "2026-12-19T09:00:00"
+      },
+      {
+        "code": "07",
+        "id": "r4bf6b88f-2e05-4cc6-a2af-6dd28b11b6fa",
+        "camera": "C1",
+        "at": "2026-12-18T23:30:00"
+      },
+      {
+        "code": "08",
+        "id": "r4bc1a7c2-8edc-413b-905a-91ec0265f04a",
+        "camera": "C1",
+        "at": "2026-12-19T23:16:00"
+      },
+      {
+        "code": "09",
+        "id": "rd633d12b-efb4-4efc-9922-19e26995765a",
+        "camera": "C4",
+        "at": "2026-12-18T23:47:00"
+      }
+    ]
   },
   "checks": {
     "时长为3至5分钟": true,
@@ -97,7 +544,7 @@
   },
   "passed": true,
   "preview": "抽帧/10-contact.jpg",
-  "visualInspection": "待最终抽帧目检",
-  "generatedAt": "2026-12-19T16:01:09",
+  "visualInspection": "六帧抽帧目检：九题证据、人工处置与日报、前后端源码、Git提交及AI声明清晰；中文无乱码。",
+  "generatedAt": "2026-12-19T18:52:06",
   "limitations": "画面使用合成素材。功能录屏不替代导师换图、真实事件测试或现场评分。"
 }

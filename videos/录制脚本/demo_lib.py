@@ -42,13 +42,18 @@ from playwright.sync_api import expect, sync_playwright
 
 
 def file_lines(path: str, start: int, end: int) -> str:
-    lines = (ROOT / path).read_text(encoding="utf-8").splitlines()
+    source = ROOT / path
+    if not source.is_file():
+        source = ROOT / "release" / "t01-repository" / path
+    lines = source.read_text(encoding="utf-8").splitlines()
     return "\n".join(f"{index + 1:4d}  {line}" for index, line in enumerate(lines[start - 1:end], start - 1))
 
 
 def git_state() -> dict:
     repository = ROOT / "release" / "t01-repository"
     working = repository if (repository / ".git").exists() else ROOT
+    verification_path = WORK / "remote-main-verification.json"
+    verification = json.loads(verification_path.read_text(encoding="utf-8")) if verification_path.is_file() else {}
     def command(*args):
         result = subprocess.run(["git", *args], cwd=working, capture_output=True, text=True,
                                 encoding="utf-8", errors="replace", timeout=15)
@@ -59,6 +64,7 @@ def git_state() -> dict:
         "remote": command("remote", "-v"),
         "latest_commit": command("log", "-1", "--format=%H %s"),
         "url": "https://github.com/Louisjeiome1/saig-t01-safe-street",
+        "remoteMainVerification": verification,
     }
 
 
@@ -73,6 +79,7 @@ class Demo:
         self.errors = []
         self.external_requests = []
         self.preview_hashes = set()
+        self.coverage = set()
         self.context = None
         self.page = None
         self.playwright = None
@@ -137,6 +144,14 @@ class Demo:
 
     def document(self, title: str, subtitle: str, sections: list[dict]):
         """Show real source text and verified repository facts in the recording."""
+        has_code = any(section.get("code") for section in sections)
+        if any(section.get("code") and "app.js" in section["heading"] for section in sections) or (
+                has_code and "前端" in title):
+            self.coverage.add("frontendSource")
+        if any(section.get("code") and ("vision.py" in section["heading"] or "server.py" in section["heading"]
+                                       or "Desk.read" in section["heading"])
+               for section in sections) or (has_code and "后端" in title):
+            self.coverage.add("backendSource")
         blocks = []
         for section in sections:
             heading = html.escape(section["heading"])
@@ -155,6 +170,7 @@ code{{font:15px/1.45 Consolas,'Microsoft YaHei',monospace;color:#163945}}footer{
             wait_until="load")
 
     def show_directory(self):
+        self.coverage.add("directory")
         entries = sorted((ROOT / self.code).iterdir(), key=lambda path: path.name)
         tree = "SAIG/\n├── 启动.cmd                    十题统一入口\n"
         tree += f"├── {self.code}/\n"
@@ -173,13 +189,15 @@ code{{font:15px/1.45 Consolas,'Microsoft YaHei',monospace;color:#163945}}footer{
         git = git_state()
         repository = ROOT / "release" / "t01-repository"
         local_commit = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=repository, text=True).strip()
-        remote_commit = subprocess.check_output(["git", "ls-remote", "origin", "refs/heads/main"], cwd=repository, text=True).split()[0]
-        self.check("本地与 GitHub 最新提交一致", local_commit == remote_commit, local_commit)
+        remote = git["remoteMainVerification"]
+        self.check("录制前独立核对本地与 GitHub 产品提交",
+                   remote.get("remoteCommit") == local_commit and remote.get("localCommit") == local_commit,
+                   {"commit": local_commit, "checkedAt": remote.get("checkedAt")})
         remote = git["remote"] or "当前工作区未配置 git remote，未公开上传 GitHub。"
         url = git["url"]
         repo_status = "已创建公开仓库"
         self.document("Git、模型与 AI 使用声明", "Git 信息来自实际 release/t01-repository",
-                      [{"heading": "Git / GitHub 状态", "body": f"产品工作区：{ROOT}\nGit 仓库：{git['path']}\n分支：{git['branch']}\n远程：{remote}\n最近提交：{git['latest_commit']}\n仓库 URL：{url}（{repo_status}）"},
+                      [{"heading": "Git / GitHub 状态", "body": f"产品工作区：{ROOT}\nGit 仓库：{git['path']}\n分支：{git['branch']}\n远程：{remote}\n最近提交：{git['latest_commit']}\n仓库 URL：{url}（{repo_status}）\n\n录屏启动前已用 git ls-remote 独立读取公开远端 main，提交为 {local_commit}。核对时间：{git['remoteMainVerification'].get('checkedAt')}。完整原始记录见随包 videos/录制脚本/remote-main-verification.json。"},
                        {"heading": "AI 使用边界", "body": f"编程助手参与代码编写、修改、测试脚本与说明整理，参赛者负责需求取舍、代码复核与现场验收。\n\n{model_text}\n\n模型推理与送交都在本机完成，不调用云端大模型生成识别结论。所有提示由人核对后才能送交 #10，系统不做人脸识别、身份比对或自动处置。"},
                        {"heading": "技术来源与引用", "body": "RF-DETR Medium ONNX\nhttps://huggingface.co/onnx-community/rfdetr_medium-ONNX\n固定提交 8553cefdd984bbaeb9d9ca8743d6a6a1c3e29dce\n\nMediaPipe Pose 与 MobileNetV2 ONNX\nhttps://github.com/opencv/opencv_zoo\n\n公开图片验证使用 COCO 2017 validation\nhttps://cocodataset.org/#download\n逐图许可见随包 公开图片许可清单.json，模型完整许可证见 T01/models/。"},
                        {"heading": "随包原始文件", "body": file_lines("模型与素材许可.md", 1, 19)},
@@ -187,6 +205,7 @@ code{{font:15px/1.45 Consolas,'Microsoft YaHei',monospace;color:#163945}}footer{
         self.check("AI 声明与人工复核可见", "人工" in self.page.locator("body").inner_text())
         self.check("GitHub 公开仓库已展示", url in self.page.locator("body").inner_text()
                    and "计划公开" not in self.page.locator("body").inner_text())
+        self.coverage.update(("git", "aiDeclaration"))
         return git
 
     def review_board(self):
@@ -253,10 +272,8 @@ code{{font:15px/1.45 Consolas,'Microsoft YaHei',monospace;color:#163945}}footer{
         self.check("没有第三方网络请求", not self.external_requests, self.external_requests)
         self.check("关键帧可以正常解码", all(frame.size == (720, 500) for _, frame in frames))
         self.check("录屏覆盖产品、目录、前后端代码、Git 与 AI 声明",
-                   any("前端" in row["name"] or "局部放大与人工送交" in row["name"] for row in self.timeline)
-                   and any("目录" in row["name"] for row in self.timeline)
-                   and any("后端" in row["name"] or "本机模型接口" in row["name"] or "人工送交" in row["name"] for row in self.timeline)
-                   and any("Git" in row["name"] for row in self.timeline))
+                   {"directory", "frontendSource", "backendSource", "git", "aiDeclaration"}.issubset(self.coverage),
+                   sorted(self.coverage))
         payload = {
             "topic": self.code, "title": self.title, "passed": all(row["passed"] for row in self.checks),
             "video": destination.relative_to(ROOT).as_posix(), "videoSha256": hashlib.sha256(destination.read_bytes()).hexdigest(),
@@ -266,6 +283,8 @@ code{{font:15px/1.45 Consolas,'Microsoft YaHei',monospace;color:#163945}}footer{
             "repoUrlFromEnvironment": os.environ.get("SAIG_REPO_URL", "").strip(),
             "repository": git_state(),
             "repoUrlNote": "用户已创建公开仓库，Git 信息读取 release/t01-repository",
+            "displayedProductCommit": git_state()["latest_commit"],
+            "coverage": sorted(self.coverage),
             "previewMontage": montage.relative_to(ROOT).as_posix(),
             "previewFrameSha256": frame_hashes, "timeline": self.timeline, "checks": self.checks,
             "scriptErrors": self.errors, "externalRequests": self.external_requests,

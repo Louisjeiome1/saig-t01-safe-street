@@ -86,6 +86,10 @@ def run():
                        {"heading": "送交保存抓拍时间", "body": file_lines("06/app.js", 572, 601), "code": True},
                        {"heading": "公共 Desk.link 人工确认", "body": file_lines("T01/web/desk.js", 134, 190), "code": True}])
         demo.hold("证据图、置信度、时间和点位只在人工确认后保存", 14)
+        demo.document("本机识别后端", "T01/server.py 与 T01/vision.py：同源图片分析接口",
+                      [{"heading": "POST /api/analyze", "body": file_lines("T01/server.py", 111, 146), "code": True},
+                       {"heading": "刀具候选及辅助类别", "body": file_lines("T01/vision.py", 243, 270), "code": True}])
+        demo.hold("图片在本机后端调用 ONNX，返回候选供人工核对", 12)
         demo.show_git_and_ai("本地图片由 RF-DETR Medium 生成一般 knife 类别候选，MobileNetV2 辅助类别过滤，二者均 Apache-2.0。单张导入图保留模型返回的刀具候选进入人工复核，不使用多视图合并权重压低独有候选。合成场景使用项目内几何与纹理评分脚本，不代表实物识别性能。模型来源、固定版本、哈希和许可证在正式包。",
                               "阈值 25% 的一般刀具定位自测为 sample 9/10、holdout 15/18、reserve 2/7。reserve 刀具框最长边 18–42 像素，远处小刀具定位明显不足。这些数据不能证明道具长刀召回达到 80%，也不能据此判断管制属性或持有人身份。")
         demo.hold("Git、AI 声明、实测数字与长刀指标尚未证实", 20)

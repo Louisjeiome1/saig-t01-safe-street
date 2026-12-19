@@ -2,86 +2,286 @@
   "topic": "08",
   "title": "特殊装束与遮面提示",
   "file": "08-特殊装束与遮面提示.mp4",
-  "durationSeconds": 202.08,
-  "sizeBytes": 3456128,
-  "sizeMiB": 3.3,
+  "durationSeconds": 202.16,
+  "sizeBytes": 4110544,
+  "sizeMiB": 3.92,
   "codec": "h264",
   "width": 1440,
   "height": 1000,
   "audio": "无声画面演示，配套中文分镜稿",
-  "sourceRecordingSha256": "9156860fd9a5c7996b9ed5bcb789247071af56e5ad1dd3358659e92dd3bd4922",
-  "mp4Sha256": "563729ecc77e2c7e3a24f405f0f0e66e7ae53b4644f1a9de74d05859d67d3ebe",
-  "productCommit": "f9561d05fccaf9aac9579ebd5c5d71a4859d181e",
+  "sourceRecordingSha256": "4afbd8d010d3207240282c1d6eed29ca3282afcd2c0541dd71e8d93d73647f9f",
+  "mp4Sha256": "5fa258ca1ae2f96c9133ac9d93747f9285d42307c3ed828526ab6237d29be3c6",
+  "productCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+  "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
   "recordingResult": {
     "topic": "08",
+    "title": "全脸遮挡与超大件包裹持续提示",
     "passed": true,
     "video": "tmp/t01/demos/video/08.webm",
-    "videoSha256": "9156860fd9a5c7996b9ed5bcb789247071af56e5ad1dd3358659e92dd3bd4922",
-    "durationSeconds": 202.07999999999998,
+    "videoSha256": "4afbd8d010d3207240282c1d6eed29ca3282afcd2c0541dd71e8d93d73647f9f",
+    "durationSeconds": 202.16,
     "metadata": {
       "streams": [
         {
           "codec_name": "vp9",
           "width": 1440,
           "height": 1000,
-          "nb_read_frames": "5052",
+          "nb_read_frames": "5054",
           "full_stream_decode_ok": true
         }
       ],
       "format": {
-        "duration": "202.07999999999998",
-        "size": "24281132"
+        "duration": "202.16",
+        "size": "31871578"
       }
     },
-    "recordingMethod": "Playwright Chromium 真实页面与控件录制，包含本机真实源码、目录与 Git 信息",
+    "recordingMethod": "Playwright Chromium 真实页面与控件录制；about:blank 展示本机实际源码、目录和 Git 信息",
     "syntheticOnly": true,
     "manualReviewRequired": true,
+    "repoUrlFromEnvironment": "https://github.com/Louisjeiome1/saig-t01-safe-street",
     "repository": {
       "path": "C:\\Users\\chen\\Documents\\ChatGPT\\SAIG\\release\\t01-repository",
       "branch": "main",
       "remote": "origin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (fetch)\norigin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (push)",
-      "latest_commit": "f9561d0 Deliver SAIG T01 offline image analysis suite",
-      "url": "https://github.com/Louisjeiome1/saig-t01-safe-street"
+      "latest_commit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
+      "url": "https://github.com/Louisjeiome1/saig-t01-safe-street",
+      "remoteMainVerification": {
+        "repository": "https://github.com/Louisjeiome1/saig-t01-safe-street",
+        "method": "git ls-remote origin refs/heads/main before timed browser recording",
+        "localCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+        "remoteCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+        "matchesRecordedProduct": true,
+        "checkedAt": "2026-12-19T10:09:09+00:00",
+        "attempts": 1
+      }
     },
+    "repoUrlNote": "用户已创建公开仓库，Git 信息读取 release/t01-repository",
     "previewMontage": "tmp/t01/demos/preview/08-contact.jpg",
     "previewFrameSha256": [
-      "6fcf9cf1c1e49d9a2143c01d5f97cb8f4ca7de9aecd9119d3449d796b70db0d3",
-      "73c98cdbbe4b24d745109d749c92f681b2b56c343c08dc016a75bb6b816266c7",
-      "8caba00419c8af00c1c4861008651a55d06db445cca6d19258ab82c432b9b86d",
-      "f0318add18ad295e07d897a3ab50d76811d25026c45e7aba0abbaea2ce214192",
-      "f3cffe36f28133df6294d303f28d4150db23d229d62fa9055633e4c5440c9bcc",
-      "199946e253e2b301e926b6009cc41b81d34b6abfca6e92f2a92b76e8cf469284"
+      "5d3af31203a8c3a969cfa1504e022db98b6f8cfe62bfcbe679d6b6e46e9ad40b",
+      "9195f6819afbf222692f075c7d4fecea93d2bd0111cc70c748c32ba885ce2269",
+      "645eb01116dc806e0bb57554b33c7dfc14a69112e3519bfb00d0aaa39e6b8178",
+      "93862d02229b1d16f3ddc8c9c55e84895d0c6bac6bdcee111024c1a6e24aff23",
+      "72e6154d62137f7ba699b8b584f652ab7493b99d8692f3259176dfae211143c4",
+      "7c9b191ecaf59d267032798e42e73be32c4837d74ee1b2889bf1b6761c42e1b5"
+    ],
+    "timeline": [
+      {
+        "atSeconds": 1.47,
+        "name": "赛题 #08：仅为全脸遮挡和超大件不明包裹提供持续停留候选，结果由人决定",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 13.5,
+        "name": "合成全脸遮挡序列已载入，默认关闭状态下不会发出提示",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 25.64,
+        "name": "人工开启后，同类型、位置与尺寸接近的相邻帧形成连续轨迹",
+        "holdSeconds": 15
+      },
+      {
+        "atSeconds": 40.71,
+        "name": "改为白天时段后，23:16 的触发帧不会进入提示",
+        "holdSeconds": 10
+      },
+      {
+        "atSeconds": 50.75,
+        "name": "恢复 22:00 至次日 06:00 的跨日窗口",
+        "holdSeconds": 9
+      },
+      {
+        "atSeconds": 59.78,
+        "name": "面部可见对照只显示不需提示，不根据服饰、身份或风格分类",
+        "holdSeconds": 11
+      },
+      {
+        "atSeconds": 70.8,
+        "name": "单帧候选不会跨无关帧拼接为持续停留",
+        "holdSeconds": 9
+      },
+      {
+        "atSeconds": 79.92,
+        "name": "操作人确认送交，证据画面和抓拍时间来自同一触发帧",
+        "holdSeconds": 10
+      },
+      {
+        "atSeconds": 91.48,
+        "name": "看板收到真实 Desk 送交记录，仍需人工确认或标记误报",
+        "holdSeconds": 11
+      },
+      {
+        "atSeconds": 102.53,
+        "name": "真实目录、离线模型、启动入口和交付文件",
+        "holdSeconds": 15
+      },
+      {
+        "atSeconds": 117.55,
+        "name": "阅读真实前端源码，说明为何不会跨对象或断帧拼接",
+        "holdSeconds": 18
+      },
+      {
+        "atSeconds": 135.57,
+        "name": "查看提示门槛与人工复核边界",
+        "holdSeconds": 7
+      },
+      {
+        "atSeconds": 142.6,
+        "name": "前端通过回环 API 请求本机模型，后端返回候选与 hints",
+        "holdSeconds": 20
+      },
+      {
+        "atSeconds": 163.04,
+        "name": "Git/GitHub、AI 使用声明和尚未完成的实图能力验证",
+        "holdSeconds": 20
+      }
     ],
     "checks": [
       {
-        "name": "时长在 3–5 分钟",
+        "name": "本机服务与 #08 入口就绪",
         "passed": true,
-        "actual": 202.07999999999998
+        "actual": null
       },
       {
-        "name": "WebM 关键帧可正常解码",
+        "name": "提示默认关闭",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "关闭时不显示持续提示或送交入口",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "逐帧浏览到第 2 帧",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "逐帧浏览到第 3 帧",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "满足连续三帧和夜间时段后提示",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "证据时间为连续轨迹末帧",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "白天窗口不提示夜间抓拍",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "跨日夜间窗口恢复提示",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "面部可见场景不需提示",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "正常画面对照无持续提示",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "单帧候选不满足持续要求",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "回到合成遮挡序列可再次核对",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "Desk 证据使用第三帧时间",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #08 人工送交证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 保存相同的遮挡提示证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "录制前独立核对本地与 GitHub 产品提交",
+        "passed": true,
+        "actual": {
+          "commit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+          "checkedAt": "2026-12-19T10:09:09+00:00"
+        }
+      },
+      {
+        "name": "AI 声明与人工复核可见",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "GitHub 公开仓库已展示",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "WebM 时长在 3–5 分钟",
+        "passed": true,
+        "actual": 202.16
+      },
+      {
+        "name": "WebM 已编码且全视频可解码",
+        "passed": true,
+        "actual": {
+          "codec_name": "vp9",
+          "width": 1440,
+          "height": 1000,
+          "nb_read_frames": "5054",
+          "full_stream_decode_ok": true
+        }
+      },
+      {
+        "name": "抽样画面具有变化",
         "passed": true,
         "actual": 6
       },
       {
-        "name": "抽样画面有变化",
+        "name": "页面无运行时异常",
         "passed": true,
-        "actual": 6
+        "actual": []
       },
       {
-        "name": "合成演示和人工复核口径",
+        "name": "没有第三方网络请求",
         "passed": true,
-        "actual": "录制脚本已断言"
+        "actual": []
       },
       {
-        "name": "公开仓库与真实本地提交",
+        "name": "关键帧可以正常解码",
         "passed": true,
-        "actual": "f9561d0 Deliver SAIG T01 offline image analysis suite"
+        "actual": null
+      },
+      {
+        "name": "录屏覆盖产品、目录、前后端代码、Git 与 AI 声明",
+        "passed": true,
+        "actual": null
       }
     ],
-    "visualInspection": "待目检",
-    "generatedAt": "2026-12-19T15:58:59",
-    "limitations": "功能录屏不替代导师换图、真实事件测试或现场评分。合成画面不是实际监控素材。"
+    "scriptErrors": [],
+    "externalRequests": [],
+    "generatedAt": "2026-12-19T18:14:59",
+    "limitations": "录屏功能验收不替代导师换图、真实事件测试或现场评分。合成画面不是实际监控素材。"
   },
   "checks": {
     "时长为3至5分钟": true,
@@ -94,7 +294,7 @@
   },
   "passed": true,
   "preview": "抽帧/08-contact.jpg",
-  "visualInspection": "待最终抽帧目检",
-  "generatedAt": "2026-12-19T16:00:41",
+  "visualInspection": "六帧抽帧目检：默认关闭、连续遮挡、前后端源码、Git提交及AI声明清晰；中文无乱码。",
+  "generatedAt": "2026-12-19T18:44:23",
   "limitations": "画面使用合成素材。功能录屏不替代导师换图、真实事件测试或现场评分。"
 }

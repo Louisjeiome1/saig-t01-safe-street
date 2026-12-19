@@ -2,48 +2,216 @@
   "topic": "01",
   "title": "大客流风险识别与预警",
   "file": "01-大客流风险识别与预警.mp4",
-  "durationSeconds": 274.0,
-  "sizeBytes": 6607220,
-  "sizeMiB": 6.3,
+  "durationSeconds": 274.64,
+  "sizeBytes": 6756382,
+  "sizeMiB": 6.44,
   "codec": "h264",
   "width": 1440,
   "height": 1000,
   "audio": "无声画面演示，配套中文分镜稿",
-  "sourceRecordingSha256": "457c2e4df0a442b68eb21ef7e7d800da1acdca0685a6340cab56235615762191",
-  "mp4Sha256": "0e1a0d88b8d1d1a1a3848b8141e1af6ececefe0b3104fa38d62940fa5081992f",
-  "productCommit": "f9561d05fccaf9aac9579ebd5c5d71a4859d181e",
+  "sourceRecordingSha256": "77b0c33bb0b192f78dacf73f860535e6b57e88ad8ba13ec0b3b727602e0ca67c",
+  "mp4Sha256": "7eaa02e36676d619273233d348cc6bc6cf01745fdda29aaef9558aeae3bc7cc0",
+  "productCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+  "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
   "recordingResult": {
     "topic": "01",
     "title": "大客流风险识别与预警",
     "passed": true,
     "video": "tmp/t01/demos/video/01.webm",
-    "videoSha256": "457c2e4df0a442b68eb21ef7e7d800da1acdca0685a6340cab56235615762191",
-    "durationSeconds": 274.0,
+    "videoSha256": "77b0c33bb0b192f78dacf73f860535e6b57e88ad8ba13ec0b3b727602e0ca67c",
+    "durationSeconds": 274.64,
     "metadata": {
       "codec": "vp9",
       "width": 1440,
       "height": 1000,
       "decodedFrames": 0,
-      "sizeBytes": 52128570
+      "sizeBytes": 53461049
     },
     "recordingMethod": "Playwright Chromium 真实页面与控件录制；源码说明页直接读取本机文件与 Git 命令输出",
     "manualReviewRequired": true,
-    "repoUrl": "",
+    "repoUrl": "https://github.com/Louisjeiome1/saig-t01-safe-street",
     "previewMontage": "tmp/t01/demos/preview/01-contact.jpg",
     "previewFrameSha256": [
-      "67bee0f75dca46f7f4f30e43da572b69c7a813f6b045b5ed43cacbb37b96c516",
-      "445c743b0327409e0ecf90157ab0e8c62be484dfe9b5ef09b409e538cb148b53",
-      "c4298c5c31fd43a0662a2b45daedacde91bab441593582c0b63c879f7e2bf57f",
-      "fdd798b449e8caa06b7b184a0f124c734d6a859719d8c3ce6ad34d8682748d10",
-      "c4bf2907d36a02f297b66d82bd9fd386ff0fc0045e3b18f688922b0d5ede8b43",
-      "7a6b4f9ed903caa69871c19fee0a6bb25801cc6ff8aa74653ca55240abc852f9"
+      "71bdd44e482f6d6b7f366589b702fb664059a14af0ebb933bf4746d55304dc66",
+      "78e68d37d6f5f4c4996e9235bec3d1ef333994d138e123103719feb3fdf5674c",
+      "2d30d02505eb0ad6b9fa8090df3ca60cee14e18c199d02dd76f5803f43f23292",
+      "e502d128f8f5c0ac05f34d872643e1776278c78fabad0adf834b4fbe463536d0",
+      "2faf267608958f247522190151eedcdf92cca375dcbff841d323cbe7efec7c94",
+      "0c646f108ffb3e31cb83fb67d726fcb3f0a8706ff41dda2f2972d325cecfabe2"
     ],
-    "timeline": [],
+    "timeline": [
+      {
+        "atSeconds": 1.987,
+        "name": "十题统一入口与本地离线运行",
+        "holdSeconds": 5,
+        "section": "产品介绍"
+      },
+      {
+        "atSeconds": 7.796,
+        "name": "区域人数、密度、双向过线和十分钟趋势",
+        "holdSeconds": 25,
+        "section": "产品介绍"
+      },
+      {
+        "atSeconds": 32.857,
+        "name": "本地目录、启动入口和离线运行方式",
+        "holdSeconds": 30,
+        "section": "本地目录"
+      },
+      {
+        "atSeconds": 62.872,
+        "name": "前端交互与本机模型接口的真实源码",
+        "holdSeconds": 30,
+        "section": "前后端源码"
+      },
+      {
+        "atSeconds": 93.253,
+        "name": "本地提交、仓库地址与源码提交说明",
+        "holdSeconds": 30,
+        "section": "Git / GitHub"
+      },
+      {
+        "atSeconds": 123.894,
+        "name": "切换入口积压场景，观察密度与分级提示",
+        "holdSeconds": 14,
+        "section": "完整演示"
+      },
+      {
+        "atSeconds": 138.003,
+        "name": "调整区域面积，显示匿名检测框",
+        "holdSeconds": 12,
+        "section": "完整演示"
+      },
+      {
+        "atSeconds": 150.192,
+        "name": "手绘统计区域，按底边中点重新计数",
+        "holdSeconds": 12,
+        "section": "完整演示"
+      },
+      {
+        "atSeconds": 162.28,
+        "name": "切换进入方向并按秒换算帧间隔",
+        "holdSeconds": 10,
+        "section": "完整演示"
+      },
+      {
+        "atSeconds": 172.339,
+        "name": "保存红色分界值，提示仅供人工复核",
+        "holdSeconds": 9,
+        "section": "完整演示"
+      },
+      {
+        "atSeconds": 183.836,
+        "name": "导入三张公开图片，由本机 ONNX 模型逐张分析",
+        "holdSeconds": 24,
+        "section": "完整演示"
+      },
+      {
+        "atSeconds": 207.869,
+        "name": "回看上一张，人数只基于已查看帧",
+        "holdSeconds": 8,
+        "section": "完整演示"
+      },
+      {
+        "atSeconds": 216.8,
+        "name": "回到合成场景，由操作人确认送交 #10",
+        "holdSeconds": 9,
+        "section": "完整演示"
+      },
+      {
+        "atSeconds": 227.329,
+        "name": "#10 展示同一画面、点位、来源与图片时间",
+        "holdSeconds": 13,
+        "section": "完整演示"
+      },
+      {
+        "atSeconds": 240.473,
+        "name": "值班员核对后确认，记录操作人和时间",
+        "holdSeconds": 12,
+        "section": "完整演示"
+      },
+      {
+        "atSeconds": 252.491,
+        "name": "AI 使用、隐私边界与待完成的现场验证",
+        "holdSeconds": 15,
+        "section": "AI 声明"
+      }
+    ],
     "checks": [
+      {
+        "name": "本机模型服务就绪",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "合成客流序列明确标识",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "本地提交已读取",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "录制前独立核对视频对应公开提交",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "返回真实产品页面",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "入口积压触发高密度提示",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "多边形选区已保存",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "阈值设置已生效",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "三张本地图片完成真实模型调用",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "返回识别耗时",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "历史回看不会使用未来帧",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "合成证据已手工送交",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "#10 收到人工送交证据",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "人工确认与操作记录已保存",
+        "passed": true,
+        "detail": null
+      },
       {
         "name": "WebM 时长在 3–5 分钟",
         "passed": true,
-        "detail": 274.0
+        "detail": 274.64
       },
       {
         "name": "抽样画面具有变化",
@@ -63,7 +231,7 @@
     ],
     "scriptErrors": [],
     "externalRequests": [],
-    "generatedAt": "2026-12-19T15:56:25",
+    "generatedAt": "2026-12-19T18:14:46",
     "limitations": "录屏功能演示不替代导师换图、真实事件测试或现场评分。"
   },
   "checks": {
@@ -77,7 +245,7 @@
   },
   "passed": true,
   "preview": "抽帧/01-contact.jpg",
-  "visualInspection": "待最终抽帧目检",
-  "generatedAt": "2026-12-19T16:00:07",
+  "visualInspection": "六帧抽帧目检：界面、合成热力图、真实前后端源码、Git提交及AI声明清晰；中文无乱码。",
+  "generatedAt": "2026-12-19T18:42:59",
   "limitations": "画面使用合成素材。功能录屏不替代导师换图、真实事件测试或现场评分。"
 }

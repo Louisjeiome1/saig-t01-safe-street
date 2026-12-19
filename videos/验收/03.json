@@ -2,135 +2,136 @@
   "topic": "03",
   "title": "有人晕倒跌倒识别",
   "file": "03-有人晕倒跌倒识别.mp4",
-  "durationSeconds": 278.72,
-  "sizeBytes": 6106540,
-  "sizeMiB": 5.82,
+  "durationSeconds": 279.28,
+  "sizeBytes": 6310635,
+  "sizeMiB": 6.02,
   "codec": "h264",
   "width": 1440,
   "height": 1000,
   "audio": "无声画面演示，配套中文分镜稿",
-  "sourceRecordingSha256": "430f3fa07e4961a699f0f6bd1d2a653351429657c230ca90b9a941662da5df21",
-  "mp4Sha256": "d8cd41a5d109e676dd4725c8472d044f7b4bb292d4f7a0902c2b052a2444ecf7",
-  "productCommit": "f9561d05fccaf9aac9579ebd5c5d71a4859d181e",
+  "sourceRecordingSha256": "6ea206e5d9c21d35654a871de1438f187e05954b36ab3e6beae25137ee47cf79",
+  "mp4Sha256": "5d4551306cfc6de61a6538ecdeca934965e7ecf54ac22b45e2157d9be461fc13",
+  "productCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+  "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
   "recordingResult": {
     "topic": "03",
     "title": "有人晕倒、跌倒识别",
     "passed": true,
     "video": "tmp/t01/demos/video/03.webm",
-    "videoSha256": "430f3fa07e4961a699f0f6bd1d2a653351429657c230ca90b9a941662da5df21",
-    "durationSeconds": 278.72,
+    "videoSha256": "6ea206e5d9c21d35654a871de1438f187e05954b36ab3e6beae25137ee47cf79",
+    "durationSeconds": 279.28,
     "metadata": {
       "codec": "vp9",
       "width": 1440,
       "height": 1000,
       "decodedFrames": 0,
-      "sizeBytes": 51486777
+      "sizeBytes": 53495052
     },
     "recordingMethod": "Playwright Chromium 真实页面与控件录制；源码说明页直接读取本机文件与 Git 命令输出",
     "manualReviewRequired": true,
     "repoUrl": "https://github.com/Louisjeiome1/saig-t01-safe-street",
     "previewMontage": "tmp/t01/demos/preview/03-contact.jpg",
     "previewFrameSha256": [
-      "7eeeb196f6beb208f822b56bd6dccc5fc2ef974cd184f299f711d73cb6b1d06b",
-      "82425610c31aa59a4644a063820a2bb7dfc9e3c520390d3355b313209b0d4773",
-      "160cb932715b9a29edb07372240a1f6f01fddba3bb7a60b207d568d17f556b22",
-      "0369d3fa5b8e04c126176c27ef8ecc766d3049289f3a7e831805e9f790204968",
-      "449e5ad725c812a18e5434a998ce96a0495e5ec100faf9eb588a8ca575ed6bc2",
-      "d3c4254c7d94df0deb3c47baeed5163a88e5044b1907d9d2b7d8e08d3aed0fb6"
+      "d4d228772d520448c18648d13c275a085b5a8edc1c3b48857cd074eda7ee875c",
+      "daa8897595851edcf18be4ebc5617bd1f8fc2c4134465ea0719eaab4b80679ba",
+      "c2a786de1a718c0d2539a07ebafb747862a76c99122361c977ae04c4e2c3155c",
+      "6fd7abc776f1dce0f85432607a4ef9e3d51ee0880680df645c7293a2dd1fd1a4",
+      "b8069a907f1c9b61a5542f90d8a6af73ffb7e4b48b380863fb0b95025a9077d0",
+      "6ab1bb4aecce7736cb47b81c697efa1fc9749df721294386e6b5809680b370de"
     ],
     "timeline": [
       {
-        "atSeconds": 1.173,
+        "atSeconds": 1.481,
         "name": "十题统一入口与本地离线运行",
         "holdSeconds": 5,
         "section": "产品介绍"
       },
       {
-        "atSeconds": 6.787,
+        "atSeconds": 7.093,
         "name": "匿名关节、连续倒地阈值与前后两张证据",
         "holdSeconds": 25,
         "section": "产品介绍"
       },
       {
-        "atSeconds": 31.822,
+        "atSeconds": 32.122,
         "name": "本地目录、启动入口和离线运行方式",
         "holdSeconds": 30,
         "section": "本地目录"
       },
       {
-        "atSeconds": 61.851,
+        "atSeconds": 62.145,
         "name": "前端交互与本机模型接口的真实源码",
         "holdSeconds": 30,
         "section": "前后端源码"
       },
       {
-        "atSeconds": 92.244,
+        "atSeconds": 92.499,
         "name": "本地提交、仓库地址与源码提交说明",
         "holdSeconds": 30,
         "section": "Git / GitHub"
       },
       {
-        "atSeconds": 122.937,
+        "atSeconds": 123.227,
         "name": "设置点位、0.8 秒间隔和 10 秒阈值，检查跨日时间",
         "holdSeconds": 20,
         "section": "完整演示"
       },
       {
-        "atSeconds": 142.987,
+        "atSeconds": 143.256,
         "name": "连续起点与触发抓拍对应同一轨迹",
         "holdSeconds": 12,
         "section": "完整演示"
       },
       {
-        "atSeconds": 155.006,
+        "atSeconds": 155.273,
         "name": "坐姿对照撤下事件卡与送交入口",
         "holdSeconds": 10,
         "section": "完整演示"
       },
       {
-        "atSeconds": 165.021,
+        "atSeconds": 165.29,
         "name": "系鞋带对照不误报为持续倒地",
         "holdSeconds": 10,
         "section": "完整演示"
       },
       {
-        "atSeconds": 175.037,
+        "atSeconds": 175.305,
         "name": "中途起身，两段倒地分开计时",
         "holdSeconds": 12,
         "section": "完整演示"
       },
       {
-        "atSeconds": 187.054,
+        "atSeconds": 187.333,
         "name": "多人场景只采用符合阈值的连续轨迹",
         "holdSeconds": 12,
         "section": "完整演示"
       },
       {
-        "atSeconds": 200.446,
+        "atSeconds": 201.266,
         "name": "导入三张公开图片，调用本机检测与姿态模型",
         "holdSeconds": 24,
         "section": "完整演示"
       },
       {
-        "atSeconds": 225.29,
+        "atSeconds": 226.114,
         "name": "回到明确标识的合成序列，由操作人送交复核",
         "holdSeconds": 10,
         "section": "完整演示"
       },
       {
-        "atSeconds": 236.814,
+        "atSeconds": 237.642,
         "name": "#10 核对合成来源、时间、点位与证据图",
         "holdSeconds": 11,
         "section": "完整演示"
       },
       {
-        "atSeconds": 248.023,
+        "atSeconds": 248.798,
         "name": "值班员核对后确认，记录操作人和时间",
         "holdSeconds": 10,
         "section": "完整演示"
       },
       {
-        "atSeconds": 258.056,
+        "atSeconds": 258.833,
         "name": "AI 使用、隐私边界与待完成的现场验证",
         "holdSeconds": 15,
         "section": "AI 声明"
@@ -154,6 +155,11 @@
       },
       {
         "name": "本地提交已读取",
+        "passed": true,
+        "detail": null
+      },
+      {
+        "name": "录制前独立核对视频对应公开提交",
         "passed": true,
         "detail": null
       },
@@ -220,7 +226,7 @@
       {
         "name": "WebM 时长在 3–5 分钟",
         "passed": true,
-        "detail": 278.72
+        "detail": 279.28
       },
       {
         "name": "抽样画面具有变化",
@@ -240,8 +246,9 @@
     ],
     "scriptErrors": [],
     "externalRequests": [],
-    "generatedAt": "2026-12-19T16:05:47",
-    "limitations": "录屏功能演示不替代导师换图、真实事件测试或现场评分。"
+    "generatedAt": "2026-12-19T18:29:49",
+    "limitations": "录屏功能演示不替代导师换图、真实事件测试或现场评分。",
+    "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery"
   },
   "checks": {
     "时长为3至5分钟": true,
@@ -254,7 +261,7 @@
   },
   "passed": true,
   "preview": "抽帧/03-contact.jpg",
-  "visualInspection": "待最终抽帧目检",
-  "generatedAt": "2026-12-19T16:07:18",
+  "visualInspection": "六帧抽帧目检：匿名姿态界面、连续抓拍、前后端源码、Git提交及AI声明清晰；中文无乱码。",
+  "generatedAt": "2026-12-19T18:42:59",
   "limitations": "画面使用合成素材。功能录屏不替代导师换图、真实事件测试或现场评分。"
 }

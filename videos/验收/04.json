@@ -2,86 +2,290 @@
   "topic": "04",
   "title": "打架斗殴激烈肢体冲突识别",
   "file": "04-打架斗殴激烈肢体冲突识别.mp4",
-  "durationSeconds": 235.24,
-  "sizeBytes": 5830084,
-  "sizeMiB": 5.56,
+  "durationSeconds": 235.28,
+  "sizeBytes": 6103823,
+  "sizeMiB": 5.82,
   "codec": "h264",
   "width": 1440,
   "height": 1000,
   "audio": "无声画面演示，配套中文分镜稿",
-  "sourceRecordingSha256": "57c36bac8e0e21815f954c85f09ea06ed9b486091352d2c063f7f79165075339",
-  "mp4Sha256": "f10087d0b2e956c79ea0e3cfa490b074c7f9a77abab726aa78ceccc6c5b2ab38",
-  "productCommit": "f9561d05fccaf9aac9579ebd5c5d71a4859d181e",
+  "sourceRecordingSha256": "e38196ad2f183e05e4497034820ee108f4cd7db73deb6e61e800c90c94caf318",
+  "mp4Sha256": "4c7d771270b3799d8284bd8510f327c2ced0c347e5d8a4abbfee7f43205d43df",
+  "productCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+  "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
   "recordingResult": {
     "topic": "04",
+    "title": "激烈肢体冲突提示",
     "passed": true,
     "video": "tmp/t01/demos/video/04.webm",
-    "videoSha256": "57c36bac8e0e21815f954c85f09ea06ed9b486091352d2c063f7f79165075339",
-    "durationSeconds": 235.24,
+    "videoSha256": "e38196ad2f183e05e4497034820ee108f4cd7db73deb6e61e800c90c94caf318",
+    "durationSeconds": 235.28,
     "metadata": {
       "streams": [
         {
           "codec_name": "vp9",
           "width": 1440,
           "height": 1000,
-          "nb_read_frames": "5881",
+          "nb_read_frames": "5882",
           "full_stream_decode_ok": true
         }
       ],
       "format": {
-        "duration": "235.24",
-        "size": "48165956"
+        "duration": "235.28",
+        "size": "48707489"
       }
     },
-    "recordingMethod": "Playwright Chromium 真实页面与控件录制，包含本机真实源码、目录与 Git 信息",
+    "recordingMethod": "Playwright Chromium 真实页面与控件录制；about:blank 展示本机实际源码、目录和 Git 信息",
     "syntheticOnly": true,
     "manualReviewRequired": true,
+    "repoUrlFromEnvironment": "https://github.com/Louisjeiome1/saig-t01-safe-street",
     "repository": {
       "path": "C:\\Users\\chen\\Documents\\ChatGPT\\SAIG\\release\\t01-repository",
       "branch": "main",
       "remote": "origin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (fetch)\norigin\thttps://github.com/Louisjeiome1/saig-t01-safe-street.git (push)",
-      "latest_commit": "f9561d0 Deliver SAIG T01 offline image analysis suite",
-      "url": "https://github.com/Louisjeiome1/saig-t01-safe-street"
+      "latest_commit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
+      "url": "https://github.com/Louisjeiome1/saig-t01-safe-street",
+      "remoteMainVerification": {
+        "repository": "https://github.com/Louisjeiome1/saig-t01-safe-street",
+        "method": "git ls-remote origin refs/heads/main before timed browser recording",
+        "localCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+        "remoteCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+        "matchesRecordedProduct": true,
+        "checkedAt": "2026-12-19T10:09:09+00:00",
+        "attempts": 1
+      }
     },
+    "repoUrlNote": "用户已创建公开仓库，Git 信息读取 release/t01-repository",
+    "displayedProductCommit": "cfac07bf2141a344472155e5c187b09a16b3e5bd Finalize offline analysis acceptance and delivery",
+    "coverage": [
+      "aiDeclaration",
+      "backendSource",
+      "directory",
+      "frontendSource",
+      "git"
+    ],
     "previewMontage": "tmp/t01/demos/preview/04-contact.jpg",
     "previewFrameSha256": [
-      "6145f7d744da8436cdd9277348795a2e749b0de19a77b461514ead5fcee9d66d",
-      "8a495d36e84b0ef70e12aa89a2e77a38d3dfd5d4a9ada4c51840ed7591bf89cf",
-      "8a16ebf45f8e0748fad644aeee737fcc9001131546e20c965c7d3f6783489157",
-      "7dd82ab30aa26d8de5762fa60f196af3536e2956029463882b98e5ab37dec1c8",
-      "bf7468798e8e315612afd6108a451e8529b656fdaf375d90fb8214ff5b478945",
-      "3cec84a02c8d90e345173367ac0ba9c9fb2faea77ced64434e8bbe8d224c9803"
+      "8fd64eecaf96134fe64576dc1a1d7b7e7c63cc72c17d6d162351ef8dfe8fc2a1",
+      "cd310bc5b40066dc07aa9a565037e176c8a0eb19cd9e020afe47d6df28ab7375",
+      "79f9485c203c13accd8e8f714fb81569fbf2a630282396b469328e5847ddcd4a",
+      "7e117d0b2cf359e5cce7468ac2fa97eef9a8b4240e7591fb04b7a98cac2b8588",
+      "73cb06fe0652b14fde05939a192aea899d12f160a41cf58482fc3764612483d1",
+      "db461841724ff611ccdab247fc598fae5b3c91bb990706d630dccc1fd51c9c60"
+    ],
+    "timeline": [
+      {
+        "atSeconds": 1.51,
+        "name": "十题本机入口，确认无需公网",
+        "holdSeconds": 8
+      },
+      {
+        "atSeconds": 10.15,
+        "name": "本题标题、匿名关节提示和人工复核入口",
+        "holdSeconds": 14
+      },
+      {
+        "atSeconds": 24.41,
+        "name": "设置点位、帧间隔、起始时间和运动阈值后分析",
+        "holdSeconds": 16
+      },
+      {
+        "atSeconds": 40.46,
+        "name": "中心帧、点位、跨日时间和运动指标",
+        "holdSeconds": 14
+      },
+      {
+        "atSeconds": 54.48,
+        "name": "前后各五张抓拍，中心触发帧突出显示",
+        "holdSeconds": 14
+      },
+      {
+        "atSeconds": 68.55,
+        "name": "打闹对照撤下事件证据",
+        "holdSeconds": 9
+      },
+      {
+        "atSeconds": 77.59,
+        "name": "同步舞蹈对照",
+        "holdSeconds": 9
+      },
+      {
+        "atSeconds": 86.64,
+        "name": "拥抱对照",
+        "holdSeconds": 9
+      },
+      {
+        "atSeconds": 95.69,
+        "name": "姿态中断只报告证据不足，不能拼接抓拍",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 108.11,
+        "name": "导入合成静态图，实际调用本机模型；单张不足以判断连续行为",
+        "holdSeconds": 18
+      },
+      {
+        "atSeconds": 126.24,
+        "name": "回到明确标识的合成冲突序列，准备人工送交",
+        "holdSeconds": 10
+      },
+      {
+        "atSeconds": 136.9,
+        "name": "操作人确认保存画面、时间和点位",
+        "holdSeconds": 8
+      },
+      {
+        "atSeconds": 146.43,
+        "name": "#10 查看本题证据、时间、点位与来源",
+        "holdSeconds": 12
+      },
+      {
+        "atSeconds": 158.46,
+        "name": "真实项目目录、启动入口、说明和截图",
+        "holdSeconds": 15
+      },
+      {
+        "atSeconds": 173.47,
+        "name": "阅读相邻帧人物配对与运动计算",
+        "holdSeconds": 14
+      },
+      {
+        "atSeconds": 187.49,
+        "name": "前端调用本机接口，后端加载 RF-DETR 和 MediaPipe Pose",
+        "holdSeconds": 14
+      },
+      {
+        "atSeconds": 201.87,
+        "name": "Git 实际状态、AI 辅助声明与未完成的现场验证",
+        "holdSeconds": 20
+      }
     ],
     "checks": [
       {
-        "name": "时长在 3–5 分钟",
+        "name": "本机模型服务就绪",
         "passed": true,
-        "actual": 235.24
+        "actual": null
       },
       {
-        "name": "WebM 关键帧可正常解码",
+        "name": "合成冲突形成风险提示",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "前后各五帧加中心帧共 11 张",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "跨日中心帧时间正确",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "打闹对照不触发",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "舞蹈对照不触发",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "姿态中断不拼接证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "真实本机分析返回且不作事件定性",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "单张图片缺少连续时序",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "#10 收到 #04 人工送交证据",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "证据标题标识合成演练",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "录制前独立核对本地与 GitHub 产品提交",
+        "passed": true,
+        "actual": {
+          "commit": "cfac07bf2141a344472155e5c187b09a16b3e5bd",
+          "checkedAt": "2026-12-19T10:09:09+00:00"
+        }
+      },
+      {
+        "name": "AI 声明与人工复核可见",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "GitHub 公开仓库已展示",
+        "passed": true,
+        "actual": null
+      },
+      {
+        "name": "WebM 时长在 3–5 分钟",
+        "passed": true,
+        "actual": 235.28
+      },
+      {
+        "name": "WebM 已编码且全视频可解码",
+        "passed": true,
+        "actual": {
+          "codec_name": "vp9",
+          "width": 1440,
+          "height": 1000,
+          "nb_read_frames": "5882",
+          "full_stream_decode_ok": true
+        }
+      },
+      {
+        "name": "抽样画面具有变化",
         "passed": true,
         "actual": 6
       },
       {
-        "name": "抽样画面有变化",
+        "name": "页面无运行时异常",
         "passed": true,
-        "actual": 6
+        "actual": []
       },
       {
-        "name": "合成演示和人工复核口径",
+        "name": "没有第三方网络请求",
         "passed": true,
-        "actual": "录制脚本已断言"
+        "actual": []
       },
       {
-        "name": "公开仓库与真实本地提交",
+        "name": "关键帧可以正常解码",
         "passed": true,
-        "actual": "f9561d0 Deliver SAIG T01 offline image analysis suite"
+        "actual": null
+      },
+      {
+        "name": "录屏覆盖产品、目录、前后端代码、Git 与 AI 声明",
+        "passed": true,
+        "actual": [
+          "aiDeclaration",
+          "backendSource",
+          "directory",
+          "frontendSource",
+          "git"
+        ]
       }
     ],
-    "visualInspection": "六帧拼图已目检，画面非空，后半段含代码与仓库声明",
-    "generatedAt": "2026-12-19T15:58:16",
-    "limitations": "功能录屏不替代导师换图、真实事件测试或现场评分。合成画面不是实际监控素材。"
+    "scriptErrors": [],
+    "externalRequests": [],
+    "generatedAt": "2026-12-19T18:32:48",
+    "limitations": "录屏功能验收不替代导师换图、真实事件测试或现场评分。合成画面不是实际监控素材。"
   },
   "checks": {
     "时长为3至5分钟": true,
@@ -94,7 +298,7 @@
   },
   "passed": true,
   "preview": "抽帧/04-contact.jpg",
-  "visualInspection": "待最终抽帧目检",
-  "generatedAt": "2026-12-19T15:59:48",
+  "visualInspection": "六帧抽帧目检：匿名关节序列、前后端源码、Git提交及AI声明清晰；中文无乱码。",
+  "generatedAt": "2026-12-19T18:43:39",
   "limitations": "画面使用合成素材。功能录屏不替代导师换图、真实事件测试或现场评分。"
 }
