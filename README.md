@@ -2,9 +2,31 @@
 
 本包为十道图片分析赛题的本地可运行交付。十个页面共用一个本机回环服务，所有分析在电脑内存中完成，不连接云端接口。
 
-## 启动
+## 开源许可
 
-1. 从 Releases 下载完整 ZIP 并解压，路径可含中文。Git 克隆需执行 `git lfs install` 和 `git lfs pull`。
+本项目的原创程序源码与配套开发文档采用 [MIT 许可证](LICENSE)，包括 `01/` 至 `10/` 的前端代码、`T01/web/`、`T01/server.py`、`T01/objects.py` 和 `T01/vision.py`。模型权重、内置 Python 运行环境及第三方依赖各自沿用原许可证。演示视频、截图、题目材料、数据集和品牌标识另计。具体来源、校验值和授权范围见[模型与素材许可](模型与素材许可.md)。
+
+其他赛题见 [SAIG 校园与城市应用 #11–#34](https://github.com/Louisjeiome1/saig-campus-city)。
+
+## 从源码启动
+
+安装 Python 3.12 至 3.14、Git 和 Git LFS。在 Windows PowerShell 运行以下命令。已克隆仓库时，可从仓库根目录执行 `git lfs pull` 及后续命令。
+
+```powershell
+git lfs install
+git clone https://github.com/Louisjeiome1/saig-t01-safe-street.git
+cd saig-t01-safe-street
+git lfs pull
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -B -X utf8 T01/server.py --no-browser
+```
+
+浏览器打开 [本机首页](http://127.0.0.1:18771/)。macOS 或 Linux 将 Python 路径换为 `.venv/bin/python`。克隆版的 `T01/python/` 仅包含部分运行库，使用仓库根目录的虚拟环境启动。模型文件通过 Git LFS 下载。只下载模型可使用 `git lfs pull --include="T01/models/*.onnx"`。
+
+## 使用 Windows 离线发行包
+
+1. 从 [Releases](https://github.com/Louisjeiome1/saig-t01-safe-street/releases/tag/v1.0.0) 下载 `SAIG-T01-submission-v1.0.0.zip` 并解压，路径可含中文。
 2. Windows 10/11 x64 双击根目录 `启动.cmd`。首次加载模型需要几秒，请保留命令窗口。
 3. 自动使用 Google Chrome 打开 `http://127.0.0.1:18771/`。若端口占用，服务会在随后九个端口中选择，或复用本包已启动的实例。
 4. 从首页按题号进入。也可运行任一题号目录内的 `启动.cmd`，直接进入该题。
