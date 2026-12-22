@@ -48,6 +48,12 @@ def static_file(path):
     return None
 
 
+class LocalServer(ThreadingHTTPServer):
+    # On Windows SO_REUSEADDR lets two listeners bind the same live port.
+    # A busy port must reach available_server() so the launcher can reuse it.
+    allow_reuse_address = os.name != 'nt'
+
+
 class Handler(BaseHTTPRequestHandler):
     def log_message(self, *args):
         pass
@@ -183,7 +189,7 @@ def main():
         raise SystemExit('请完整解压压缩包，再运行启动脚本。')
     for port in range(args.port, min(args.port + 10, 65536)):
         try:
-            server = ThreadingHTTPServer((HOST, port), Handler)
+            server = LocalServer((HOST, port), Handler)
             break
         except OSError:
             if available_server(port):

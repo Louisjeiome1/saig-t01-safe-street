@@ -24,12 +24,14 @@ python -m venv .venv
 
 浏览器打开 [本机首页](http://127.0.0.1:18771/)。macOS 或 Linux 将 Python 路径换为 `.venv/bin/python`。克隆版的 `T01/python/` 仅包含部分运行库，使用仓库根目录的虚拟环境启动。模型文件通过 Git LFS 下载。只下载模型可使用 `git lfs pull --include="T01/models/*.onnx"`。
 
+在 Windows 上安装好依赖后，也可双击仓库根目录或题号目录下的 `启动.cmd`。当前源码版会优先使用根目录的 `.venv`。重复启动同一套件时会复用已经就绪的服务，端口被其他程序占用时会依次尝试随后九个端口。
+
 ## 使用 Windows 离线发行包
 
 1. 从 [Releases](https://github.com/Louisjeiome1/saig-t01-safe-street/releases/tag/v1.0.0) 下载 `SAIG-T01-submission-v1.0.0.zip` 并解压，路径可含中文。
 2. Windows 10/11 x64 双击根目录 `启动.cmd`。首次加载模型需要几秒，请保留命令窗口。
-3. 自动使用 Google Chrome 打开 `http://127.0.0.1:18771/`。若端口占用，服务会在随后九个端口中选择，或复用本包已启动的实例。
-4. 从首页按题号进入。也可运行任一题号目录内的 `启动.cmd`，直接进入该题。
+3. 自动使用 Google Chrome 打开 `http://127.0.0.1:18771/`。v1.0.0 离线包请只启动一次，若端口已被占用可手动指定其他端口。
+4. 从首页按题号进入或切换题目。首次启动时也可双击题号目录内的 `启动.cmd` 直接进入该题。
 
 随包 Python 3.12.10、ONNX Runtime 1.24.4、NumPy 2.2.6、Pillow 12.2.0 和三个模型，无需管理员权限、联网、pip 或额外 Python 环境。建议四核 x64 CPU、8GB 内存、1GB 可用磁盘。开发机为 Intel Core Ultra 7 255HX、Windows 11，CPU 推理，无独显依赖。浏览器推荐本机 Chrome，未对其他浏览器作完整验收。
 
